@@ -1,0 +1,457 @@
+{
+  "profile_name": "SAKSHI VERMA",
+  "function_family": "",
+  "natural_next_steps": [
+    "Senior Manager — Distribution Quality",
+    "Head of Distribution Quality"
+  ],
+  "jobs_found": 3,
+  "portals": {
+    "careers.amgen.com": 1,
+    "careers.abb": 1,
+    "apna.co": 1
+  },
+  "evaluated": 3,
+  "eligible": 0,
+  "apply_or_consider": 0,
+  "results": [
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "The Manager of Quality Assurance will support the implementation and management of quality",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "The Manager of Quality Assurance will support the implementation and management of quality"
+        },
+        {
+          "id": "r2",
+          "text": "Oversee a group of 5 to 10 staff",
+          "classification": "leadership",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Oversee a group of 5 to 10 staff"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "The Manager of Quality Assurance will support the implementation and management of quality",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Distribution Quality & Compliance",
+            "Quality Audits and MIS",
+            "Designing and running quality audits"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience in distribution quality and audits but the JD is very generic about 'quality' without specifying distribution context.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Oversee a group of 5 to 10 staff",
+          "classification": "leadership",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Managing a team of 18 quality and compliance executives",
+            "Team of 12 quality analysts",
+            "Team of 8 executives"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's experience involves leading teams of 8-18 staff, which exceeds the JD's specified range of 5-10.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical requirement for leadership scope is contradicted by the candidate's larger team experience.",
+      "trajectoryVerdict": "mismatch",
+      "trajectoryReason": "The JD is for a generic Quality Assurance role in a pharmaceutical company, while the candidate's career is exclusively in insurance distribution quality.",
+      "suitability": {
+        "dimensions": {
+          "coreFunctionFit": {
+            "score": 65,
+            "weight": 0.25
+          },
+          "mandatoryRequirements": {
+            "score": 30,
+            "weight": 0.25
+          },
+          "trajectoryFit": {
+            "score": 20,
+            "weight": 0.15
+          },
+          "leadershipScopeFit": {
+            "score": 40,
+            "weight": 0.1
+          },
+          "domainIndustryFit": {
+            "score": 10,
+            "weight": 0.1
+          },
+          "technicalSkillsFit": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "educationCertsFit": {
+            "score": 60,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 29
+      },
+      "confidence": "Low",
+      "confidenceReason": "The JD snippet is extremely brief and lacks detail about the specific quality domain and industry context. JD is thin (125 chars).",
+      "strengths": [
+        {
+          "resumeFact": "Distribution Quality & Compliance",
+          "jdRequirement": "r1"
+        },
+        {
+          "resumeFact": "Managing a team of 18 quality and compliance executives",
+          "jdRequirement": "r2"
+        }
+      ],
+      "gaps": [
+        "JD requires oversight of 5-10 staff, candidate manages 18+",
+        "JD is for pharmaceutical industry, candidate has only insurance experience",
+        "JD lacks distribution quality context which is candidate's specialty"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "The candidate has strong distribution quality experience but in insurance, not pharmaceuticals, and manages larger teams than specified in the JD.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:0f16189d087c3232f65dbf5d",
+        "name": "SAKSHI VERMA"
+      },
+      "job": {
+        "url": "https://careers.amgen.com/en/job/hyderabad/manager-idq-affiliates-and-global-distribution-quality/87/97415156368",
+        "company": "careers.amgen.com",
+        "title": "Manager IDQ Affiliates & Global Distribution Quality",
+        "jdHash": "e15184861bca2860",
+        "jdSourceQuality": "partial"
+      },
+      "evaluatorVersion": "eval-v2",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-27T08:49:46",
+      "_job": {
+        "title": "Manager IDQ Affiliates & Global Distribution Quality",
+        "company": "careers.amgen.com",
+        "host": "careers.amgen.com",
+        "url": "https://careers.amgen.com/en/job/hyderabad/manager-idq-affiliates-and-global-distribution-quality/87/97415156368",
+        "group": "equivalents",
+        "sourceQuality": "partial"
+      }
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "manage the creation, update, maintenance, deletion, and delivery of master data",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "manage the creation, update, maintenance, deletion, and delivery of master data"
+        },
+        {
+          "id": "r2",
+          "text": "ensuring data quality and compliance",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "ensuring data quality and compliance"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "manage the creation, update, maintenance, deletion, and delivery of master data",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.0,
+          "explanation": "The resume does not mention master data management or any related activities.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "ensuring data quality and compliance",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Distribution Quality & Compliance",
+            "Quality Audits and MIS"
+          ],
+          "confidence": 0.0,
+          "explanation": "The candidate has experience in distribution quality and compliance audits, but not specifically master data quality.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical mandatory requirement (r1) for master data management is not evidenced in the resume.",
+      "trajectoryVerdict": "mismatch",
+      "trajectoryReason": "The candidate's career is in insurance distribution quality and compliance, not data management.",
+      "suitability": {
+        "dimensions": {
+          "coreFunctionFit": {
+            "score": 20,
+            "weight": 0.25
+          },
+          "mandatoryRequirements": {
+            "score": 25,
+            "weight": 0.25
+          },
+          "trajectoryFit": {
+            "score": 10,
+            "weight": 0.15
+          },
+          "leadershipScopeFit": {
+            "score": 40,
+            "weight": 0.1
+          },
+          "domainIndustryFit": {
+            "score": 10,
+            "weight": 0.1
+          },
+          "technicalSkillsFit": {
+            "score": 30,
+            "weight": 0.1
+          },
+          "educationCertsFit": {
+            "score": 50,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 23
+      },
+      "confidence": "Low",
+      "confidenceReason": "The JD is a partial snippet and lacks detail about specific responsibilities and requirements. JD is thin (145 chars).",
+      "strengths": [
+        {
+          "resumeFact": "Distribution Quality & Compliance",
+          "jdRequirement": "r2"
+        },
+        {
+          "resumeFact": "Quality Audits and MIS",
+          "jdRequirement": "r2"
+        }
+      ],
+      "gaps": [
+        "No experience with master data management",
+        "No evidence of working with data quality systems or tools specific to master data"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "The candidate has strong experience in insurance distribution quality and compliance, but lacks the specific master data management skills required for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:0f16189d087c3232f65dbf5d",
+        "name": "SAKSHI VERMA"
+      },
+      "job": {
+        "url": "https://careers.abb/global/en/job/JR00050917/Data-Quality-Compliance-Specialist",
+        "company": "careers.abb",
+        "title": "Data Quality & Compliance Specialist in Bangalore, Karnātaka, India",
+        "jdHash": "5bd772b0e780c7fc",
+        "jdSourceQuality": "partial"
+      },
+      "evaluatorVersion": "eval-v2",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-27T08:49:58",
+      "_job": {
+        "title": "Data Quality & Compliance Specialist in Bangalore, Karnātaka, India",
+        "company": "careers.abb",
+        "host": "careers.abb",
+        "url": "https://careers.abb/global/en/job/JR00050917/Data-Quality-Compliance-Specialist",
+        "group": "equivalents",
+        "sourceQuality": "partial"
+      }
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "Area Sales Head at Edelweiss",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Area Sales Head at Edelweiss"
+        },
+        {
+          "id": "r2",
+          "text": "Experience Required: 10–12 Years",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Experience Required: 10–12 Years"
+        },
+        {
+          "id": "r3",
+          "text": "Ensure business quality, policy persistency and compliance",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Ensure business quality, policy persistency and compliance"
+        },
+        {
+          "id": "r4",
+          "text": "salary of 90,000 INR 1,10,000",
+          "classification": "business",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "salary of 90,000 INR 1,10,000"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "Area Sales Head at Edelweiss",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Manager — Distribution Quality",
+            "Deputy Manager — Operations Quality",
+            "Assistant Manager — Policy Operations"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's roles are in quality and operations, not sales leadership",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Experience Required: 10–12 Years",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "met",
+          "resumeEvidence": [
+            "11 years in general insurance and health insurance"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's resume states 11 years of experience, which falls within the 10-12 year requirement",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Ensure business quality, policy persistency and compliance",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "status": "met",
+          "resumeEvidence": [
+            "distribution quality and compliance",
+            "improve persistency through channel-level interventions",
+            "IRDAI distribution compliance"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's expertise directly matches the operational requirements",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "salary of 90,000 INR 1,10,000",
+          "classification": "business",
+          "mandatory": false,
+          "importance": "preferred",
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.0,
+          "explanation": "Salary expectations are not mentioned in the resume",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical role requirement for Area Sales Head is contradicted by candidate's experience in quality and operations roles",
+      "trajectoryVerdict": "mismatch",
+      "trajectoryReason": "Candidate's career trajectory is in distribution quality and compliance, while the role requires sales leadership",
+      "suitability": {
+        "dimensions": {
+          "coreFunctionFit": {
+            "score": 20,
+            "weight": 0.25
+          },
+          "mandatoryRequirements": {
+            "score": 49,
+            "weight": 0.25
+          },
+          "trajectoryFit": {
+            "score": 29,
+            "weight": 0.15
+          },
+          "leadershipScopeFit": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "domainIndustryFit": {
+            "score": 90,
+            "weight": 0.1
+          },
+          "technicalSkillsFit": {
+            "score": 80,
+            "weight": 0.1
+          },
+          "educationCertsFit": {
+            "score": 85,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 29
+      },
+      "confidence": "Low",
+      "confidenceReason": "JD is a thin snippet with limited detail, but the mismatch is clear from the title and requirements JD is thin (160 chars).",
+      "strengths": [
+        {
+          "resumeFact": "11 years in general insurance and health insurance",
+          "jdRequirement": "r2"
+        },
+        {
+          "resumeFact": "distribution quality and compliance",
+          "jdRequirement": "r3"
+        },
+        {
+          "resumeFact": "improve persistency through channel-level interventions",
+          "jdRequirement": "r3"
+        }
+      ],
+      "gaps": [
+        "No sales leadership experience",
+        "Role requires Area Sales Head, candidate has quality/operations management experience"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "While the candidate has strong experience in insurance quality, compliance, and persistency, the role requires sales leadership which is outside their career trajectory. The core function mismatch makes this an unsuitable fit.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:0f16189d087c3232f65dbf5d",
+        "name": "SAKSHI VERMA"
+      },
+      "job": {
+        "url": "https://apna.co/job/new-delhi/area-sales-head-240828488",
+        "company": "apna.co",
+        "title": "Area Sales Head in Edelweiss Tokio Life Insurance Company Ltd, Sansad Bhavan, New Delhi",
+        "jdHash": "b348bfc341d3d579",
+        "jdSourceQuality": "partial"
+      },
+      "evaluatorVersion": "eval-v2",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-27T08:50:16",
+      "_job": {
+        "title": "Area Sales Head in Edelweiss Tokio Life Insurance Company Ltd, Sansad Bhavan, New Delhi",
+        "company": "apna.co",
+        "host": "apna.co",
+        "url": "https://apna.co/job/new-delhi/area-sales-head-240828488",
+        "group": "industry",
+        "sourceQuality": "partial"
+      }
+    }
+  ]
+}

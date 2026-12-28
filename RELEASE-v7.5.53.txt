@@ -1,0 +1,7 @@
+AutoHire v7.5.53
+
+Install: extract this ZIP to a NEW folder. Copy your existing .env file into the new folder if you have one (never share it). Run start.bat.
+
+Then use the app normally. RUN_FULL_AUTOHIRE_QA.bat generates local diagnostic reports.
+
+This release fixes terminal-status handling and hardens results rendering. Keep the previous folder as a backup until the new release is confirmed on your PC.

@@ -1,0 +1,11 @@
+AUTOHIRE v7.5.66 — CLEAN INSTALL
+
+1. Extract this ZIP into a NEW folder. Do not merge it over an older AutoHire folder.
+2. Run start.bat.
+3. Keep the black AutoHire console window open while using AutoHire.
+4. To stop: close the AutoHire browser tab/window, then close the black AutoHire console window. The server uses a Windows Job Object configured to terminate its process tree when the console/server process exits.
+5. If the server console reports v7.5.66, the correct release is running. If it reports another version, an older server is still running or the wrong folder was launched.
+
+Gemini key: optional for launching the local app, required for Gemini-powered AI evaluation/tailoring. Configure it in the .env file next to the scripts folder's parent (the project root), using .env.example as the template. Never share the key in chat.
+
+Sample job pool: test-only. It does not populate the live dashboard or CV Help/Interview Prep. Use Live search to populate those with real evaluated vacancies.

@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>AutoHire Full QA</title><style>body{font:15px Arial;max-width:1100px;margin:32px auto;padding:0 18px;color:#202938}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}th{background:#f2f4f7}</style><h1>AutoHire Full QA Report</h1><p>Generated 2026-12-08T05:30:30 | Package v7.5.54</p><h2>11 PASS · 0 FAIL · 2 INFO/WARN</h2><h2>Assessments</h2><p>77 stored assessments; 69 numeric scores; 15 eligible; 8 unscored; 8 failed. Fields mapped from the actual stored schema. This is a saved snapshot, not a fresh evaluation.</p><h2>Source snapshot</h2><p>46 reachable with jobs; 5 errors; 28 not integrated; 2 API key required; 2559 raw source records. Saved snapshot only, not a live probe.</p><h2>Checks</h2><table><tr><th>Check</th><th>Status</th><th>Details</th></tr><tr><td>Python runtime</td><td>PASS</td><td>3.12.3</td></tr><tr><td>File: download/AutoHire.html</td><td>PASS</td><td>present</td></tr><tr><td>File: scripts/server.py</td><td>PASS</td><td>present</td></tr><tr><td>File: scripts/source_health_check.py</td><td>PASS</td><td>present</td></tr><tr><td>File: scripts/evaluate_candidate.py</td><td>PASS</td><td>present</td></tr><tr><td>File: data/fetched_jobs.json</td><td>PASS</td><td>present</td></tr><tr><td>File: data/ranked_jobs.json</td><td>PASS</td><td>present</td></tr><tr><td>File: data/evaluations.json</td><td>PASS</td><td>present</td></tr><tr><td>Python syntax scan</td><td>PASS</td><td>79 scanned; no syntax errors</td></tr><tr><td>Full regression suite (every test_*.py)</td><td>PASS</td><td>PASS  test_search_concurrency.py  (2.3s)
+PASS  test_v7527_search.py  (0.1s)
+PASS  test_v7529_ats.py  (0.1s)
+PASS  test_v7532_performance.py  (0.1s)
+PASS  test_v7535_portal_cv_prep.py  (0.1s)
+PASS  test_v7536_eligibility.py  (0.1s)
+PASS  test_v7538_reported_issues.py  (0.0s)
+PASS  test_v7540_search_coverage.py  (0.1s)
+PASS  test_v7541_portal_hub.py  (0.0s)
+PASS  test_v7542_portal_and_search.py  (0.0s)
+PASS  test_v7543_portal_and_evaluation.py  (0.0s)
+PASS  test_v7544_coverage_and_retrieval.py  (0.0s)
+PASS  test_v7545_fitment_consistency.py  (0.1s)
+PASS  test_v7546_eligibility_disclosure.py  (0.1s)
+PASS  test_v7547_source_inventory.py  (0.1s)
+PASS  test_v7548_core_assessment.py  (0.1s)
+PASS  test_v7549_dashboard_and_registry.py  (0.0s)
+PASS  test_v7550_resilience.py  (0.1s)
+PASS  test_v7553_completion_safety.py  (0.0s)
+PASS  test_v7554_lifecycle.py  (0.1s)
+PASS  test_v7555_dedup.py  (0.1s)
+PASS  test_v7556_accuracy_patches.py  (0.4s)
+
+22/22 test files passed
+
+</td></tr><tr><td>Stored assessment schema</td><td>WARN</td><td>Stored evaluations predate the gate-based evaluator (no gates/trajectory fields). They do not validate the current evaluator - re-run a search to refresh them.</td></tr><tr><td>Assessment records</td><td>PASS</td><td>77 stored; 69 numeric scores; 15 eligible; 8 unscored; 8 failed. Snapshot only, not a fresh evaluation.</td></tr><tr><td>Local AutoHire server</td><td>INFO</td><td>Not running; start AutoHire before live endpoint checks.</td></tr></table><h2>Next actions</h2><ol><li><b>Review unscored evaluations</b> — 8 stored records have no numeric matchScore. Keep them NOT SCORED; inspect error/status and run a fresh evaluation.</li><li><b>Repair unstable public feeds</b> — 5 sources failed in the saved source-health snapshot; investigate large Greenhouse responses and Lever timeouts.</li><li><b>Expand authorised source connectors</b> — 28 portal destinations are not integrated. Login status is not equivalent to job-search connectivity.</li><li><b>Aggregator API access</b> — 2 sources require API keys; keep credentials in local .env and never in a shared ZIP.</li><li><b>Run live endpoint checks</b> — Start AutoHire using start.bat, then rerun RUN_FULL_AUTOHIRE_QA.bat.</li></ol><p>Read-only diagnostic. No credentials, browser profiles or job data were modified.</p>

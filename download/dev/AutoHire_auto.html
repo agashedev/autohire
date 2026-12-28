@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoHire — Candidate-Specific Evaluation (Phase 1)</title>
+<style>
+  :root{
+    --bg:#0B1C2C; --primary:#101820; --body:#1a2330; --muted:#5b6b7d;
+    --accent:#529286; --surface:#E8ECEB; --ok:#2e7d52; --warn:#b8860b; --bad:#a33; --border:#d0d6dd;
+    --chip:#eef2f4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--body);background:#f4f6f8;line-height:1.5}
+  header{background:var(--bg);color:#fff;padding:18px 20px}
+  header h1{margin:0;font-size:clamp(1.1rem,3vw,1.5rem);font-weight:600}
+  header .sub{color:#9fb0c0;font-size:clamp(0.78rem,2vw,0.92rem);margin-top:2px}
+  main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;margin:14px 0;
+    box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .card h2{margin:0 0 10px;font-size:clamp(1rem,2.5vw,1.15rem);color:var(--primary)}
+  .drop{border:2px dashed var(--accent);border-radius:8px;padding:24px;text-align:center;color:var(--muted);
+    cursor:pointer;transition:background .15s}
+  .drop:hover,.drop.drag{background:#f0f7f5}
+  .drop input{display:none}
+  .row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:12px}
+  .field{flex:1;min-width:160px}
+  label{display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px;font-weight:600}
+  input[type=text],select{width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:6px;font-size:0.92rem}
+  button{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:10px 18px;font-size:0.95rem;
+    cursor:pointer;font-weight:600}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  button.ghost{background:#fff;color:var(--primary);border:1px solid var(--border)}
+  .progress-bar{height:8px;background:#eef2f4;border-radius:4px;overflow:hidden;margin:8px 0}
+  .progress-bar > div{height:100%;background:var(--accent);transition:width .3s;width:0}
+  .stages{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .stage{font-size:0.78rem;padding:3px 8px;border-radius:10px;background:var(--chip);color:var(--muted)}
+  .stage.done{background:#d8ebe4;color:#1d6b52}
+  .stage.run{background:#fde8c8;color:#8a5a00}
+  .job{border:1px solid var(--border);border-radius:8px;padding:12px;margin:10px 0}
+  .job-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+  .job-title{font-weight:600;color:var(--primary);font-size:0.95rem}
+  .job-co{color:var(--muted);font-size:0.85rem}
+  .score{font-size:1.4rem;font-weight:700;color:var(--accent)}
+  .badge{display:inline-block;font-size:0.72rem;padding:2px 8px;border-radius:10px;font-weight:600;margin-left:6px}
+  .b-Strong{background:#d8ebe4;color:#1d6b52}
+  .b-Apply{background:#dcebda;color:#2e7d52}
+  .b-Consider{background:#fde8c8;color:#8a5a00}
+  .b-Low,.b-Skip{background:#f3d9d9;color:#8a2a2a}
+  .inel{background:#f3d9d9;color:#8a2a2a}
+  .conf-Low{background:#fde8c8;color:#8a5a00}
+  .conf-Medium{background:#e6ecf2;color:#3a5570}
+  .conf-High{background:#d8ebe4;color:#1d6b52}
+  table{width:100%;border-collapse:collapse;font-size:0.82rem;margin:6px 0}
+  th,td{text-align:left;padding:5px 7px;border-bottom:1px solid var(--border);vertical-align:top}
+  th{background:var(--surface);color:var(--primary);font-weight:600}
+  .st-met{color:#1d6b52;font-weight:600}
+  .st-part{color:#8a5a00}
+  .st-not,.st-contra{color:#8a2a2a}
+  .ev-tag{font-size:0.68rem;color:var(--muted);font-style:italic}
+  .ev-unverified{color:#8a2a2a}
+  .gaps ul,.str ul{margin:4px 0;padding-left:18px}
+  .gaps li,.str li{font-size:0.85rem;margin:2px 0}
+  .summary{font-size:0.85rem;color:var(--body);margin:6px 0;padding:8px;background:#fafbfc;border-radius:5px}
+  .err{color:var(--bad);font-size:0.9rem}
+  .note{font-size:0.8rem;color:var(--muted);margin-top:6px}
+  details{margin-top:6px}
+  summary{cursor:pointer;font-size:0.85rem;color:var(--accent);font-weight:600}
+  @media(max-width:640px){.job-head{flex-direction:column}.field{min-width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>AutoHire — Candidate-Specific Evaluation</h1>
+  <div class="sub">Phase 1 · upload a resume → the tool searches + evaluates jobs for that candidate (no keyword-ratio scores)</div>
+</header>
+<main>
+  <section class="card">
+    <h2>1 · Upload resume</h2>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".pdf,.docx,.txt">
+      <div id="droplabel">Drop a resume here or click to choose (PDF / DOCX / TXT, max 5 MB)</div>
+    </label>
+    <div class="row">
+      <div class="field">
+        <label>Mode</label>
+        <select id="mode">
+          <option value="pool">Test pool — first 10 JDs in data/jd/ (fast, for regression)</option>
+          <option value="live">Live search — fresh profile-driven web search (slow, ~5-8 min)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Target titles (optional, comma-separated)</label>
+        <input type="text" id="titles" placeholder="e.g. Agency Development Manager, Persistency Manager">
+      </div>
+      <div class="field">
+        <label>Locations (optional, comma-separated)</label>
+        <input type="text" id="locs" placeholder="e.g. Delhi NCR, Mumbai, remote">
+      </div>
+      <div class="field" style="flex:0 0 auto">
+        <button id="go" disabled>Evaluate</button>
+      </div>
+    </div>
+    <div class="note">Your resume is sent to the local AutoHire server only. The server calls the AI evaluator; the API key never reaches this page. No single "fit %" — you get eligibility, suitability, mandatory gates with evidence, gaps, and confidence.</div>
+  </section>
+
+  <section class="card" id="progcard" hidden>
+    <h2>2 · Progress <button class="ghost" id="cancel" style="float:right;font-size:0.8rem;padding:4px 10px">Cancel</button></h2>
+    <div id="statusline" class="note"></div>
+    <div class="progress-bar"><div id="pbar"></div></div>
+    <div class="stages" id="stages"></div>
+    <div class="err" id="perr"></div>
+  </section>
+
+  <section class="card" id="rescard" hidden>
+    <h2 id="reshead">3 · Results</h2>
+    <div id="results"></div>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+let pollTimer = null, currentEval = null;
+
+$("file").addEventListener("change", e => { if(e.target.files[0]) enable(e.target.files[0]); });
+const drop = $("drop");
+["dragenter","dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("drag"); }));
+["dragleave","drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("drag"); }));
+drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if(f) enable(f); });
+
+function enable(file){
+  $("droplabel").textContent = file.name + " (" + (file.size/1024).toFixed(1) + " KB)";
+  $("go").disabled = false;
+  $("go").onclick = () => run(file);
+}
+
+function prefs(){
+  const t = $("titles").value.trim(), l = $("locs").value.trim();
+  return {
+    targetTitles: t ? t.split(",").map(s=>s.trim()).filter(Boolean) : [],
+    locations: l ? l.split(",").map(s=>s.trim()).filter(Boolean) : [],
+    workModes: [], excludeRoles: [], salaryFloor: null,
+  };
+}
+
+async function run(file){
+  $("go").disabled = true;
+  $("progcard").hidden = false; $("rescard").hidden = true;
+  $("perr").textContent = ""; $("results").innerHTML = "";
+  const fd = new FormData();
+  fd.append("resume", file);
+  fd.append("preferences", JSON.stringify(prefs()));
+  fd.append("mode", $("mode").value);
+  if($("mode").value === "pool") fd.append("jd_set", "test10");
+  try{
+    const r = await fetch("/api/evaluate", {method:"POST", body:fd});
+    const j = await r.json();
+    if(!r.ok){ $("perr").textContent = j.error || "upload failed"; $("go").disabled=false; return; }
+    currentEval = j.evaluation_id;
+    poll(j.evaluation_id, 1000);
+  }catch(e){ $("perr").textContent = "network error: " + e; $("go").disabled=false; }
+}
+
+function poll(id, delay){
+  clearTimeout(pollTimer);
+  pollTimer = setTimeout(async () => {
+    try{
+      const r = await fetch("/api/evaluate/status/" + id, {cache:"no-store"});
+      const j = await r.json();
+      renderProgress(j);
+      if(j.resultsAvailable) renderResults(j);
+      if(["completed","failed","cancelled"].includes(j.status)){
+        $("go").disabled = false; return;
+      }
+      poll(id, Math.min(delay * 1.5, 5000));
+    }catch(e){ $("perr").textContent = "poll error: " + e; $("go").disabled=false; }
+  }, delay);
+}
+
+$("cancel").onclick = async () => {
+  if(!currentEval) return;
+  await fetch("/api/evaluate/cancel/" + currentEval, {method:"POST"});
+};
+
+function renderProgress(j){
+  const stageMap = {profile:"Profile",search:"Search",fetch:"Fetch",evaluation:"Evaluation"};
+  const stOrder = ["queued","extracting_resume","building_profile","searching_jobs","fetching_jds","evaluating_jobs","ranking","completed","partial","failed","cancelled"];
+  $("statusline").textContent = "Status: " + j.status.replace(/_/g," ") +
+    (j.jobsFound ? "  ·  " + j.jobsEvaluated + "/" + j.jobsFound + " jobs evaluated" : "");
+  const pct = j.jobsFound ? Math.round(j.jobsEvaluated / j.jobsFound * 100) : (j.status==="completed"?100:0);
+  $("pbar").style.width = pct + "%";
+  const pr = j.progress || {};
+  $("stages").innerHTML = Object.keys(stageMap).map(k => {
+    const s = pr[k]; const cls = s==="completed"?"done":(s==="running"?"run":"");
+    return '<span class="stage '+cls+'">'+stageMap[k]+(s?': '+s:'')+'</span>';
+  }).join("");
+  if(j.error) $("perr").textContent = j.error;
+}
+
+const REC_CLASS = {"Strong Match":"b-Strong","Apply":"b-Apply","Consider":"b-Consider","Low Fit / Skip":"b-Low","Skip":"b-Skip"};
+
+function renderResults(j){
+  $("rescard").hidden = false;
+  $("reshead").textContent = "3 · Results — " + j.results.length + " job" + (j.results.length!==1?"s":"") + " evaluated";
+  $("results").innerHTML = j.results.map(renderJob).join("");
+}
+
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c])); }
+
+function renderJob(r){
+  const score = (r.suitability && r.suitability.weightedScore) || 0;
+  const rec = r.recommendation || "Low Fit / Skip";
+  const conf = r.confidence || "Low";
+  const job = r.job || {};
+  const elig = r.eligible;
+  const gates = r.gates || [];
+  const str = r.strengths || [];
+  const gaps = r.gaps || [];
+  const gateRows = gates.map(g => {
+    const stCls = {"met":"st-met","partially_met":"st-part","not_evidenced":"st-not","contradicted":"st-contra"}[g.status]||"";
+    const ev = (g.resumeEvidence||[]).map(e => esc(e)).join("; ") || "<span class='ev-tag'>none</span>";
+    const verified = g.evidenceVerified === false ? ' <span class="ev-unverified">⚠ unverified</span>' : '';
+    return '<tr><td>'+esc(g.text)+'</td><td>'+esc(g.classification)+'</td><td>'+(g.mandatory?'✔':'')+'</td><td class="'+stCls+'">'+esc(g.status)+'</td><td>'+ev+verified+'</td></tr>';
+  }).join("");
+  const strRows = str.length ? '<div class="str"><ul>'+str.map(s=>'<li>'+esc(s.resumeFact)+' → <span class="ev-tag">req '+esc(s.jdRequirement)+'</span></li>').join('')+'</ul></div>' : '<div class="note">None evidenced.</div>';
+  const gapRows = gaps.length ? '<ul>'+gaps.map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul>' : '<ul><li>None flagged.</li></ul>';
+  const dims = r.suitability && r.suitability.dimensions;
+  const dimRows = dims ? Object.entries(dims).map(([k,v])=>'<tr><td>'+esc(k)+'</td><td>'+v.score+'</td><td>'+Math.round(v.weight*100)+'%</td></tr>').join('') : '';
+  return '<div class="job">'+
+    '<div class="job-head"><div><div class="job-title">'+esc(job.title||job.url||'(untitled)')+'</div>'+
+    '<div class="job-co">'+esc(job.company||'')+(job.jdSourceQuality?(' · JD: '+esc(job.jdSourceQuality)):'')+'</div></div>'+
+    '<div style="text-align:right"><div class="score">'+score+'</div>'+
+    '<span class="badge '+(elig?'':'inel')+'">'+(elig?'eligible':'not eligible')+'</span>'+
+    '<span class="badge '+REC_CLASS[rec]+'">'+esc(rec)+'</span>'+
+    '<span class="badge conf-'+conf+'">conf: '+esc(conf)+'</span></div></div>'+
+    '<div class="summary">'+esc(r.summary||'')+'</div>'+
+    (gates.length?'<details open><summary>Mandatory gates ('+gates.length+')</summary><table><tr><th>Requirement</th><th>Type</th><th>Mand.</th><th>Status</th><th>Resume evidence</th></tr>'+gateRows+'</table></details>':'')+
+    '<details><summary>Strengths ('+str.length+') & gaps ('+gaps.length+')</summary>'+strRows+'<div class="gaps"><b>Gaps:</b>'+gapRows+'</div></details>'+
+    (dimRows?'<details><summary>Suitability dimensions</summary><table><tr><th>Dimension</th><th>Score</th><th>Weight</th></tr>'+dimRows+'</table></details>':'')+
+    '</div>';
+}
+</script>
+</body>
+</html>

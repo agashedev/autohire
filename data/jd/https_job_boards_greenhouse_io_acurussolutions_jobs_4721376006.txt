@@ -1,0 +1,70 @@
+tain accurate and timely MIS reporting on productivity, quality, inventory aging, and financial outcomes; ensure a single source of truth with the US team.
+Clearly define and maintain the division of responsibilities between the onshore (US) RCM team and Acurus, including escalation paths, handoffs, and ownership of exceptions.
+Maintain current, auditable SOPs, desk-level procedures, and process maps for every workstream.
+3. People Leadership and Talent
+Lead, develop, and retain a large multi-layer team, building a strong bench of managers and team leads with clear succession plans for every critical role.
+Own workforce planning: capacity modeling, hiring plans, shift design, and FTE redeployment as volumes shift or automation reduces manual work.
+Maintain attrition, absenteeism, and engagement at or better than industry benchmarks for Chennai healthcare BPO.
+Build structured training programs covering new-hire onboarding, payer and specialty refreshers, compliance, and upskilling into higher-value work (analytics, automation support, complex denials).
+Foster a culture of accountability, ownership, and continuous improvement, with performance management that is fair, transparent, and consistent.
+4. Automation, AI, and Transformation
+Partner with Akido's IT, product, and automation teams to identify, prioritize, and implement automation opportunities (RPA, AI agents, voice AI for payer calls, auto-posting, intelligent work queues, denial prediction).
+Redesign workflows and roles as automation is introduced, ensuring the team evolves from high-volume manual processing to exception handling, oversight, and analytics.
+Evaluate and support adoption of new RCM tools and vendors, providing an operational perspective on fit, effort, and ROI.
+Support EHR/PM system transitions, data migrations, and new clinic or acquisition onboarding with minimal disruption to cash flow.
+5. Compliance, Security, and Quality
+Ensure full compliance with HIPAA, HITECH, and Akido's privacy and information security policies, including access controls, PHI handling, clean-desk policies, and incident reporting.
+Support internal and external audits (security, quality, payer, and client audits) and maintain audit-ready documentation at all times.
+Maintain and strengthen quality management systems, including QA sampling, error categorization, calibration, and corrective action plans.
+Ensure compliance with applicable Indian labor laws, statutory requirements, and company HR policies in partnership with HR and legal.
+6. Financial and Business Management
+Own the Acurus operating budget, including headcount, facilities, technology, and overhead; manage to cost-per-FTE and cost-to-collect targets.
+Identify efficiency gains and present business cases for investment.
+Partner with finance on accurate cost allocation and reporting to Akido.
+7. Stakeholder Management
+Serve as the primary point of accountability for RCM with Akido's US leadership.
+Build trusted, transparent relationships with the US RCM Director, clinic operations leaders, IT, finance, and compliance.
+Escalate risks early and come with options, not just problems.
+Key Performance Indicators
+Area
+Example Measures
+Cash & AR
+Net collection rate, days in AR, % AR > 90 / > 120 days, cash vs. target
+Claims & Denials
+Clean claim rate, first-pass resolution rate, denial rate, denial overturn rate, timely filing write-offs
+Productivity & Quality
+Productivity vs. standard, quality/accuracy %, inventory aging, SLA adherence
+People
+Voluntary attrition, absenteeism, internal promotion rate, training completion
+Cost & Transformation
+Cost-to-collect, cost per FTE, hours/FTEs released through automation
+Compliance
+Audit findings, security incidents, SOP currency
+Specific targets will be set with the VP of Operations during onboarding.
+Qualifications
+Required
+Bachelor's degree in commerce, business, life sciences, or a related field.
+15+ years of experience in US healthcare revenue cycle management, with at least 5–7 years in a senior leadership role (Senior Manager, AGM, or above) running an offshore RCM operation.
+Demonstrated experience leading teams of 150+ FTEs, including managers and team leads.
+Deep, hands-on knowledge of the end-to-end US revenue cycle for physician/professional billing in a multi-specialty setting.
+Strong working knowledge of Medicare, Medicaid (Medi-Cal experience strongly preferred), Medicare Advantage, managed care/capitation, and commercial payer rules.
+Proven track record of improving AR days, collections, and denial rates with measurable results.
+Experience presenting to and managing US executive stakeholders.
+Strong command of RCM metrics and data, with high proficiency in Excel and comfort with BI/reporting tools.
+Excellent written and spoken English; clear, direct communicator.
+Preferred
+MBA or postgraduate degree in management.
+Experience in a captive CBO (as opposed to only third-party BPO).
+Experience with NextGen, athenahealth, eClinicalWorks, Epic, or similar PM/EHR systems, and with clearinghouses such as Availity, Waystar, or Change Healthcare.
+Hands-on involvement in RPA, AI, or automation programs within RCM.
+Certifications such as CPC, CPB, CRCR (HFMA), or Lean Six Sigma Green/Black Belt.
+Experience with ISO 9001 / ISO 27001 or SOC 2 environments.
+Exposure to value-based care, FQHC, street medicine, or ECM programs.
+Core Competencies
+Business ownership: Thinks in terms of cash, cost, and outcomes, not just volume and productivity.
+Analytical rigor: Uses data to find root causes and make decisions; challenges assumptions.
+Transformation mindset: Welcomes automation and actively redesigns work around it.
+People leadership: Builds strong teams, develops leaders, and holds people accountable with respect.
+Integrity and compliance: Treats patient data and payer rules with the seriousness they require.
+Executive presence: Communicates crisply and credibly across cultures and time zones.
+Resilience: Stays steady and solution-focused under pressur

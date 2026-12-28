@@ -1,0 +1,5 @@
+skills/
+node_modules/
+
+# Per-portal persistent browser sessions contain private login cookies
+portal_profiles/

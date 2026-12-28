@@ -1,0 +1,5 @@
+﻿stage,file,records,status,detail,url_count,overlap_with_evaluated
+retrieved,fetched_jobs.json,81,READ,list,81,77
+ranked,ranked_jobs.json,50,READ,list,50,50
+evaluated,evaluations.json,77,READ,list,77,77
+search_results,search_results.json,322,READ,list,322,55

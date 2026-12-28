@@ -1,0 +1,6 @@
+{
+  "_comment": "Public employer job boards scanned by live discovery. Add a board slug here (no code change needed). Find a slug in the careers URL: boards.greenhouse.io/<slug>, jobs.lever.co/<slug>, jobs.ashbyhq.com/<slug>. Run CHECK_SOURCES.bat after editing to confirm each board is reachable.",
+  "greenhouse": ["acurussolutions", "americaresfoundationinc", "cleoindia", "cloudflare", "coherehealth", "ethoslife", "gitlab", "medallionakafirstlayerai", "neweratech", "pingidentity", "smartrent", "starrez", "zenoti", "bursonglobalcareers", "monks", "chargepoint", "robinhood"],
+  "lever": ["dutch", "economicmodeling", "jumpcloud", "kobie", "omnidian", "pattern", "paytm", "valgenesis", "jobgether"],
+  "ashby": ["Rosabella", "amperos", "coderabbit", "gainsight", "hackerone", "kognitos", "riveron", "second-nature", "sentilink", "upguard"]
+}

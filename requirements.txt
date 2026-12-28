@@ -1,0 +1,5 @@
+pdfplumber
+python-docx
+requests
+
+playwright>=1.50,<2

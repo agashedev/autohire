@@ -1,0 +1,226 @@
+{
+  "candidate": "Shruti Kollu",
+  "resume_source": "data/resume_shruti.txt (original, untailored)",
+  "searched_at": "2026-11-24 17:16:58",
+  "queries": [
+    "\"Agency Development Manager\" life insurance India site:linkedin.com",
+    "\"Zonal Agency Manager\" life insurance India site:linkedin.com",
+    "\"Persistency Manager\" life insurance India site:linkedin.com",
+    "\"Customer Retention Manager\" life insurance India site:linkedin.com",
+    "\"Bancassurance Operations Manager\" India site:linkedin.com",
+    "\"Agency Distribution Head\" life insurance India site:naukri.com",
+    "\"Renewal Persistency Head\" life insurance India site:naukri.com",
+    "\"Agency Operations Head\" insurance India site:naukri.com",
+    "\"Head Agency Development\" life insurance India",
+    "\"Collection Manager\" life insurance renewals India",
+    "\"Persistency Manager\" life insurance India",
+    "\"Renewal Collection Manager\" insurance India",
+    "\"Bancassurance Manager\" life insurance India",
+    "\"Agency Development Head\" life insurance India",
+    "\"Customer Retention Manager\" insurance India",
+    "\"Insurance Operations Manager\" life insurance India",
+    "\"Agency Manager\" life insurance India site:linkedin.com",
+    "\"Distribution Manager\" life insurance India"
+  ],
+  "results": [
+    {
+      "roleFamilyActual": "Life insurance agency development",
+      "eligible": true,
+      "eligibilityReason": "The role is in life insurance agency development, which matches Shruti's core function and seniority range.",
+      "scores": {
+        "roleFit": 90,
+        "seniorityFit": 85,
+        "responsibilityFit": 80,
+        "industryFit": 100,
+        "experienceFit": 95
+      },
+      "matchScore": 87,
+      "confidence": "Medium",
+      "confidenceReason": "The JD snippet is very brief and doesn't provide detailed responsibilities, making it difficult to assess full fit.",
+      "strengths": [
+        "Shruti has 14+ years of experience as an Agency Development Leader at HDFC Life, which matches the Agency Development Manager role",
+        "She has extensive experience in agency distribution development and recruitment campaigns, which aligns with driving insurance sales",
+        "Her background includes managing teams of up to 26 members, which fits the leadership requirements of an ADM role",
+        "She has expertise in recruitment funnel strategy and performance monitoring, which are key for agency development"
+      ],
+      "gaps": [
+        "The JD snippet doesn't provide enough detail about specific responsibilities or requirements to identify any significant gaps"
+      ],
+      "recommendation": "Strong match",
+      "summary": "Shruti is an excellent match for the Agency Development Manager role with her 14+ years of experience in life insurance agency development, team leadership, and recruitment strategy. Her background at HDFC Life as a Zonal Agency Development Manager directly aligns with the position requirements.",
+      "url": "https://in.linkedin.com/jobs/view/agency-development-manager-adm-life-insurance-at-niyukti-systems-inc-4492564434",
+      "company": "Niyukti Systems, Inc",
+      "title": "Agency Development Manager (ADM) Life Insurance at Niyukti Systems, Inc",
+      "snippet": "As an Agency Development Manager (ADM) in the Life Insurance sector, you will play a pivotal role in driving insurance sales through ...",
+      "host": "in.linkedin.com",
+      "query": "\"Agency Development Manager\" life insurance India site:linkedin.com"
+    },
+    {
+      "roleFamilyActual": "Life insurance agency development manager",
+      "eligible": true,
+      "eligibilityReason": "Role is in life insurance agency development with mid-senior operations leadership level.",
+      "scores": {
+        "roleFit": 85,
+        "seniorityFit": 90,
+        "responsibilityFit": 80,
+        "industryFit": 100,
+        "experienceFit": 100
+      },
+      "matchScore": 87,
+      "confidence": "Medium",
+      "confidenceReason": "JD is thin with only title and location, but aligns with core experience.",
+      "strengths": [
+        "14+ years in life insurance agency development/distribution (HDFC Life, Max Life, Pramerica) matches Agency Development Manager role",
+        "Zonal Agency Development Manager experience at HDFC Life directly matches Agency Development Manager title",
+        "Team management of 26/15/12-member teams matches mid-senior operations leadership requirement",
+        "Experience in agency distribution expansion and recruitment campaigns matches agency development function",
+        "Expertise in persistency improvement and renewal collections supports agency development role"
+      ],
+      "gaps": [
+        "Role requires Pune location but candidate is open to remote-from-India",
+        "JD lacks detailed responsibilities to confirm exact scope match"
+      ],
+      "recommendation": "Strong match",
+      "summary": "Shruti is an excellent fit for the Agency Development Manager role with her 14+ years of life insurance agency development experience, team leadership, and proven track record in distribution expansion and persistency improvement.",
+      "url": "https://in.linkedin.com/jobs/view/agency-development-manager-at-icici-life-insurance-limited-4483969638",
+      "company": "ICICI Life Insurance Limited",
+      "title": "Agency Development Manager at ICICI Life Insurance Limited",
+      "snippet": "Apply for Agency Development Manager at ICICI Life Insurance Limited in Pune Division, Maharashtra, India. Full-time Mid-Senior level role.",
+      "host": "in.linkedin.com",
+      "query": "\"Agency Development Manager\" life insurance India site:linkedin.com"
+    },
+    {
+      "roleFamilyActual": "Life insurance agency development manager",
+      "eligible": true,
+      "eligibilityReason": "The role is for an Agency Development Manager in Life Insurance with sales experience requirements matching Shruti's core function and seniority level.",
+      "scores": {
+        "roleFit": 85,
+        "seniorityFit": 90,
+        "responsibilityFit": 80,
+        "industryFit": 100,
+        "experienceFit": 95
+      },
+      "matchScore": 87,
+      "confidence": "Medium",
+      "confidenceReason": "The job posting is very brief and lacks detailed responsibilities, making it difficult to fully assess fit beyond the title and basic requirements.",
+      "strengths": [
+        "14+ years of experience in Life Insurance (Shruti's resume) matches the 4-14 years experience requirement (JD)",
+        "Current role as Zonal Agency Development Manager at HDFC Life (Shruti's resume) directly matches the Agency Development Manager title (JD)",
+        "Expertise in Agency Channel Expansion and Sales Productivity Uplift (Shruti's resume) aligns with the sales and agency channel focus (JD)",
+        "Experience managing agency teams and driving distribution (Shruti's resume) fits the agency development responsibilities implied by the title (JD)"
+      ],
+      "gaps": [
+        "The job posting is too vague to confirm specific responsibilities beyond the title",
+        "Cannot verify if the role includes the transformation, analytics, or HNI focus that Shruti has experience with"
+      ],
+      "recommendation": "Strong match",
+      "summary": "Shruti is an excellent fit for this Agency Development Manager role in Life Insurance, given her extensive experience in agency development, team leadership, and distribution in the life insurance industry.",
+      "url": "https://in.linkedin.com/jobs/view/job-agency-development-manager-life-insurance-good-salary-at-niyukti-systems-inc-4429017284",
+      "company": "Niyukti Systems Inc",
+      "title": "JOB Agency Development Manager Life Insurance Good salary",
+      "snippet": "Agency Development Manager Life Insurance Good salary. Industry: Life Insurance Experience Required: 4 to 14 years in Sales (Agency Channel experience ...",
+      "host": "in.linkedin.com",
+      "query": "\"Agency Development Manager\" life insurance India site:linkedin.com"
+    },
+    {
+      "roleFamilyActual": "Life insurance agency development manager",
+      "eligible": true,
+      "eligibilityReason": "Role is in life insurance agency development/distribution operations with mid-senior manager-level seniority",
+      "scores": {
+        "roleFit": 85,
+        "seniorityFit": 90,
+        "responsibilityFit": 80,
+        "industryFit": 100,
+        "experienceFit": 95
+      },
+      "matchScore": 86,
+      "confidence": "Medium",
+      "confidenceReason": "Job posting is very brief with limited details on specific responsibilities",
+      "strengths": [
+        "14+ years experience in life insurance agency development/distribution (resume) matches Agency Development Manager role (JD)",
+        "Zonal Agency Development Manager title at HDFC Life (resume) matches Agency Development Manager seniority (JD)",
+        "Experience managing agency distribution across multiple clusters (resume) matches agency development function (JD)",
+        "Expertise in recruitment campaigns and financial consultant hiring (resume) aligns with agency development responsibilities (JD)",
+        "Proven track record in team management of 26/15/12 members (resume) matches mid-senior leadership requirements (JD)"
+      ],
+      "gaps": [
+        "Job location specified as Noida but candidate prefers Delhi NCR - may require discussion",
+        "Limited details in job posting about specific systems or tools requirements"
+      ],
+      "recommendation": "Strong match",
+      "summary": "Shruti is an excellent match for this Agency Development Manager role with her 14+ years of life insurance agency development experience, team leadership, and proven results in distribution expansion and recruitment campaigns.",
+      "url": "https://in.linkedin.com/jobs/view/agency-development-manager-adm-life-insurance-at-niyukti-systems-inc-4492553726",
+      "company": "Niyukti Systems, Inc",
+      "title": "Agency Development Manager (ADM) Life Insurance at Niyukti Systems, Inc",
+      "snippet": "Apply for Agency Development Manager (ADM) Life Insurance at Niyukti Systems, Inc in Noida, Uttar Pradesh, India. Full-time Mid-Senior level ...",
+      "host": "in.linkedin.com",
+      "query": "\"Agency Development Manager\" life insurance India site:linkedin.com"
+    },
+    {
+      "roleFamilyActual": "Life Insurance agency development manager",
+      "eligible": true,
+      "eligibilityReason": "Role is in life insurance agency development/distribution, which matches Shruti's core function and seniority range.",
+      "scores": {
+        "roleFit": 85,
+        "seniorityFit": 75,
+        "responsibilityFit": 80,
+        "industryFit": 95,
+        "experienceFit": 90
+      },
+      "matchScore": 84,
+      "confidence": "Medium",
+      "confidenceReason": "JD is very brief and lacks detailed responsibilities, making it hard to fully assess fit.",
+      "strengths": [
+        "Shruti has 14+ years of experience in life insurance agency development (HDFC Life, Max Life, Pramerica) which exceeds the JD's 3-10 year requirement",
+        "Shruti's current role as Zonal Agency Development Manager directly matches the JD's Agency Development Manager title",
+        "Shruti has extensive experience in driving agency distribution development and recruitment campaigns as mentioned in her HDFC Life role",
+        "Shruti has managed teams of 26, 15, and 12 members, demonstrating leadership capability for managing agency teams"
+      ],
+      "gaps": [
+        "JD mentions CTC of 2-4 Lac which is significantly lower than what a 14+ years experienced professional would typically expect",
+        "JD is very brief and lacks detailed responsibilities, making it difficult to confirm full alignment"
+      ],
+      "recommendation": "Apply",
+      "summary": "Shruti is an excellent match for this Agency Development Manager role in life insurance with her 14+ years of experience in agency development, team management, and distribution leadership, though the lower CTC range is a potential concern.",
+      "url": "https://in.linkedin.com/jobs/view/hiring-job-agency-development-manager-life-insurance-salary-4-5lac-at-niyukti-systems-inc-4450903098",
+      "company": "Niyukti Systems Inc",
+      "title": "HIRING JOB Agency Development Manager",
+      "snippet": "Hiring Agency Development Manager (ADM) | Life Insurance Exp- Min 3 Year to 10 Year CTC - 2 to 4 Lac Job Responsibilities. Drive Life Insurance sales ...",
+      "host": "in.linkedin.com",
+      "query": "\"Agency Development Manager\" life insurance India site:linkedin.com"
+    },
+    {
+      "roleFamilyActual": "Bancassurance sales relationship management",
+      "eligible": true,
+      "eligibilityReason": "The role is in life insurance operations (bancassurance) and at manager level, matching Shruti's experience and seniority range.",
+      "scores": {
+        "roleFit": 75,
+        "seniorityFit": 90,
+        "responsibilityFit": 70,
+        "industryFit": 100,
+        "experienceFit": 95
+      },
+      "matchScore": 78,
+      "confidence": "Medium",
+      "confidenceReason": "The JD snippet is thin and doesn't provide full details on responsibilities, but the core function aligns with Shruti's bancassurance experience.",
+      "strengths": [
+        "Shruti has experience managing bancassurance operations at Pramerica Life (responsible for collections and persistency for Banca channels) and the role requires managing banking relationships to drive insurance sales.",
+        "Shruti has team management experience (26/15/12-member teams) which aligns with the manager-level responsibility.",
+        "Shruti has experience with bancassurance systems (Bancs) which is relevant to this role.",
+        "Shruti's 14+ years in life insurance operations meets the experience requirement."
+      ],
+      "gaps": [
+        "The JD focuses on sales relationship management with banks, while Shruti's bancassurance experience was more on operations and collections side.",
+        "The JD snippet doesn't mention team size or specific responsibilities, making it hard to fully assess fit."
+      ],
+      "recommendation": "Apply",
+      "summary": "Shruti is a strong fit for this Bancassurance Manager role given her extensive experience in life insurance operations, bancassurance channel management, and team leadership. While the JD is thin, her background aligns well with the core responsibilities.",
+      "url": "https://in.linkedin.com/jobs/view/bancassurance-manager-at-hdfc-life-4415172883",
+      "company": "HDFC Life",
+      "title": "Bancassurance Manager at HDFC Life",
+      "snippet": "The Bancassurance Manager will be responsible for managing and developing a productive relationship with banking partners to drive insurance sales. Core ... Read more",
+      "host": "in.linkedin.com",
+      "query": "\"Bancassurance Manager\" life insurance India"
+    }
+  ]
+}

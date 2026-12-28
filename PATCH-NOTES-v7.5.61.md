@@ -1,0 +1,13 @@
+# AutoHire v7.5.61 — fixes from your ILJIN / Jumpcloud screenshots
+
+| # | You saw | Cause | Fix |
+|---|---|---|---|
+| 1 | Score bars Role fit / Seniority / … all 0 | The card still drew 5 bars from an old scoring format that the new evaluator does not fill | Matching jobs now use the **same full analysis view as "Excluded by eligibility checks"**: summary, eligibility checks, mandatory requirements table, strengths & gaps (with severity), tailoring, score breakdown with readable names, and "why the score is not higher" |
+| 2 | 91 % with two real gaps listed | Gaps were only text; nothing forced the number to agree | Every gap now has a severity (major / moderate / minor) and a dimension. Affected dimensions are lowered, and the overall score is capped: 1 major gap ≤ 79, 2 major ≤ 69, 2 moderate ≤ 84, 3 moderate ≤ 79. The breakdown shows each adjustment ("Industry fit lowered 91 → 70…"). The ILJIN case would now land at 84 or lower (69 or lower if the model calls the gaps major) |
+| 3 | Research button failed with HTTP 429 | The research used Gemini's *grounded Google Search* tool, which has its own quota separate from normal calls (so searches worked while research did not). Also a changed key in `.env` needed a restart | Research now runs on **real Google results via your SearchApi (or SerpApi) key**, summarised by Gemini, with source links; falls back to Gemini grounded search, then to a clearly-labelled "model knowledge only" brief. **.env changes (new key) apply immediately**, no restart. Top 10 matches are **researched automatically** (switch in the results panel). The misleading "sourced via LinkedIn" note is gone |
+| 4 | Tailored resume thin | The old generator mostly reused your text | New **"Create detailed tailored resume"** (AI): job-targeted summary, JD-vocabulary competencies, every role rewritten toward the job, ATS-safe format, with a **requirement-coverage table** and a **"do not claim"** list. Server-side checks reject any invented figure, keep dates from your resume, drop competencies your resume doesn't evidence. Word/PDF downloads use it |
+| 5 | Two formats | — | One format (see 1) |
+| — | `charmap codec can't encode …` on 2 of 150 jobs | Cache files were written without UTF-8 on Windows; characters like the non-breaking hyphen crashed them | All cache/config reads and writes are explicit UTF-8 |
+
+Tests: `test_v7561_quality.py` and an extended `test_v7558_ui.py` (29/29 test files pass offline). Not yet run against live Gemini/SearchApi.
+**Point 6 (three search modes) is not built yet — waiting for your answers to the questions in chat.**

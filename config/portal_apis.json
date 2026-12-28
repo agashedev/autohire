@@ -1,0 +1,38 @@
+{
+  "_comment": "Extra licensed job-API providers. Edit freely; no code change needed. Placeholders: {query} {location} {country}. Keys come from .env, never from this file. After editing run: python scripts/check_portal_apis.py --raw",
+  "rapidapi": [
+    {
+      "name": "naukri_scraper_api",
+      "label": "Naukri Jobs Scraper & API (RapidAPI)",
+      "enabled": false,
+      "verified": false,
+      "note": "Open the API on rapidapi.com > Endpoints > pick the search endpoint > copy HOST (x-rapidapi-host) and PATH from the Python snippet. Set enabled=true.",
+      "host": "",
+      "path": "",
+      "method": "GET",
+      "params": {"keyword": "{query}", "location": "{location}"},
+      "list_path": "",
+      "portal": "Naukri"
+    },
+    {
+      "name": "daily_international",
+      "label": "Daily International jobs (RapidAPI)",
+      "enabled": false,
+      "verified": false,
+      "note": "Same procedure: copy host + path + the param names from the endpoint's Python snippet.",
+      "host": "",
+      "path": "",
+      "method": "GET",
+      "params": {"query": "{query}", "location": "{location}"},
+      "list_path": "",
+      "portal": ""
+    }
+  ],
+  "apify": {
+    "actor": "scrapesage/naukri-scraper",
+    "label": "Apify Naukri actor",
+    "input": {"keyword": "{query}", "location": "{location}", "maxJobs": 30, "jobAge": 14, "fetchDetails": false, "sortBy": "date"},
+    "portal": "Naukri",
+    "note": "Any Apify actor works if you match its input fields; check the actor's Input tab. Output field names are mapped tolerantly."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_comment": "Optional candidate-specific defaults used by the evaluator prompt ONLY when the user supplied no target roles in preferences. Edit or clear these for a different candidate. Leave defaultTargets empty ([]) to rely purely on roles inferred from the resume.",
+  "defaultTargets": [
+    "Director / VP / Head of Operations",
+    "Customer Experience / Customer Operations leadership",
+    "Customer Success leadership",
+    "Sales Operations / Revenue Operations leadership",
+    "Business Transformation / Process Excellence leadership",
+    "BPO / BPM / Contact Centre leadership"
+  ],
+  "interpretationNote": "IMPORTANT CAREER-FAMILY INTERPRETATION: Customer Experience, Customer Operations, Customer Success, client retention, account growth, service delivery, sales/revenue operations and business transformation are valid adjacent leadership paths for this candidate when the actual responsibilities match the documented experience. Do NOT automatically reject a Customer Success or CX role merely because it is not labelled BPO/contact-centre. Distinguish product-led SaaS Customer Success requiring product adoption/renewals ownership from customer operations/retention leadership; score the actual overlap and identify specific gaps instead of blanket exclusion.",
+  "homeCountry": "India",
+  "locationPreferences": {
+    "_comment": "Your job-location priorities. Edit freely (restart AutoHire). Tier 1 = best. Cities are matched by name (common spellings handled).",
+    "homeBase": "Delhi, India",
+    "acceptRemote": true,
+    "acceptHybrid": true,
+    "preferredCities": [
+      "Noida",
+      "Delhi",
+      "Hyderabad",
+      "Visakhapatnam",
+      "Nagpur",
+      "Ahmedabad"
+    ],
+    "nearbyCities": [
+      "Gurugram",
+      "Gurgaon",
+      "Ghaziabad",
+      "Faridabad",
+      "Greater Noida",
+      "Delhi NCR",
+      "NCR",
+      "Gandhinagar",
+      "Secunderabad"
+    ],
+    "foreignPolicy": "remote_only",
+    "foreignPolicy_options": "remote_only = keep roles abroad only when remote/work-from-anywhere (flagged: confirm with recruiter); include = also evaluate on-site roles abroad; exclude = drop everything abroad",
+    "foreignShareOfShortlist": 0.25
+  }
+}

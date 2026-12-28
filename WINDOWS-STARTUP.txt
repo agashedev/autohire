@@ -1,0 +1,11 @@
+AUTOHIRE WINDOWS STARTUP
+
+1. Extract the complete ZIP to a normal writable folder (do not run from inside the ZIP).
+2. Double-click start.bat in the extracted AutoHire folder.
+3. A persistent black console titled 'AutoHire - Startup Console' should appear.
+4. Keep that console open. AutoHire opens at http://localhost:8000/AutoHire.html.
+5. If startup fails, the console remains open and displays the actual error. Copy the error text for support.
+
+The launcher creates a private .venv inside the project and installs requirements there. It does not require global pip installs. First run needs internet access to install Python packages and Playwright Chromium.
+
+If no console appears at all, right-click start.bat > Properties and check whether Windows shows an Unblock checkbox; unblock it if present, then retry. Also ensure the ZIP was fully extracted.

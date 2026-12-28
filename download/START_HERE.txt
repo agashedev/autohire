@@ -1,0 +1,37 @@
+AutoHire — Quick Start
+======================
+
+Pick the launcher for your operating system and DOUBLE-CLICK it.
+(Or, if your file manager asks, choose "Run" / "Open in Terminal".)
+
+  • macOS   →  start-AutoHire.command
+  • Linux   →  start-AutoHire.sh        (double-click, or run:  bash start-AutoHire.sh)
+  • Windows →  start-AutoHire.bat
+
+That's it. The launcher:
+  1. finds Python 3 on your computer,
+  2. starts the AutoHire companion server,
+  3. waits a moment until it is ready,
+  4. opens http://localhost:8000/AutoHire.html in your browser automatically.
+
+A small terminal/command window will stay open while you use the tool.
+CLOSE THAT WINDOW (or press Ctrl+C) to stop the server when you're done.
+
+Notes
+-----
+• First time only: macOS may say "'start-AutoHire.command' cannot be opened
+  because it is from an unidentified developer."  Fix: right-click the file →
+  "Open" → confirm.  You only do this once.
+• If Python 3 is not installed, the launcher will tell you and link to
+  https://www.python.org/downloads/
+• To use a different port:  bash start-AutoHire.sh 8080   (or  start-AutoHire.bat 8080)
+• Don't open AutoHire.html by double-clicking it directly — the launcher is the
+  supported way to start the tool.
+
+Fallback (if a launcher ever misbehaves)
+----------------------------------------
+Open a terminal in the project folder and run:
+
+    python3 scripts/server.py
+
+then open http://localhost:8000/AutoHire.html in your browser.

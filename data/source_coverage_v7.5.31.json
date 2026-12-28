@@ -1,0 +1,42 @@
+{
+  "active_automated_sources": [
+    {
+      "source": "Greenhouse public Job Board API",
+      "configured_employer_boards": 13,
+      "status": "active"
+    },
+    {
+      "source": "Lever public Postings API",
+      "configured_employer_boards": 8,
+      "status": "active"
+    },
+    {
+      "source": "Ashby public Job Posting API",
+      "configured_employer_boards": 10,
+      "status": "active"
+    }
+  ],
+  "planned_portals_not_yet_integrated": [
+    "LinkedIn",
+    "Naukri",
+    "Indeed India",
+    "IIMJobs",
+    "Foundit",
+    "Shine",
+    "Instahyre",
+    "TimesJobs",
+    "Google Jobs",
+    "Glassdoor",
+    "Adzuna",
+    "Jooble",
+    "We Work Remotely",
+    "Himalayas",
+    "Remote OK",
+    "Remotive",
+    "Working Nomads",
+    "Wellfound",
+    "Remote.co",
+    "Workday"
+  ],
+  "note": "Portal URL recognition/JD fetching is not equivalent to automated discovery integration. Do not present planned sources as active."
+}

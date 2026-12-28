@@ -1,0 +1,812 @@
+[
+  {
+    "source": "Adzuna",
+    "type": "Aggregator",
+    "url": "",
+    "status": "API key required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Arbeitnow Germany",
+    "type": "Aggregator",
+    "url": "https://www.arbeitnow.com/api/job-board-api",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 300,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Arbeitnow UK",
+    "type": "Aggregator",
+    "url": "https://www.arbeitnow.co.uk/api/job-board-api",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 100,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:29"
+  },
+  {
+    "source": "Himalayas page 1",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=0",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 10",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=180",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:29"
+  },
+  {
+    "source": "Himalayas page 2",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=20",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 3",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=40",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 4",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=60",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 5",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=80",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 6",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=100",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 7",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=120",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 8",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=140",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Himalayas page 9",
+    "type": "Aggregator",
+    "url": "https://himalayas.app/jobs/api?limit=20&offset=160",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 20,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Jobicy",
+    "type": "Aggregator",
+    "url": "https://jobicy.com/api/v2/remote-jobs?count=200",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 100,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:29"
+  },
+  {
+    "source": "Jooble",
+    "type": "Aggregator",
+    "url": "",
+    "status": "API key required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "RemoteOK",
+    "type": "Aggregator",
+    "url": "https://remoteok.com/api",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 99,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:30"
+  },
+  {
+    "source": "Remotive",
+    "type": "Aggregator",
+    "url": "https://remotive.com/api/remote-jobs?limit=200",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 14,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:Rosabella",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/Rosabella?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 2,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:26"
+  },
+  {
+    "source": "Ashby:amperos",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/amperos?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 21,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:coderabbit",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/coderabbit?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 61,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:gainsight",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/gainsight?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 22,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:hackerone",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/hackerone?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 13,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:kognitos",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/kognitos?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 3,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:riveron",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/riveron?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 60,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:second-nature",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/second-nature?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 4,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:sentilink",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/sentilink?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 42,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Ashby:upguard",
+    "type": "Employer ATS",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/upguard?includeCompensation=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 18,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:28"
+  },
+  {
+    "source": "Greenhouse:acurussolutions",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/acurussolutions/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 10,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:americaresfoundationinc",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/americaresfoundationinc/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 7,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:bursonglobalcareers",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/bursonglobalcareers/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 185,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:24"
+  },
+  {
+    "source": "Greenhouse:chargepoint",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/chargepoint/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 45,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:24"
+  },
+  {
+    "source": "Greenhouse:cleoindia",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/cleoindia/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 12,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:cloudflare",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+    "status": "Connection/parse error",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "JSONDecodeError: Unterminated string starting at: line 1 column 7973248 (char 7973247)",
+    "checked_at": "2026-12-06 17:19:26"
+  },
+  {
+    "source": "Greenhouse:coherehealth",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/coherehealth/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 54,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:ethoslife",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ethoslife/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 71,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:gitlab",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 231,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:26"
+  },
+  {
+    "source": "Greenhouse:medallionakafirstlayerai",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/medallionakafirstlayerai/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 9,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:monks",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/monks/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 312,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:26"
+  },
+  {
+    "source": "Greenhouse:neweratech",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/neweratech/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 70,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Greenhouse:pingidentity",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/pingidentity/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 68,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:robinhood",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 179,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:25"
+  },
+  {
+    "source": "Greenhouse:smartrent",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/smartrent/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 9,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:starrez",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/starrez/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 10,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:22"
+  },
+  {
+    "source": "Greenhouse:zenoti",
+    "type": "Employer ATS",
+    "url": "https://boards-api.greenhouse.io/v1/boards/zenoti/jobs?content=true",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 51,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:24"
+  },
+  {
+    "source": "Lever:dutch",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/dutch?mode=json",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 30,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:33"
+  },
+  {
+    "source": "Lever:economicmodeling",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/economicmodeling?mode=json",
+    "status": "Connection/parse error",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "TimeoutError: The read operation timed out",
+    "checked_at": "2026-12-06 17:19:31"
+  },
+  {
+    "source": "Lever:jobgether",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/jobgether?mode=json",
+    "status": "Connection/parse error",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "JSONDecodeError: Unterminated string starting at: line 1 column 7994593 (char 7994592)",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Lever:jumpcloud",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/jumpcloud?mode=json",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 37,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:32"
+  },
+  {
+    "source": "Lever:kobie",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/kobie?mode=json",
+    "status": "Connection/parse error",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "TimeoutError: The read operation timed out",
+    "checked_at": "2026-12-06 17:19:31"
+  },
+  {
+    "source": "Lever:omnidian",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/omnidian?mode=json",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 12,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Lever:pattern",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/pattern?mode=json",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 87,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:33"
+  },
+  {
+    "source": "Lever:paytm",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/paytm?mode=json",
+    "status": "HTTP blocked/error",
+    "http_status": 502,
+    "jobs_returned": null,
+    "detail": "HTTP Error 502: Bad Gateway",
+    "checked_at": "2026-12-06 17:19:31"
+  },
+  {
+    "source": "Lever:valgenesis",
+    "type": "Employer ATS",
+    "url": "https://api.lever.co/v0/postings/valgenesis?mode=json",
+    "status": "Reachable — jobs returned",
+    "http_status": 200,
+    "jobs_returned": 11,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:27"
+  },
+  {
+    "source": "Bayt",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Built In",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "CareerBuilder",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Careers24",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Cutshort",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Dice",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Glassdoor",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "GulfTalent",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Hirist",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "IIMJobs",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Indeed",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Instahyre",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "JobStreet",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "JobsDB",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Jora",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "LinkedIn",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Monster",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Naukri",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "NaukriGulf",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "SEEK",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Shine",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "TimesJobs",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Welcome to the Jungle / Otta",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Wellfound",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "Workable hosted career sites",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "ZipRecruiter",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "eFinancialCareers",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  },
+  {
+    "source": "foundit",
+    "type": "Portal",
+    "url": "",
+    "status": "Not integrated — authorised search connector required",
+    "http_status": null,
+    "jobs_returned": null,
+    "detail": "",
+    "checked_at": "2026-12-06 17:19:38"
+  }
+]

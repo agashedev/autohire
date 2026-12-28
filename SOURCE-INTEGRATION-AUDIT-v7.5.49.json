@@ -1,0 +1,272 @@
+{
+  "auditDate": "2026-12-06",
+  "configuredEmployerBoards": {
+    "greenhouse": [
+      "acurussolutions",
+      "americaresfoundationinc",
+      "cleoindia",
+      "cloudflare",
+      "coherehealth",
+      "ethoslife",
+      "gitlab",
+      "medallionakafirstlayerai",
+      "neweratech",
+      "pingidentity",
+      "smartrent",
+      "starrez",
+      "zenoti",
+      "bursonglobalcareers",
+      "monks",
+      "chargepoint",
+      "robinhood"
+    ],
+    "lever": [
+      "dutch",
+      "economicmodeling",
+      "jumpcloud",
+      "kobie",
+      "omnidian",
+      "pattern",
+      "paytm",
+      "valgenesis",
+      "jobgether"
+    ],
+    "ashby": [
+      "Rosabella",
+      "amperos",
+      "coderabbit",
+      "gainsight",
+      "hackerone",
+      "kognitos",
+      "riveron",
+      "second-nature",
+      "sentilink",
+      "upguard"
+    ]
+  },
+  "aggregators": [
+    {
+      "name": "RemoteOK",
+      "status": "Implemented in code; public feed reachable in external check",
+      "credentials": "No key",
+      "notes": "Live runtime from user's PC still needs confirmation."
+    },
+    {
+      "name": "Jobicy",
+      "status": "Implemented in code; endpoint not independently verified in this audit",
+      "credentials": "No key",
+      "notes": "Web inspection tool could not retrieve endpoint; not proof of outage."
+    },
+    {
+      "name": "Remotive",
+      "status": "Implemented in code; endpoint not independently verified in this audit",
+      "credentials": "No key",
+      "notes": "Web inspection tool could not retrieve endpoint; not proof of outage."
+    },
+    {
+      "name": "Himalayas",
+      "status": "Implemented in code; endpoint not independently verified in this audit",
+      "credentials": "No key",
+      "notes": "Web inspection tool could not retrieve endpoint; not proof of outage."
+    },
+    {
+      "name": "Arbeitnow Germany",
+      "status": "Implemented in code; public feed reachable in external check",
+      "credentials": "No key",
+      "notes": "Live runtime from user's PC still needs confirmation."
+    },
+    {
+      "name": "Arbeitnow UK",
+      "status": "Implemented in code; public feed reachable in external check",
+      "credentials": "No key",
+      "notes": "Live runtime from user's PC still needs confirmation."
+    },
+    {
+      "name": "Adzuna",
+      "status": "Conditional connector",
+      "credentials": "ADZUNA_APP_ID + ADZUNA_APP_KEY",
+      "notes": "Code supports India, US, UK, UAE and Australia; no credentials provided/tested."
+    },
+    {
+      "name": "Jooble",
+      "status": "Conditional connector",
+      "credentials": "JOOBLE_API_KEY",
+      "notes": "Code supports India queries; no credential provided/tested."
+    }
+  ],
+  "portals": [
+    {
+      "name": "Naukri",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only; no authorised listing connector."
+    },
+    {
+      "name": "LinkedIn",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "No public general job-search API in this product; partner/authorised integration required."
+    },
+    {
+      "name": "Indeed",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "Login does not feed jobs into AutoHire; authorised publisher/partner route required."
+    },
+    {
+      "name": "IIMJobs",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "foundit",
+      "region": "India",
+      "status": "Blocked in observed browser test",
+      "reason": "User screenshot shows EdgeSuite access-denied response; no listing connector."
+    },
+    {
+      "name": "Shine",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "TimesJobs",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "Instahyre",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "Cutshort",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "Hirist",
+      "region": "India",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "Wellfound",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "Glassdoor",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "Portal shortcut/session profile only."
+    },
+    {
+      "name": "ZipRecruiter",
+      "region": "US",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Monster",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "CareerBuilder",
+      "region": "US",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Dice",
+      "region": "US",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Built In",
+      "region": "US",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Welcome to the Jungle / Otta",
+      "region": "UK + Global",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Jora",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "JobStreet",
+      "region": "APAC",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "SEEK",
+      "region": "Australia / NZ",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "GulfTalent",
+      "region": "Middle East",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Bayt",
+      "region": "Middle East",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "NaukriGulf",
+      "region": "Middle East",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "eFinancialCareers",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "JobsDB",
+      "region": "APAC",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Careers24",
+      "region": "Africa",
+      "status": "Not integrated",
+      "reason": "No connector implemented."
+    },
+    {
+      "name": "Workable hosted career sites",
+      "region": "Global",
+      "status": "Not integrated",
+      "reason": "Not a single portal; requires company-specific board URL/API access."
+    }
+  ],
+  "limitations": [
+    "No authenticated portal listings imported",
+    "Not all 36 ATS board endpoints live-probed from user's Windows PC",
+    "No claim of 90% coverage"
+  ]
+}

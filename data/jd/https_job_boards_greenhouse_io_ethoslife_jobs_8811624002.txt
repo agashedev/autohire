@@ -1,0 +1,32 @@
+ny on a mission to protect families by democratizing access to life insurance and empowering agents at scale. With its robust three-sided technology platform, Ethos is transforming the life insurance experience for consumers, agents, and carriers alike. Ethos offers instant, accessible products and a seamless online process that requires no medical exams and just a few health questions; it eliminates traditional barriers, making it easier than ever for everyone to protect their families. Ethos is redefining how life insurance is bought, sold, and underwritten. About the role
+Ethos is building a People organization that scales through both talent and technology, and this role sets the direction for how we get there. As Director, Global People Operations & AI, you'll own how People services are delivered worldwide: the Global People Services team, the operating model that supports every employee, and the automation and enablement strategy for the entire People organization. You'll define and stand up a tiered service model that moves work fluidly from self-service, to shared services, to experts, and you'll set the vision for where AI agents and automation handle repeatable work so our people can focus on judgment, complexity, and experience. You'll lead a growing team, partner with HR Technology, IT, Legal, and People leaders across regions, and build the governance and controls that let us scale responsibly. This is a strategic, hands-on leadership role for someone who can design an operating model and then make it real.
+Duties and Responsibilities:
+Own the strategy and multi-year roadmap for Global People Operations, defining how the People organization delivers services across all regions.
+Lead the Global People Services team, setting standards, service levels, quality, and coverage across geographies.
+Set the direction for automation and enablement across the global People organization, establishing an operating model where AI agents and automation carry repeatable work and people own judgment and experience.
+Design and implement a tiered service model spanning self-service (knowledge, portals, and AI assistants), shared services (People Ops handling routine and mid-complexity cases), and experts (centers of excellence and senior partners for complex work), with clear routing and escalation.
+Build the governance framework for AI and automation in People Ops: guardrails, human-in-the-loop controls, privacy, security, auditability, and compliance across jurisdictions.
+Define and own the metrics that measure success: service levels, case deflection, cycle time, cost-to-serve, accuracy, and employee experience, reporting outcomes to leadership and using them to prioritize investment.
+Lead and coach the People Operations team, including the People Product Managers, building capability in process design, agent oversight, and service delivery.
+Partner with HR Technology, IT, Legal, Finance, and People leaders to align global systems, data, and processes, and to advance operations through automation.
+Own change management and adoption for new processes, automations, and the tiered service model across regions and cultures.
+Ensure global compliance and data governance across the markets where Ethos operates.
+Manage vendors, budget, and the tooling roadmap for People Operations and shared services.
+Continuously scale and improve the operating model as Ethos grows and enters new markets.
+Qualifications and Skills:
+10+ years in People/HR Operations, shared services, or people/business operations, including several years leading teams.
+Proven experience building or running a People/HR shared services function and a tiered service model (self-service, shared services, experts).
+Track record setting automation and enablement strategy and deploying AI or agentic solutions in an operations context.
+Strong operating discipline: service-level management, metrics, cost-to-serve, and capacity planning.
+Experience operating globally across multiple countries, with a working knowledge of regional compliance and data-privacy requirements.
+Excellent leadership, stakeholder-management, and executive communication skills.
+Working understanding of AI governance: privacy, fairness, security, auditability, and human oversight designed-in from the start.
+Change-management expertise, with the ability to drive adoption at scale across a distributed organization.
+Sound judgment in handling sensitive, confidential, and high-stakes situations.
+Bachelor's degree required; relevant certifications preferred.
+#LI-Hybrid
+#LI-KP2
+Don’t meet every single requirement? If you’re excited about this role but your past experience doesn’t align perfectly with every qualification in the job description, we encourage you to apply anyway. At Ethos we are dedicated to building a diverse, inclusive and authentic workplace.
+We are an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. Pursuant to the SF Fair Chance Ordinance, we will consider employment for qualified applicants with arrests and conviction records.
+To learn more about what information we collect and how it may be used, please refer to our  California Candidate Privacy Notice .
+Recruitment Notice: Please be aware of recruitment scams. All legitimate communication from our team will only come from email addresses ending in @ethos.com or @getethos.com. We will never ask for payment, banking details, or sensitive personal information during the hiring process. If you are contacted by someone claiming to represent us from a different email address, please treat it as fraudulent. Create a Job Alert Interested in building your career at Ethos Life? Get future opportunities sent straight to your email. Create alert Apply for this job * indicates a required field Autofill my application First Name * Last Name * Preferred First Name * Email * 

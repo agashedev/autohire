@@ -1,0 +1,82 @@
+﻿source,type,endpoint,status,http_status,jobs_returned,detail,checked_at,evidence
+Adzuna,Aggregator,,API key required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Arbeitnow Germany,Aggregator,https://www.arbeitnow.com/api/job-board-api,Reachable — jobs returned,200,300,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Arbeitnow UK,Aggregator,https://www.arbeitnow.co.uk/api/job-board-api,Reachable — jobs returned,200,100,,2026-12-06 17:19:29,saved local health snapshot — not freshly probed
+Himalayas page 1,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=0,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 10,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=180,Reachable — jobs returned,200,20,,2026-12-06 17:19:29,saved local health snapshot — not freshly probed
+Himalayas page 2,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=20,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 3,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=40,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 4,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=60,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 5,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=80,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 6,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=100,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 7,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=120,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 8,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=140,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Himalayas page 9,Aggregator,https://himalayas.app/jobs/api?limit=20&offset=160,Reachable — jobs returned,200,20,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Jobicy,Aggregator,https://jobicy.com/api/v2/remote-jobs?count=200,Reachable — jobs returned,200,100,,2026-12-06 17:19:29,saved local health snapshot — not freshly probed
+Jooble,Aggregator,,API key required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+RemoteOK,Aggregator,https://remoteok.com/api,Reachable — jobs returned,200,99,,2026-12-06 17:19:30,saved local health snapshot — not freshly probed
+Remotive,Aggregator,https://remotive.com/api/remote-jobs?limit=200,Reachable — jobs returned,200,14,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:Rosabella,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/Rosabella?includeCompensation=true,Reachable — jobs returned,200,2,,2026-12-06 17:19:26,saved local health snapshot — not freshly probed
+Ashby:amperos,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/amperos?includeCompensation=true,Reachable — jobs returned,200,21,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:coderabbit,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/coderabbit?includeCompensation=true,Reachable — jobs returned,200,61,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:gainsight,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/gainsight?includeCompensation=true,Reachable — jobs returned,200,22,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:hackerone,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/hackerone?includeCompensation=true,Reachable — jobs returned,200,13,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:kognitos,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/kognitos?includeCompensation=true,Reachable — jobs returned,200,3,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:riveron,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/riveron?includeCompensation=true,Reachable — jobs returned,200,60,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:second-nature,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/second-nature?includeCompensation=true,Reachable — jobs returned,200,4,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:sentilink,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/sentilink?includeCompensation=true,Reachable — jobs returned,200,42,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Ashby:upguard,Employer ATS,https://api.ashbyhq.com/posting-api/job-board/upguard?includeCompensation=true,Reachable — jobs returned,200,18,,2026-12-06 17:19:28,saved local health snapshot — not freshly probed
+Greenhouse:acurussolutions,Employer ATS,https://boards-api.greenhouse.io/v1/boards/acurussolutions/jobs?content=true,Reachable — jobs returned,200,10,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:americaresfoundationinc,Employer ATS,https://boards-api.greenhouse.io/v1/boards/americaresfoundationinc/jobs?content=true,Reachable — jobs returned,200,7,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:bursonglobalcareers,Employer ATS,https://boards-api.greenhouse.io/v1/boards/bursonglobalcareers/jobs?content=true,Reachable — jobs returned,200,185,,2026-12-06 17:19:24,saved local health snapshot — not freshly probed
+Greenhouse:chargepoint,Employer ATS,https://boards-api.greenhouse.io/v1/boards/chargepoint/jobs?content=true,Reachable — jobs returned,200,45,,2026-12-06 17:19:24,saved local health snapshot — not freshly probed
+Greenhouse:cleoindia,Employer ATS,https://boards-api.greenhouse.io/v1/boards/cleoindia/jobs?content=true,Reachable — jobs returned,200,12,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:cloudflare,Employer ATS,https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true,Connection/parse error,,,JSONDecodeError: Unterminated string starting at: line 1 column 7973248 (char 7973247),2026-12-06 17:19:26,saved local health snapshot — not freshly probed
+Greenhouse:coherehealth,Employer ATS,https://boards-api.greenhouse.io/v1/boards/coherehealth/jobs?content=true,Reachable — jobs returned,200,54,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:ethoslife,Employer ATS,https://boards-api.greenhouse.io/v1/boards/ethoslife/jobs?content=true,Reachable — jobs returned,200,71,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:gitlab,Employer ATS,https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true,Reachable — jobs returned,200,231,,2026-12-06 17:19:26,saved local health snapshot — not freshly probed
+Greenhouse:medallionakafirstlayerai,Employer ATS,https://boards-api.greenhouse.io/v1/boards/medallionakafirstlayerai/jobs?content=true,Reachable — jobs returned,200,9,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:monks,Employer ATS,https://boards-api.greenhouse.io/v1/boards/monks/jobs?content=true,Reachable — jobs returned,200,312,,2026-12-06 17:19:26,saved local health snapshot — not freshly probed
+Greenhouse:neweratech,Employer ATS,https://boards-api.greenhouse.io/v1/boards/neweratech/jobs?content=true,Reachable — jobs returned,200,70,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Greenhouse:pingidentity,Employer ATS,https://boards-api.greenhouse.io/v1/boards/pingidentity/jobs?content=true,Reachable — jobs returned,200,68,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:robinhood,Employer ATS,https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true,Reachable — jobs returned,200,179,,2026-12-06 17:19:25,saved local health snapshot — not freshly probed
+Greenhouse:smartrent,Employer ATS,https://boards-api.greenhouse.io/v1/boards/smartrent/jobs?content=true,Reachable — jobs returned,200,9,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:starrez,Employer ATS,https://boards-api.greenhouse.io/v1/boards/starrez/jobs?content=true,Reachable — jobs returned,200,10,,2026-12-06 17:19:22,saved local health snapshot — not freshly probed
+Greenhouse:zenoti,Employer ATS,https://boards-api.greenhouse.io/v1/boards/zenoti/jobs?content=true,Reachable — jobs returned,200,51,,2026-12-06 17:19:24,saved local health snapshot — not freshly probed
+Lever:dutch,Employer ATS,https://api.lever.co/v0/postings/dutch?mode=json,Reachable — jobs returned,200,30,,2026-12-06 17:19:33,saved local health snapshot — not freshly probed
+Lever:economicmodeling,Employer ATS,https://api.lever.co/v0/postings/economicmodeling?mode=json,Connection/parse error,,,TimeoutError: The read operation timed out,2026-12-06 17:19:31,saved local health snapshot — not freshly probed
+Lever:jobgether,Employer ATS,https://api.lever.co/v0/postings/jobgether?mode=json,Connection/parse error,,,JSONDecodeError: Unterminated string starting at: line 1 column 7994593 (char 7994592),2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Lever:jumpcloud,Employer ATS,https://api.lever.co/v0/postings/jumpcloud?mode=json,Reachable — jobs returned,200,37,,2026-12-06 17:19:32,saved local health snapshot — not freshly probed
+Lever:kobie,Employer ATS,https://api.lever.co/v0/postings/kobie?mode=json,Connection/parse error,,,TimeoutError: The read operation timed out,2026-12-06 17:19:31,saved local health snapshot — not freshly probed
+Lever:omnidian,Employer ATS,https://api.lever.co/v0/postings/omnidian?mode=json,Reachable — jobs returned,200,12,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Lever:pattern,Employer ATS,https://api.lever.co/v0/postings/pattern?mode=json,Reachable — jobs returned,200,87,,2026-12-06 17:19:33,saved local health snapshot — not freshly probed
+Lever:paytm,Employer ATS,https://api.lever.co/v0/postings/paytm?mode=json,HTTP blocked/error,502,,HTTP Error 502: Bad Gateway,2026-12-06 17:19:31,saved local health snapshot — not freshly probed
+Lever:valgenesis,Employer ATS,https://api.lever.co/v0/postings/valgenesis?mode=json,Reachable — jobs returned,200,11,,2026-12-06 17:19:27,saved local health snapshot — not freshly probed
+Bayt,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Built In,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+CareerBuilder,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Careers24,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Cutshort,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Dice,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Glassdoor,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+GulfTalent,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Hirist,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+IIMJobs,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Indeed,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Instahyre,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+JobStreet,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+JobsDB,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Jora,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+LinkedIn,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Monster,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Naukri,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+NaukriGulf,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+SEEK,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Shine,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+TimesJobs,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Welcome to the Jungle / Otta,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Wellfound,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+Workable hosted career sites,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+ZipRecruiter,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+eFinancialCareers,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed
+foundit,Portal,,Not integrated — authorised search connector required,,,,2026-12-06 17:19:38,saved local health snapshot — not freshly probed

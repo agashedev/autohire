@@ -1,0 +1,2568 @@
+[
+  {
+    "roleFamilyActual": "Corporate communications & PR management",
+    "eligible": false,
+    "eligibilityReason": "The role is a corporate communications and public relations position, not a BPO/contact center operations role.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 85,
+      "responsibilityFit": 5,
+      "industryFit": 20,
+      "experienceFit": 10
+    },
+    "matchScore": 12,
+    "confidence": "High",
+    "confidenceReason": "The role is clearly a PR/communications position focused on client strategy and new business development, which is explicitly excluded from the candidate's target roles.",
+    "strengths": [
+      "Seniority level (Associate Director) aligns with candidate's Director-level experience",
+      "Experience in AI tools (GenAI) is mentioned in both resume and JD"
+    ],
+    "gaps": [
+      "Role is in public relations and communications, not BPO/contact center operations",
+      "Responsibilities include client strategy and new business development, not P&L or workforce planning",
+      "Requires experience in media relations and content management, which is not in the candidate's background"
+    ],
+    "recommendation": "Skip",
+    "summary": "This is a corporate communications and PR management role, which is completely outside of Srikant's core expertise in BPO and contact center operations. While the seniority level is appropriate, the function, responsibilities, and required experience are unrelated to his background.",
+    "url": "https://job-boards.greenhouse.io/bursonglobalcareers/jobs/5434844008",
+    "final_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5434844008",
+    "host": "job-boards.greenhouse.io",
+    "company": "bursonglobalcareers",
+    "title": "Associate Director - Corporate & Services (Public Relations)",
+    "snippet": "Crisis & Issues Leadership: Serve as a senior point of contact during crisis situations, guiding clients with clear, strategic, and timely decision-making.",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Customer Service Director",
+    "eligible": true,
+    "eligibilityReason": "Role involves customer service operations leadership, aligning with BPO/contact center operations.",
+    "scores": {
+      "roleFit": 75,
+      "seniorityFit": 90,
+      "responsibilityFit": 70,
+      "industryFit": 40,
+      "experienceFit": 80
+    },
+    "matchScore": 72,
+    "confidence": "Medium",
+    "confidenceReason": "JD is minimal; role appears customer service ops-focused but industry is unclear.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/contact center operations matching 'Director, Customer Service' title",
+      "Experience leading 200+ BPO professionals aligns with director-level people leadership",
+      "P&L management experience matches business performance expectations for director role"
+    ],
+    "gaps": [
+      "JD doesn't specify industry; candidate's BFSI expertise may not align with SmartRent's likely proptech focus",
+      "JD lacks details on specific responsibilities like workforce planning or AI automation mentioned in resume"
+    ],
+    "recommendation": "Apply",
+    "summary": "This director-level customer service role appears to be a reasonable fit for Srikant's BPO/contact center operations leadership experience, though industry alignment is uncertain with the minimal JD details.",
+    "url": "https://job-boards.greenhouse.io/smartrent/jobs/6111061004",
+    "final_url": "https://job-boards.greenhouse.io/smartrent?error=true",
+    "host": "job-boards.greenhouse.io",
+    "company": "smartrent",
+    "title": "Job Application for Director, Customer Service at SmartRent",
+    "snippet": "This role is responsible for leading diverse teams across the US as well as offshore in India, managing both direct and indirect customer interactions.",
+    "jd_chars": 928
+  },
+  {
+    "roleFamilyActual": "Technical Support Engineering Management",
+    "eligible": false,
+    "eligibilityReason": "The role is for a technical support engineering leadership role, requiring deep knowledge of software platforms and DevSecOps, which falls outside the candidate's BPO/contact center operations domain.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 85,
+      "responsibilityFit": 25,
+      "industryFit": 20,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear about the technical nature of the role, and the candidate's resume shows no experience in software engineering support or DevSecOps.",
+    "strengths": [
+      "The candidate has 21+ years of director-level experience, which aligns with the seniority requirement of the role.",
+      "The candidate has experience managing large teams (200+ BPO professionals) and building organizational structures, which partially aligns with the requirement to build the Bengaluru hub's organizational structure.",
+      "The candidate has experience in workforce planning and scaling operations, which is somewhat relevant to managing headcount growth."
+    ],
+    "gaps": [
+      "The role requires experience managing technical support engineering or a closely related customer-facing technical function, which the candidate does not possess.",
+      "The role requires deep knowledge of supporting enterprise software as a service, managing service-level obligations, and tiered support models, which is outside the candidate's BPO operations background.",
+      "The role requires familiarity with AI-assisted support tooling and experience with platforms like Zendesk, Salesforce, or Decagon, which the candidate does not have.",
+      "The role requires knowledge of DevSecOps platforms, Kubernetes, or cloud-native infrastructure, which is not present in the candidate's resume."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a technical support engineering leadership position at GitLab, which is not a fit for Srikant's extensive background in BPO and contact center operations. While his seniority and team management experience are relevant, the core technical requirements of the role are outside his domain of expertise.",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8629019002",
+    "final_url": "https://job-boards.greenhouse.io/gitlab/jobs/8629019002",
+    "host": "job-boards.greenhouse.io",
+    "company": "gitlab",
+    "title": "Job Application for Director, Support (Bengaluru) at GitLab",
+    "snippet": "As Director, Support Engineering for our Bengaluru Center of Support, you'll build and manage GitLab's India-based regional support hub as a strategic peer ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "PR/Strategic Communications",
+    "eligible": false,
+    "eligibilityReason": "This role is for a strategic planner in a PR/communications agency, focused on creative strategy, client pitches, and campaign development, which is outside the candidate's BPO/Contact Center operations profile.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 30,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The role's core responsibilities in PR strategy, creative campaign development, and client pitches are fundamentally different from the candidate's BPO operations background.",
+    "strengths": [
+      "Candidate's BFSI industry experience aligns with one of the mentioned multi-sector knowledge areas.",
+      "Candidate's 21+ years of experience meets the seniority requirement for a Director-level role."
+    ],
+    "gaps": [
+      "Role requires earned-first creative strategy development, while candidate's experience is in BPO operations and process transformation.",
+      "Role focuses on PR, communications, and campaign ideation, whereas candidate's expertise is in workforce planning, P&L management, and contact center operations.",
+      "Role requires experience in a PR/creative agency environment, which is not present in the candidate's background.",
+      "Role demands creative campaign development and pitch deck creation, skills not demonstrated in the resume."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a strategic planning position in a PR/communications agency, which is not aligned with the candidate's 21+ years of experience in BPO and contact center operations. The core responsibilities in creative strategy and client servicing are outside the candidate's expertise.",
+    "url": "https://job-boards.greenhouse.io/bursonglobalcareers/jobs/5450587008",
+    "final_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5450587008",
+    "host": "job-boards.greenhouse.io",
+    "company": "bursonglobalcareers",
+    "title": "Director - Strategic Planning & Creativity - Burson",
+    "snippet": "Burson India is hiring an inspirational and experienced Strategic Planner & Creativity to join our team. This role requires the ability to do in-depth research, ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "HR/Talent Management",
+    "eligible": false,
+    "eligibilityReason": "The role is a People and Talent Director, which is focused on HR functions, not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 30,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly indicates this is a HR leadership role, which is explicitly excluded from the candidate's target roles.",
+    "strengths": [],
+    "gaps": [
+      "The candidate's entire career is in BPO/Contact Center operations, while this role is in HR/Talent management",
+      "The role has no mention of P&L, workforce planning, or operational transformation which are the candidate's core competencies"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is for a People and Talent Director at a healthcare foundation, which is a pure HR position. The candidate's 21+ years of experience are exclusively in BPO/Contact Center operations, P&L management, and business transformation, making this an incompatible career path.",
+    "url": "https://job-boards.greenhouse.io/americaresfoundationinc/jobs/4480895009",
+    "final_url": "https://job-boards.greenhouse.io/americaresfoundationinc?error=true",
+    "host": "job-boards.greenhouse.io",
+    "company": "americaresfoundationinc",
+    "title": "People and Talent Director - India - Greenhouse",
+    "snippet": "The People and Talent Director at Americares India regulations, and compensation packages. This role is open to candidates who have unrestricted work ...",
+    "jd_chars": 1999
+  },
+  {
+    "roleFamilyActual": "Public Relations & Communications",
+    "eligible": false,
+    "eligibilityReason": "The role is a Public Relations Director focused on client servicing, media relations, and communications for healthcare/pharma clients, which is outside the candidate's BPO/Contact Center operations domain.",
+    "scores": {
+      "roleFit": 5,
+      "seniorityFit": 80,
+      "responsibilityFit": 10,
+      "industryFit": 20,
+      "experienceFit": 10
+    },
+    "matchScore": 15,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly outlines a PR/communications role with client servicing and media relations responsibilities, which has no overlap with the candidate's BPO operations background.",
+    "strengths": [
+      "The candidate's Director-level seniority aligns with the 'Director' title requirement in the JD.",
+      "The candidate's experience in 'Client Relationship Management' from their resume is a minor parallel to the 'Client Service' responsibility in the JD."
+    ],
+    "gaps": [
+      "The JD requires experience in 'media relations' and 'public relations' which the candidate's resume does not cover.",
+      "The JD focuses on 'integrated communication programs' and 'content management', which are outside the candidate's BPO operations expertise.",
+      "The JD requires experience in 'Pharma Health & Wellness' client servicing, which is not present in the candidate's BFSI, insurance, and travel industry background.",
+      "The role involves 'business development' and 'new client acquisition' through networking, which is not part of the candidate's P&L and operations-focused experience."
+    ],
+    "recommendation": "Skip",
+    "summary": "This Public Relations Director role is not a fit for Srikant Kollu as it is in a completely different function (PR/communications) than his core expertise in BPO and contact center operations. While the seniority level matches, the day-to-day responsibilities and required skills have no overlap.",
+    "url": "https://job-boards.greenhouse.io/bursonglobalcareers/jobs/5054045008",
+    "final_url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5054045008",
+    "host": "job-boards.greenhouse.io",
+    "company": "bursonglobalcareers",
+    "title": "Public Relations Director (Healthcare) - Burson",
+    "snippet": "As a Director at Burson, you are responsible for playing a greater role in managing and leading teams /practice with revenue targets, contributing to the ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Operations Director at marketing services company",
+    "eligible": false,
+    "eligibilityReason": "The role is at a marketing services company (Monks) whose operations function appears to support internal marketing and tech delivery, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 30,
+      "industryFit": 25,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is extremely thin, making it difficult to assess responsibilities, but the company's focus on marketing services strongly suggests a misalignment with the candidate's BPO/contact center background.",
+    "strengths": [
+      "The candidate's 21+ years of experience as a Director-level operations leader meets the seniority requirement for an 'Operations Director' role.",
+      "The candidate's experience in operational excellence and process improvement could potentially align with any company's operations function."
+    ],
+    "gaps": [
+      "The candidate's extensive BPO/contact center, BFSI, and customer experience operations background does not align with Monks' apparent focus on marketing services, technology platforms, and digital solutions.",
+      "The JD does not mention P&L management, workforce planning, or customer experience delivery which are core to the candidate's expertise.",
+      "The company's business model (marketing services) is outside the candidate's target industries of BPO, BFSI, and contact centers."
+    ],
+    "recommendation": "Skip",
+    "summary": "While the candidate's seniority level matches the 'Operations Director' title, the role appears to be at a marketing services company whose operations function likely supports internal marketing and tech delivery rather than the BPO/contact center operations the candidate specializes in. Without a detailed JD, the fit is highly questionable.",
+    "url": "https://job-boards.greenhouse.io/monks/jobs/6220754004",
+    "final_url": "https://www.monks.com/careers",
+    "host": "job-boards.greenhouse.io",
+    "company": "monks",
+    "title": "Operations Director - Monks",
+    "snippet": "Monks is seeking an experienced Operations Director to lead the Delhi- oversee day-to-day operations across multiple shifts, Oversee intake, prioritization, ...",
+    "jd_chars": 4215
+  },
+  {
+    "roleFamilyActual": "HR/People Operations & AI Strategy",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on HR/People Operations, process design, and AI automation for HR functions, which falls outside the candidate's core expertise in BPO/Contact Center operations and business transformation.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear about the HR Operations focus, making the ineligibility determination straightforward.",
+    "strengths": [
+      "Candidate has 21+ years of director-level experience, which meets the seniority requirement.",
+      "Candidate has experience with AI/GenAI automation in operations, which is relevant to the AI automation aspect of the role.",
+      "Candidate has experience in BFSI, which is the industry of the employer (Ethos Life)."
+    ],
+    "gaps": [
+      "The role is specifically in HR/People Operations, not BPO/Contact Center operations.",
+      "The candidate's experience in process improvement is in operational contexts (sales, collections), not HR service delivery.",
+      "The candidate's experience with AI is in operational automation (CRM, RPA), not HR-specific AI agents or tiered service models for people operations."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in HR/People Operations, which is outside the candidate's core domain of BPO and Contact Center operations. While the candidate has relevant seniority and some AI experience, the role's focus on HR service delivery and HR-specific automation makes it a poor fit.",
+    "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8811624002",
+    "final_url": "https://job-boards.greenhouse.io/ethoslife/jobs/8811624002",
+    "host": "job-boards.greenhouse.io",
+    "company": "ethoslife",
+    "title": "Director, Global People Operations & AI - Greenhouse",
+    "snippet": "Lead the Global People Services team, setting standards, service levels, quality, and coverage across geographies. Set the direction for automation and ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Technical support leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on technical support and customer engineering, which is outside the candidate's BPO/contact center operations domain.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The role's core function is technical support, which is a significant departure from the candidate's BPO operations background.",
+    "strengths": [
+      "Candidate has 21+ years of leadership experience which meets the seniority requirement of leading high-performing teams.",
+      "Candidate has experience managing India-based operations which aligns with the requirement to manage international teams including India.",
+      "Candidate has experience with AI/GenAI automation which could be relevant to the AI-driven self-service support solutions mentioned in the JD."
+    ],
+    "gaps": [
+      "The role requires experience in technical support or customer engineering, which is not present in the candidate's BPO operations background.",
+      "The role focuses on coaching early-career technical representatives, which is different from the candidate's experience in BPO workforce planning and management.",
+      "The role requires deep technical knowledge to partner with product management and engineering, which is not evident in the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is not a fit for the candidate as it focuses on technical support leadership rather than BPO/contact center operations. While the candidate has relevant leadership and international team management experience, the core function of technical support is outside their domain.",
+    "url": "https://jobs.lever.co/economicmodeling/5e1f62db-4350-4eb6-b96a-ecf64f808f44",
+    "final_url": "https://jobs.lever.co/economicmodeling/5e1f62db-4350-4eb6-b96a-ecf64f808f44",
+    "host": "jobs.lever.co",
+    "company": "economicmodeling",
+    "title": "Lightcast - Director of Customer Technical Support - 1021",
+    "snippet": "The Director of Customer Technical Support is a. Experience managing international teams, including India-based operations . Strong leadership and coaching ...",
+    "jd_chars": 4971
+  },
+  {
+    "roleFamilyActual": "Human Resources/Talent Management",
+    "eligible": false,
+    "eligibilityReason": "The role is a pure HR Director position focused on talent strategy, compliance, and people operations, which is explicitly excluded from the candidate's BPO/Contact Center operations career path.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 85,
+      "responsibilityFit": 15,
+      "industryFit": 40,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The JD is crystal clear about the HR focus, and the candidate's resume shows zero HR leadership experience.",
+    "strengths": [
+      "The candidate's Director-level seniority (21+ years) aligns with the required 'HR leadership or senior management role' requirement.",
+      "The candidate's experience in 'bulk hiring and multi-city recruitment drives' demonstrates relevant talent acquisition skills mentioned in the JD."
+    ],
+    "gaps": [
+      "The role requires deep expertise in Indian labor law and statutory compliance, which is absent from the candidate's operations-focused profile.",
+      "The JD demands ownership of 'HR policies, processes, and systems' and 'compensation and benefits strategy', which are core HR functions the candidate has no experience in.",
+      "The role is explicitly about 'talent and organizational health', while the candidate's expertise is in 'P&L management' and 'operational excellence'."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a pure HR leadership position focused on talent strategy and people operations, which is completely outside the candidate's 21+ year career in BPO/Contact Center operations, P&L management, and business transformation.",
+    "url": "https://jobs.lever.co/kobie/c9a31f44-a75d-4a87-af8d-5e5e0b6d13f5",
+    "final_url": "https://jobs.lever.co/kobie/c9a31f44-a75d-4a87-af8d-5e5e0b6d13f5",
+    "host": "jobs.lever.co",
+    "company": "kobie",
+    "title": "Kobie Marketing - Director, Human Resources",
+    "snippet": "You will build HR policies and processes from the ground up, navigate Indian labor law and compliance, design competitive compensation and benefits, execute ... Read more",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Customer Experience Director",
+    "eligible": true,
+    "eligibilityReason": "Role is in Customer Experience operations, not a specialist function like HR or marketing.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 90,
+      "responsibilityFit": 80,
+      "industryFit": 75,
+      "experienceFit": 85
+    },
+    "matchScore": 83,
+    "confidence": "Medium",
+    "confidenceReason": "JD is thin on specific responsibilities, limiting deep assessment.",
+    "strengths": [
+      "Candidate has 21+ years as a Director of Operations (resume) matching the Director-level seniority required (JD).",
+      "Candidate leads Customer Experience operations (resume) directly aligning with the Customer Experience Director title (JD).",
+      "Candidate has extensive P&L management experience (resume) which is a core responsibility for a CX Director (JD).",
+      "Candidate has experience with AI/GenAI in operations (resume) which is relevant to modern CX transformation (JD)."
+    ],
+    "gaps": [
+      "JD is for a US-based role while candidate is in India and seeking remote-from-India roles.",
+      "JD lacks detail on specific CX technologies or methodologies used, making it hard to confirm full alignment.",
+      "Candidate's experience is primarily in BPO/Contact Center, while this role could be for a different industry."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This role is an excellent fit for Srikant's extensive background in Customer Experience operations at the Director level. His P&L management and AI/GenAI expertise align well with the responsibilities, though the US location is a potential mismatch.",
+    "url": "https://jobs.lever.co/dutch/ebb3eab7-4d59-4144-b814-f572cb590c6f/apply",
+    "final_url": "https://jobs.lever.co/dutch/ebb3eab7-4d59-4144-b814-f572cb590c6f/apply",
+    "host": "jobs.lever.co",
+    "company": "dutch",
+    "title": "Dutch - Director of Customer Experience",
+    "snippet": "Director of Customer Experience . Oakland, California. Operations /. Full ... India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand ... Read more",
+    "jd_chars": 4059
+  },
+  {
+    "roleFamilyActual": "Enterprise Process Excellence & Systems Engineering",
+    "eligible": false,
+    "eligibilityReason": "This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 85,
+      "responsibilityFit": 15,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed but clearly misaligned with the candidate's core expertise in BPO operations.",
+    "strengths": [
+      "Candidate has 21+ years of operational leadership experience (resume) which meets the seniority requirement of 8-10+ years (JD)",
+      "Candidate is a Lean Six Sigma Green Belt (resume) and the role requires Lean Six Sigma Black Belt certification (JD), showing partial alignment in methodology",
+      "Candidate has experience with CRM and workflow automation (resume) which relates to the JD's requirement for CRM integration experience"
+    ],
+    "gaps": [
+      "Role requires enterprise-wide process engineering and systems architecture experience, but candidate's experience is limited to BPO/contact center operations",
+      "Role focuses on cross-functional governance and enterprise guardrails, while candidate's experience is in operational execution within BPO teams",
+      "Role requires deep technical experience with CRM and Field Service Management platforms, but candidate's experience is more operational than technical/systems architecture",
+      "Role is in clean energy/technical field service industry, while candidate's experience is in BFSI, insurance, travel, and BPO sectors"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is focused on enterprise process engineering and systems architecture, which is not aligned with the candidate's extensive experience in BPO/contact center operations and P&L management. While there are minor overlaps in process improvement methodologies, the core responsibilities and industry focus are significantly different.",
+    "url": "https://jobs.lever.co/omnidian/f10f073e-ea65-4d1b-bed3-af75c797aa87?utm_source=remowork&utm_medium=referral",
+    "final_url": "https://jobs.lever.co/omnidian/f10f073e-ea65-4d1b-bed3-af75c797aa87?utm_source=remowork&utm_medium=referral",
+    "host": "jobs.lever.co",
+    "company": "omnidian",
+    "title": "Omnidian - Director of Business Process Excellence",
+    "snippet": "This role looks across the whole business, from Go-To-Market through Operations and Field Services, to decide where process change will have the biggest impact ... Read more",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/cloudflare/jobs/7405115",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/7405115",
+    "host": "job-boards.greenhouse.io",
+    "company": "cloudflare",
+    "title": "Senior Named Account Executive, Bengaluru - Greenhouse",
+    "snippet": "The Account Director, IT/ITeS will be responsible for driving strategic growth across a portfolio of India's leading IT services, SaaS, engineering services, ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/acurussolutions/jobs/4721376006",
+    "final_url": "https://job-boards.greenhouse.io/acurussolutions/jobs/4721376006",
+    "host": "job-boards.greenhouse.io",
+    "company": "acurussolutions",
+    "title": "General Manager – Revenue Cycle Management - Greenhouse",
+    "snippet": "The General Manager – RCM is the senior-most operations leader at Acurus and owns the performance, people, compliance, and transformation of the India revenue ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/chargepoint/jobs/8807454002",
+    "final_url": "https://www.chargepoint.com/about/opportunities/job?gh_jid=8807454002",
+    "host": "job-boards.greenhouse.io",
+    "company": "chargepoint",
+    "title": "Join the Charge - ChargePoint",
+    "snippet": "ChargePoint is always looking for bright candidates to join our growing team. Business Operations Manager Bangalore, India Host Missing:  BPO  | Show results with:",
+    "jd_chars": 2624
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8037645003",
+    "final_url": "https://job-boards.greenhouse.io/coherehealth/jobs/8037645003",
+    "host": "job-boards.greenhouse.io",
+    "company": "coherehealth",
+    "title": "Sr. Director, Cinical Operations - Greenhouse",
+    "snippet": "The Sr. Director, GIC India Clinical Operations is a foundational leadership role responsible for establishing, scaling, and managing the clinical RN review ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/neweratech/jobs/8359683002",
+    "final_url": "https://job-boards.greenhouse.io/neweratech?error=true",
+    "host": "job-boards.greenhouse.io",
+    "company": "neweratech",
+    "title": "Jobs at New Era Technology - Greenhouse",
+    "snippet": "The job you are looking for is no longer open. New Era Technology Open Opportunities. Visit the New Era website to learn more about our organization.",
+    "jd_chars": 2801
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Enterprise Process Excellence & Systems Engineering\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"This role focuses on enterprise-wide process engineering, systems architecture, and cross-functional governance—not BPO/contact center operations or P&L management.\",\n  \"scores\": {\n    \"roleFit\": 20,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 15,\n    \"industryFit\": 30,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReas",
+    "url": "https://job-boards.greenhouse.io/robinhood/jobs/7648452",
+    "final_url": "https://careers.robinhood.com/",
+    "host": "job-boards.greenhouse.io",
+    "company": "robinhood",
+    "title": "Robinhood Careers - Transform the Future of Finance",
+    "snippet": "We are building an elite team, applying frontier technologies to the world's biggest financial problems. Vlad TenevCo-Founder and CEO moving by design. ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "HR Service Excellence Director",
+    "eligible": false,
+    "eligibilityReason": "The role focuses on HR operations transformation and service excellence, which is outside the candidate's core BPO/contact center operations domain.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 30,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly indicates HR operations focus, which conflicts with the candidate's BPO/contact center background.",
+    "strengths": [
+      "Candidate has Six Sigma Green Belt certification (JD mentions Six Sigma Black Belt preference)",
+      "Candidate has experience in operational excellence and continuous improvement (JD requires operational excellence and continuous improvement)",
+      "Candidate has leadership experience with large teams (JD requires director-level leadership)"
+    ],
+    "gaps": [
+      "Role is specifically for HR Services transformation, while candidate has no HR operations experience",
+      "Candidate's expertise is in BPO/contact center operations, not HR outsourcing (HRO)",
+      "JD requires HR-specific transformation through data and analytics, which is not in candidate's background"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is focused on HR service excellence and transformation, which is outside the candidate's core expertise in BPO/contact center operations. Despite matching seniority level, the functional domain misalignment makes this an unsuitable fit.",
+    "url": "https://in.linkedin.com/jobs/view/director-hro-service-excellence-at-sutherland-4482910607",
+    "final_url": "https://in.linkedin.com/jobs/view/director-hro-service-excellence-at-sutherland-4482910607",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director, HRO Service Excellence at Sutherland - LinkedIn",
+    "snippet": "In this role you get to do: Lead HR transformation through data, analytics, quality, and continuous improvement across global HR Operations. You ...",
+    "jd_chars": 653
+  },
+  {
+    "roleFamilyActual": "Process Mining & Intelligence",
+    "eligible": false,
+    "eligibilityReason": "The role requires deep expertise in healthcare-specific process mining (Celonis platform), which is a specialized technology/data analytics function, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 80,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 25
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and specific about the required technical and industry expertise, which clearly does not align with the candidate's profile.",
+    "strengths": [
+      "Candidate has 21+ years of director-level experience, which meets the seniority requirement.",
+      "Candidate has experience in BFSI and insurance operations, which are adjacent to healthcare payer operations."
+    ],
+    "gaps": [
+      "No experience with Celonis or process mining platforms; candidate's technical expertise is in CRM, RPA, and Conversational AI.",
+      "No healthcare-specific process or claims adjudication experience; candidate's industry experience is in BPO, contact centers, and BFSI.",
+      "The role requires building a process mining COE, which is a data/analytics function, not operations management.",
+      "No experience translating process mining outputs into AI/agentic automation; candidate's AI experience is in operational adoption, not process intelligence."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a specialized process mining leadership position in healthcare, requiring deep technical expertise in Celonis and healthcare workflows, which does not align with the candidate's extensive background in BPO/contact center operations and general business transformation.",
+    "url": "https://in.linkedin.com/jobs/view/director-process-mining-process-intelligence-celonis-implementation-healthcare-at-sutherland-4490612918",
+    "final_url": "https://in.linkedin.com/jobs/view/director-process-mining-process-intelligence-celonis-implementation-healthcare-at-sutherland-4490612918",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director-Process Mining & Process Intelligence (Celonis",
+    "snippet": "This role leads Sutherland's Process Mining / Process Intelligence Center of Excellence (COE) for healthcare payer and provider operations, ...",
+    "jd_chars": 5075
+  },
+  {
+    "roleFamilyActual": "Supply Chain/Logistics Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on supply chain management for FMCG, specifically raw materials, copackers, and bottlers - which falls under pure Supply Chain/Logistics, a stated exclusion for this candidate.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 10,
+      "industryFit": 20,
+      "experienceFit": 25
+    },
+    "matchScore": 20,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines supply chain responsibilities that are fundamentally different from the candidate's BPO/contact center operations background.",
+    "strengths": [
+      "Senior leadership experience (Director-level) aligns with the required 'more than 7 years in a leadership position'.",
+      "Experience with operational KPI governance matches the 'Manage and develop operational KPIs' requirement."
+    ],
+    "gaps": [
+      "Candidate has no experience in supply chain management, raw materials sourcing, or copacker/bottler oversight.",
+      "Candidate's industry experience is in BFSI, insurance, and travel/hospitality, not FMCG.",
+      "The role requires SAP experience, which is not mentioned in the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in supply chain/logistics for an FMCG company, which is outside the candidate's BPO/contact center operations expertise. Despite seniority alignment, there is no functional or industry overlap.",
+    "url": "https://in.linkedin.com/jobs/view/operations-director-india-at-monster-energy-4489933339",
+    "final_url": "https://in.linkedin.com/jobs/view/operations-director-india-at-monster-energy-4489933339",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Operations Director (India) at Monster Energy - LinkedIn",
+    "snippet": "Operations Director (India). Monster Energy Mumbai Metropolitan ... Sutherland. Navi Mumbai, Maharashtra, India 1 week ago. Director ...",
+    "jd_chars": 2208
+  },
+  {
+    "roleFamilyActual": "Logistics Operations Management",
+    "eligible": false,
+    "eligibilityReason": "Role is in logistics/supply chain operations, which is explicitly excluded from the candidate's target role family.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 85,
+      "responsibilityFit": 25,
+      "industryFit": 10,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "JD clearly outlines logistics operations responsibilities that don't align with the candidate's BPO/CX operations background.",
+    "strengths": [
+      "Candidate has 21+ years of operations leadership experience (resume) which meets the seniority requirement for a Director role (JD)",
+      "Candidate has experience with SOP compliance and process governance (resume) which aligns with the JD's requirement for SOP implementation and audit team participation"
+    ],
+    "gaps": [
+      "Role is in logistics/supply chain operations, while candidate's experience is exclusively in BPO/contact center operations",
+      "JD requires experience in logistics/manufacturing industry, which candidate lacks",
+      "Candidate has no experience with facility relocation, expansion, or sorter implementations mentioned in JD",
+      "JD requires benchmarking First Mile & Middle Mile Delivery solutions, which is outside candidate's domain expertise"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in logistics operations management, which is outside the candidate's BPO/contact center operations expertise. Despite the seniority match, the industry and functional responsibilities don't align.",
+    "url": "https://in.linkedin.com/jobs/view/director-of-operations-at-delhivery-4479493232",
+    "final_url": "https://in.linkedin.com/jobs/view/director-of-operations-at-delhivery-4479493232",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director of Operations at Delhivery - LinkedIn",
+    "snippet": "Apply for Director of Operations at Delhivery in Bhiwandi, Maharashtra, India. Full-time Director role. Sutherland Navi Mumbai, Maharashtra, India",
+    "jd_chars": 1984
+  },
+  {
+    "roleFamilyActual": "Risk Consulting Delivery & Business Development",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on risk consulting, regulatory reporting, and GCC business development, which is not part of the candidate's BPO/contact center operations family.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 80,
+      "experienceFit": 70
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear about the risk consulting focus, but there are some overlapping areas in BFSI and operations management.",
+    "strengths": [
+      "Candidate has 21+ years of BFSI operations experience, which aligns with the banking and financial services domain requirement.",
+      "Candidate has P&L management experience, which matches the portfolio financial management responsibility.",
+      "Candidate has experience leading large teams (200+ BPO professionals), which aligns with the delivery leadership requirement."
+    ],
+    "gaps": [
+      "The role requires risk consulting and regulatory reporting expertise, which the candidate does not possess.",
+      "The role focuses on GCC business development and origination, which is not part of the candidate's operations background.",
+      "The role requires specific domain expertise in regulatory reporting, enterprise risk management, or compliance, which is not mentioned in the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is not a fit for the candidate as it focuses on risk consulting and business development rather than BPO/contact center operations. While there is some overlap in BFSI experience and P&L management, the core responsibilities and domain expertise required are outside the candidate's background.",
+    "url": "https://in.linkedin.com/jobs/view/director-%E2%80%93-risk-consulting-india-delivery-gcc-growth-at-genpact-4486137541",
+    "final_url": "https://in.linkedin.com/jobs/view/director-%E2%80%93-risk-consulting-india-delivery-gcc-growth-at-genpact-4486137541",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director – Risk Consulting | India Delivery & GCC Growth",
+    "snippet": "We are seeking an experienced and commercially driven Director to lead our India-based Risk Consulting delivery operations",
+    "jd_chars": 5698
+  },
+  {
+    "roleFamilyActual": "Transition Program Management",
+    "eligible": true,
+    "eligibilityReason": "The role is Director-level and focused on operational transitions/transformations, which aligns with the candidate's BPO/Contact Center operations background.",
+    "scores": {
+      "roleFit": 65,
+      "seniorityFit": 90,
+      "responsibilityFit": 70,
+      "industryFit": 75,
+      "experienceFit": 60
+    },
+    "matchScore": 69,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is thin on specifics about day-to-day operations management, and the evidence for transition management experience is limited to the candidate's general transformation skills.",
+    "strengths": [
+      "Candidate has 21+ years of experience in BPO/Contact Center operations with a focus on business transformation and process improvement, which aligns with the transition program management responsibilities.",
+      "Candidate has extensive experience in leading large, multi-location operations teams and managing complex operational programs, which is relevant to leading cross-functional teams in transitions.",
+      "Candidate has strong experience in insurance operations, which is the preferred industry for this role.",
+      "Candidate's experience in P&L management and operational governance aligns with the commercial and contractual management requirements of the role."
+    ],
+    "gaps": [
+      "The JD specifically requires 10-14+ years of project or transition management experience, but the candidate's resume does not explicitly list transition program management as a primary function.",
+      "The role requires experience with specific transition methodologies like PMP/PRINCE2/Agile, which are not mentioned in the candidate's certifications.",
+      "The candidate's experience is more focused on ongoing operations management rather than the end-to-end transition and stabilization processes outlined in the JD."
+    ],
+    "recommendation": "Apply",
+    "summary": "This is a reasonably good fit for Srikant's senior-level operations and transformation experience in the insurance industry, though the role's specific focus on transition program management is not strongly evidenced in his resume.",
+    "url": "https://in.linkedin.com/jobs/view/senior-director-transition-ref118225b-at-wns-4491562136",
+    "final_url": "https://in.linkedin.com/jobs/view/senior-director-transition-ref118225b-at-wns-4491562136",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Senior Director - Transition - REF118225B at WNS - LinkedIn",
+    "snippet": "Strong client-facing leadership with senior stakeholders (Director/VP/CXO).Insurance operations transition experience strongly preferred.",
+    "jd_chars": 2580
+  },
+  {
+    "roleFamilyActual": "PMO/Chief of Staff",
+    "eligible": false,
+    "eligibilityReason": "The role is a PMO/Chief of Staff focused on strategy, finance, and executive coordination, not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 40,
+      "responsibilityFit": 20,
+      "industryFit": 60,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear on the PMO/strategy focus, but there's some overlap in the Insurance industry exposure.",
+    "strengths": [
+      "Candidate has 21+ years of experience in the Insurance industry (BFSI/Insurance) which matches the JD's focus on 'Insurance business'.",
+      "Candidate has experience with 'Quarterly Business Review presentations' which aligns with the JD's requirement for 'Quarterly Business Review presentations...to EC members'."
+    ],
+    "gaps": [
+      "The role requires MBA Finance/Chartered Accountant, which the candidate does not possess.",
+      "The role is 7-8 years of experience, while the candidate is Director-level with 21+ years.",
+      "The role focuses on PMO, strategy, finance, and executive coordination, while the candidate's expertise is in BPO operations, workforce planning, and service delivery.",
+      "The role requires skills like 'top down budget & target setting', 'audits and compliance oversight', and 'strong financial acumen', which are not the candidate's core operational strengths."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a PMO/Chief of Staff position focused on strategy, finance, and executive coordination, which is not aligned with the candidate's core expertise in BPO operations, workforce planning, and service delivery. The industry overlap in insurance is the only minor connection.",
+    "url": "https://in.linkedin.com/jobs/view/senior-manager-chief-of-staff-office-to-php-geo-and-hls-ops-head-at-exl-4446726246",
+    "final_url": "https://in.linkedin.com/jobs/view/senior-manager-chief-of-staff-office-to-php-geo-and-hls-ops-head-at-exl-4446726246",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Senior Manager - Chief of staff office to PHP geo and HLS",
+    "snippet": "Chief of staff office to PHP geo and HLS ops head at EXL in Noida, Uttar Pradesh, India. Full-time Mid-Senior level role. Planning and driving agenda, creating ...",
+    "jd_chars": 3050
+  },
+  {
+    "roleFamilyActual": "Cyber Security Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is in Cyber Security Operations, which is not in the candidate's role family of BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 70,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear about the Cyber Security focus, which has minimal overlap with the candidate's BPO operations background.",
+    "strengths": [
+      "Candidate's BFSI and Insurance industry experience aligns with the regulated industries mentioned in the JD",
+      "Candidate's 21+ years of director-level experience meets the seniority requirement"
+    ],
+    "gaps": [
+      "No experience in Cyber Security Operations, Threat Detection, Incident Response, or Digital Forensics",
+      "No experience in security automation, AI security monitoring, or security operations assurance",
+      "Candidate's expertise is in BPO operations, not cybersecurity or IT security"
+    ],
+    "recommendation": "Skip",
+    "summary": "This Cyber Security Operations role is not a fit for Srikant Kollu as his expertise is in BPO and Contact Center operations, not cybersecurity. While his industry experience in BFSI aligns with some aspects of the role, his core competencies are in operational management of contact centers, not security operations.",
+    "url": "https://in.linkedin.com/jobs/view/vice-president-cyber-security-operations-at-exl-4446735142",
+    "final_url": "https://in.linkedin.com/jobs/view/vice-president-cyber-security-operations-at-exl-4446735142",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Vice President - Cyber Security (Operations) at EXL",
+    "snippet": "Apply for Vice President - Cyber Security (Operations) at EXL in Noida, Uttar Pradesh, India. Full-time Director role. See responsibilities, qualifications, and",
+    "jd_chars": 1512
+  },
+  {
+    "roleFamilyActual": "Healthcare RCM Business Transformation",
+    "eligible": false,
+    "eligibilityReason": "The role is specialized in US Provider Revenue Cycle Management (Healthcare industry), which is outside the candidate's BPO/Contact Center/BFSI operations domain.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 85,
+      "responsibilityFit": 30,
+      "industryFit": 15,
+      "experienceFit": 25
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed but clearly in a different industry (Healthcare RCM) than the candidate's core BPO/Contact Center experience.",
+    "strengths": [
+      "Candidate has Six Sigma Green Belt certification (resumes states 'Lean Six Sigma Green Belt – Motorola | 2010') which aligns with the JD's requirement for 'Lean Six Sigma (Green Belt/Black Belt preferred)'",
+      "Candidate's experience in 'Process Excellence & Governance' and 'Process Improvement' (resume) matches the JD's focus on 'process improvement' and 'Lean Six Sigma Leadership'",
+      "Candidate's seniority as Director with 21+ years (resume) exceeds the JD's 13-15 years requirement for 'Associate Director' level"
+    ],
+    "gaps": [
+      "The role requires deep domain expertise in US Provider Revenue Cycle Management (Healthcare industry), which the candidate does not have (candidate's experience is in BPO, Contact Center, BFSI, Insurance, Travel & Hospitality)",
+      "The role requires experience in 'US Provider ecosystem' with specific processes like 'patient access, coding, billing, collections, denials' which are not in the candidate's profile",
+      "The role requires 'Bachelor's degree in science (Preferably in Biology, Microbiology, Biotechnology, Pharma)' which is not mentioned in the candidate's education"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in Healthcare Revenue Cycle Management, a different industry than the candidate's BPO/Contact Center/BFSI background. While the candidate has relevant process improvement and Six Sigma skills, the domain expertise and industry experience required for this role do not match the candidate's profile.",
+    "url": "https://in.linkedin.com/jobs/view/associate-director-business-transformation-at-firstsource-4490271899",
+    "final_url": "https://in.linkedin.com/jobs/view/associate-director-business-transformation-at-firstsource-4490271899",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Associate Director -Business Transformation at Firstsource",
+    "snippet": "4 days ago — Associate Director -Business Transformation at Firstsource in Chennai, Tamil Nadu, India . Full-time Director role. 13 to 15 years of experience ...",
+    "jd_chars": 8000
+  },
+  {
+    "roleFamilyActual": "Solutions Architecture / Presales",
+    "eligible": false,
+    "eligibilityReason": "The role is a presales/solutions architecture position focused on RFP responses, solution design, and proposal development, which is not part of the candidate's core BPO/contact center operations management family.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 75,
+      "experienceFit": 50
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a presales/solutions architecture role with distinct responsibilities that don't align with the candidate's core operations background.",
+    "strengths": [
+      "Candidate has 21+ years of experience in BPO and contact center operations, which aligns with the JD's requirement for 'relevant experience in CX, business process outsourcing (BPO), digital operations, contact centre services'",
+      "Candidate has experience in 'RFI/RFP analysis and operational solutioning for new-client acquisition', which partially aligns with the JD's requirement to 'Lead responses to Requests for Proposal (RFPs), Requests for Information (RFIs)'",
+      "Candidate's experience in 'AI, GenAI & Automation' aligns with the JD's requirement for 'Ability to identify practical uses for AI, automation, analytics, and digital self-service'"
+    ],
+    "gaps": [
+      "The role requires presales and solution architecture experience, which is not part of the candidate's profile. The candidate's background is in operations execution, not solution design and proposal development",
+      "The role requires 'proposals that address client needs and create opportunities' and 'complex bids, pricing, commercial models, and business cases', which are not core responsibilities in the candidate's operations background",
+      "The role requires 'Lead responses to Requests for Proposal (RFPs), Requests for Information (RFIs), and other formal client requests', which is a presales function not aligned with the candidate's operations management experience"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a presales/solutions architecture position focused on RFP responses and solution design, which is not aligned with the candidate's core BPO/contact center operations management background. While there is some overlap in industry knowledge and AI/automation experience, the primary responsibilities are distinctly different.",
+    "url": "https://in.linkedin.com/jobs/view/director-solutions-architecture-at-firstsource-4483231740",
+    "final_url": "https://in.linkedin.com/jobs/view/director-solutions-architecture-at-firstsource-4483231740",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director Solutions Architecture at Firstsource — India - Jobs",
+    "snippet": "Apply for Director Solutions Architecture at Firstsource in India . 7–10 years of relevant experience. Lead the design of customer experience (CX) and business  ...",
+    "jd_chars": 3394
+  },
+  {
+    "roleFamilyActual": "Business Operations & Strategy",
+    "eligible": true,
+    "eligibilityReason": "The role focuses on business operations, strategy, transformation, and P&L, which aligns with the candidate's core expertise.",
+    "scores": {
+      "roleFit": 75,
+      "seniorityFit": 90,
+      "responsibilityFit": 70,
+      "industryFit": 60,
+      "experienceFit": 80
+    },
+    "matchScore": 73,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is broad and lacks specific details about the industry and daily operational functions, making precise fit assessment difficult.",
+    "strengths": [
+      "Candidate has 21+ years as a Director in BPO/Contact Center operations with P&L management, which matches the role's requirement for financial governance and business performance (JD: 'financial governance, budgeting, forecasting, and business performance reporting')",
+      "Candidate has extensive experience in business transformation and operational excellence (JD: 'business transformation, and performance improvement programs')",
+      "Candidate has led cross-functional programs and managed large teams (JD: 'Lead cross-functional programs involving multiple stakeholders' and 'Lead, coach, and mentor high-performing teams')",
+      "Candidate has experience in workforce and capacity planning (JD: 'Develop and oversee workforce planning, capacity management')",
+      "Candidate has experience with automation and process optimization (JD: 'Drive automation, process optimization, and productivity improvement initiatives')"
+    ],
+    "gaps": [
+      "The JD is for a role in 'IT Services and IT Consulting' industry, while the candidate's experience is primarily in BPO, BFSI, and Insurance sectors, which could be a gap in industry-specific knowledge",
+      "The JD mentions 'strategic business initiatives' and 'program management' but is vague on the nature of these programs, making it hard to assess direct overlap with the candidate's hands-on operational experience"
+    ],
+    "recommendation": "Apply",
+    "summary": "The role aligns well with the candidate's extensive experience in business operations, P&L management, and transformation initiatives. While there is a potential industry gap, the core responsibilities match the candidate's expertise, making it a strong fit for application.",
+    "url": "https://in.linkedin.com/jobs/view/business-operations-associate-director-at-accenture-in-india-4462036895",
+    "final_url": "https://in.linkedin.com/jobs/view/business-operations-associate-director-at-accenture-in-india-4462036895",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Business Operations Associate Director at Accenture in India",
+    "snippet": "As an Associate Director , you will play a key leadership role in driving large-scale business priorities, Develop and oversee workforce planning, capacity ...",
+    "jd_chars": 2899
+  },
+  {
+    "roleFamilyActual": "Sales Leadership (B2B Ad Sales)",
+    "eligible": false,
+    "eligibilityReason": "The role is a revenue-carrying Sales Director position focused on B2B ad sales, not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 40,
+      "experienceFit": 30
+    },
+    "matchScore": 20,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly outlines a sales-focused leadership role with revenue responsibility, which is explicitly outside the candidate's core operations expertise.",
+    "strengths": [
+      "The candidate's seniority as a Director matches the required seniority level.",
+      "The candidate has P&L management experience, which aligns with the 'Manage the program's financial performance' requirement."
+    ],
+    "gaps": [
+      "The role requires B2B sales leadership experience, while the candidate's background is in BPO operations and business transformation.",
+      "The role focuses on client acquisition and revenue growth in digital advertising, whereas the candidate's experience is in service delivery and operational efficiency.",
+      "The role requires experience with Google/Meta Ads Sales, which is not present in the candidate's profile.",
+      "The role is revenue-carrying, which is explicitly excluded from the candidate's target roles."
+    ],
+    "recommendation": "Skip",
+    "summary": "This Sales Director role is not a fit for Srikant Kollu as it is a revenue-carrying sales position in digital advertising, whereas his expertise is in BPO operations, business transformation, and P&L management for service delivery.",
+    "url": "https://in.linkedin.com/jobs/view/director-ioa-at-cognizant-4406236102",
+    "final_url": "https://in.linkedin.com/jobs/view/director-ioa-at-cognizant-4406236102",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director-IOA at Cognizant — Hyderabad, Telangana, India",
+    "snippet": "15+ years of B2B sales leadership experience in a high-pressure, target-driven environment. Extensive experience in managing large-scale, complex operations, ... Read more",
+    "jd_chars": 2791
+  },
+  {
+    "roleFamilyActual": "BPS/BPO Practice Lead & Presales",
+    "eligible": false,
+    "eligibilityReason": "The role is primarily presales/solutioning-focused rather than operations leadership, requiring heavy client-facing deal origination and proposal development, which is outside the candidate's core operations family.",
+    "scores": {
+      "roleFit": 40,
+      "seniorityFit": 85,
+      "responsibilityFit": 45,
+      "industryFit": 75,
+      "experienceFit": 70
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a presales-heavy practice head role, which is a significant departure from the candidate's 21-year career in operations management.",
+    "strengths": [
+      "Candidate has 21+ years of BPO/Contact Center operations experience (resume) which aligns with the BPS/BPO domain mentioned in the JD.",
+      "Candidate has strong experience in process transformation, AI/GenAI automation in operations (resume) which matches the AI-led BPS transformation requirement in the JD.",
+      "Candidate has extensive experience in CX and workforce optimization (resume) which aligns with the Contact Centre/CX domain leadership requirement in the JD.",
+      "Candidate has BFSI and multi-location operational leadership experience (resume) which matches the seniority and scale expected for an AVP/D1 role.",
+      "Candidate has Six Sigma certification and experience in business transformation (resume) which aligns with the solutioning and transformation aspects of the JD."
+    ],
+    "gaps": [
+      "The role requires 10+ years in Solutions/Presales function, which the candidate does not have; their experience is purely on the operations side.",
+      "The role focuses on practice revenue growth, pipeline creation, and deal origination/conversion, which are not part of the candidate's core responsibilities.",
+      "The role requires building and mentoring presales teams and solution architects, which is outside the candidate's people leadership scope focused on operational teams.",
+      "The role requires strong executive presence and ability to influence senior client stakeholders for deal closure, which is not the candidate's primary function."
+    ],
+    "recommendation": "Skip",
+    "summary": "While the candidate has strong BPO/Contact Center operations experience and understands BPS domains, this role is fundamentally a presales and practice leadership position, which is a significant mismatch to the candidate's 21-year career in operations management.",
+    "url": "https://in.linkedin.com/jobs/view/senior-practice-head-%E2%80%93-technology-business-process-services-avp-d1-at-wipro-4490433892",
+    "final_url": "https://in.linkedin.com/jobs/view/senior-practice-head-%E2%80%93-technology-business-process-services-avp-d1-at-wipro-4490433892",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Senior Practice Head – Technology Business Process Services",
+    "snippet": "The role will own practice revenue growth, pipeline creation, strategic deal shaping and differentiated BPS/BPO solutions. The leader will ...",
+    "jd_chars": 3916
+  },
+  {
+    "roleFamilyActual": "Service Operations Management in SaaS",
+    "eligible": true,
+    "eligibilityReason": "The role is a leadership position focused on BPO-style operations (Voice, Data, Invoice Processing), P&L, and team management, aligning with the candidate's core operations background.",
+    "scores": {
+      "roleFit": 75,
+      "seniorityFit": 90,
+      "responsibilityFit": 80,
+      "industryFit": 60,
+      "experienceFit": 85
+    },
+    "matchScore": 77,
+    "confidence": "Medium",
+    "confidenceReason": "The JD aligns well on core operations and AI transformation, but the SaaS industry is a departure from the candidate's traditional BPO/BFSI focus.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations and currently leads 200+ BPO professionals, matching the requirement for managing large operational teams.",
+      "Resume shows extensive experience in P&L management, workforce & capacity planning, and operational governance, which aligns with the budget management and operational excellence responsibilities.",
+      "Candidate lists 'AI, GenAI & Automation' as a core expertise and has certifications in AI tools, directly supporting the AI Transformation mandate of the role.",
+      "Experience in multi-location operations and RFI/RFP analysis for new-client acquisition supports the Shared Services Expansion responsibility.",
+      "Six Sigma Green Belt certification and experience in process improvement match the Operational Excellence requirements."
+    ],
+    "gaps": [
+      "Candidate's experience is primarily in traditional BPO/BFSI sectors, not SaaS technology, which is the core industry of this role.",
+      "While the candidate has AI/automation knowledge, the JD requires deep knowledge of specific AI platforms like UiPath or Kore.ai, which isn't explicitly stated in the resume.",
+      "The role requires experience transitioning functions to lower-cost locations, which the resume doesn't explicitly detail, though it's implied in BPO experience."
+    ],
+    "recommendation": "Apply",
+    "summary": "This role is a strong fit for Srikant's extensive BPO operations leadership, P&L management, and AI transformation experience. While the SaaS industry is a new sector, his core operational skills and AI expertise make him a compelling candidate for this Head of Service Operations position.",
+    "url": "https://in.linkedin.com/jobs/view/head-of-service-operations-india-at-entrata-india-4490307609",
+    "final_url": "https://in.linkedin.com/jobs/view/head-of-service-operations-india-at-entrata-india-4490307609",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Head of Service Operations India at Entrata India - LinkedIn",
+    "snippet": "15+ years of progressive experience in operations management, shared services, or BPO environments. Proven track record of managing and scaling ...",
+    "jd_chars": 7305
+  },
+  {
+    "roleFamilyActual": "HR Operations & Employee Services",
+    "eligible": false,
+    "eligibilityReason": "This role is a pure HR/Talent operations role focused on employee lifecycle administration, which is explicitly excluded from the candidate's BPO/contact center operations profile.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 80,
+      "responsibilityFit": 10,
+      "industryFit": 30,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The role is clearly defined as HR operations, leaving no ambiguity about the mismatch with the candidate's BPO/contact center background.",
+    "strengths": [
+      "Candidate's seniority as Director aligns with the required leadership level",
+      "Candidate has experience with operational excellence and transformation initiatives"
+    ],
+    "gaps": [
+      "Role is exclusively focused on HR operations (employee lifecycle, payroll compliance, etc.), while candidate has zero HR operations experience",
+      "Candidate's entire background is in BPO/contact center operations, not HR shared services",
+      "Role requires expertise in HR-specific processes like leave administration and workforce administration, which are outside candidate's domain"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a pure HR operations position focused on employee lifecycle administration, which is completely outside the candidate's 21+ years of experience in BPO and contact center operations. There is no functional alignment.",
+    "url": "https://in.linkedin.com/jobs/view/director-p-d-delivery-operations-at-ntt-data-north-america-4486454251",
+    "final_url": "https://in.linkedin.com/jobs/view/director-p-d-delivery-operations-at-ntt-data-north-america-4486454251",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director, P&D Delivery Operations at NTT DATA North",
+    "snippet": "7 days ago — Apply for Director , P&D Delivery Operations at NTT DATA North America in Gurgaon, Haryana, India . Full-time Director role.",
+    "jd_chars": 6454
+  },
+  {
+    "roleFamilyActual": "HR Talent Supply Chain Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on HR/Talent Acquisition operations, not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 60,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The role is clearly defined as talent acquisition operations, which is outside the candidate's core expertise.",
+    "strengths": [
+      "Candidate has 'People & Talent Leadership' experience with large-team leadership, which aligns with the 'Lead and Develop High-Performing Teams' requirement.",
+      "Candidate has 'Process Excellence & Governance' experience, which aligns with the 'Drive Operational Excellence' requirement.",
+      "Candidate has 'Six Sigma Green Belt' certification, which aligns with the 'Simplify, standardize, and continuously improve processes' requirement."
+    ],
+    "gaps": [
+      "The role is focused on talent acquisition and HR operations, while the candidate's experience is in BPO/contact center operations.",
+      "The role requires expertise in recruitment operations, interview coordination, offer management, and background verification, which are not part of the candidate's core responsibilities.",
+      "The role does not involve P&L management, workforce planning for BPO operations, or customer experience delivery, which are key aspects of the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is focused on HR talent supply chain operations, which is not aligned with the candidate's core expertise in BPO and contact center operations. While there are some minor overlaps in process excellence and team leadership, the role's primary focus on talent acquisition makes it a poor fit.",
+    "url": "https://in.linkedin.com/jobs/view/director-talent-supply-chain-operations-at-ntt-data-north-america-4486438971",
+    "final_url": "https://in.linkedin.com/jobs/view/director-talent-supply-chain-operations-at-ntt-data-north-america-4486438971",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director, Talent Supply Chain Operations - Jobs",
+    "snippet": "Nov 2, 2026 — Apply for Director , Talent Supply Chain Operations at NTT DATA North America in Gurgaon, Haryana, India . Full-time Director role.",
+    "jd_chars": 5011
+  },
+  {
+    "roleFamilyActual": "IT Consulting/Services Executive Director",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on IT services, consulting, and digital transformation, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 100,
+      "responsibilityFit": 30,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines an IT services and consulting role, which is misaligned with the candidate's BPO operations background.",
+    "strengths": [
+      "The candidate's experience in P&L management aligns with the JD's requirement for 'overseeing financial performance, budgets, and P&L'",
+      "The candidate's leadership of large teams (200+ BPO professionals) matches the JD's need for 'managing senior leaders' and 'leading diverse teams'"
+    ],
+    "gaps": [
+      "The candidate's core expertise is in BPO and contact center operations, while this role is in IT services and consulting",
+      "The JD requires experience in 'digital transformation, IT modernization, and managed services', which is not the candidate's focus",
+      "The candidate's industry experience is in BFSI, insurance, and travel, not IT services and consulting"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in IT services and consulting, which is not aligned with Srikant's core expertise in BPO and contact center operations. While he has some relevant leadership and P&L experience, the industry and functional focus are too different.",
+    "url": "https://in.linkedin.com/jobs/view/project-program-director-at-ntt-data-4482917792",
+    "final_url": "https://in.linkedin.com/jobs/view/project-program-director-at-ntt-data-4482917792",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Project Program Director at NTT DATA - Jobs",
+    "snippet": "Oct 27, 2026 — This role is responsible for providing strategic leadership, overseeing business operations , and driving growth initiatives",
+    "jd_chars": 2473
+  },
+  {
+    "roleFamilyActual": "Call center operations head",
+    "eligible": true,
+    "eligibilityReason": "Role is BPO/call center operations (not HR, PR, etc.) with Director-level seniority.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 90,
+      "responsibilityFit": 75,
+      "industryFit": 65,
+      "experienceFit": 80
+    },
+    "matchScore": 79,
+    "confidence": "Medium",
+    "confidenceReason": "JD is detailed but lacks clarity on industry (Financial Services vs. Travel/Airlines).",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and role requires BPO/call center experience (JD).",
+      "Candidate has experience building and scaling operations teams (resume) and role requires setting up 20-25 member teams from scratch (JD).",
+      "Candidate has P&L and performance management experience (resume) and role requires owning daily operations and KPIs (JD).",
+      "Candidate has AI/GenAI automation experience (resume) and role requires implementing AI-led interventions and automation (JD)."
+    ],
+    "gaps": [
+      "Role is in Financial Services industry, while candidate's BFSI experience is noted but primary industry exposure is Travel/Hospitality/Insurance.",
+      "Role requires specific experience with invoice retrieval for airlines/hotels, which is not explicitly mentioned in candidate's profile."
+    ],
+    "recommendation": "Apply",
+    "summary": "Srikant is a strong fit for this Head of Call Center Operations role given his extensive BPO operations experience, team-building capabilities, and AI automation expertise. While there is a minor industry mismatch, his operational leadership and technical skills align well with the core responsibilities.",
+    "url": "https://in.linkedin.com/jobs/view/head-of-call-center-operations-at-finkraft-4433454788",
+    "final_url": "https://in.linkedin.com/jobs/view/head-of-call-center-operations-at-finkraft-4433454788",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Head of Call Center Operations at Finkraft - Jobs",
+    "snippet": "Head of Call Center Operations at Finkraft in Bengaluru, Karnataka, India . Full-time Director role. Experience: 8–15 years A. Role Objective To build, ...",
+    "jd_chars": 2798
+  },
+  {
+    "roleFamilyActual": "BPO Operations Leadership",
+    "eligible": true,
+    "eligibilityReason": "The role is VP-level BPO operations management, not a specialist function like HR or finance.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 95,
+      "responsibilityFit": 80,
+      "industryFit": 90,
+      "experienceFit": 85
+    },
+    "matchScore": 85,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly aligns with the candidate's extensive BPO operations background and leadership experience.",
+    "strengths": [
+      "Candidate has 21+ years in BPO & Contact Center operations (JD requires VP-level BPO operations experience)",
+      "Candidate has current responsibility for leading 200+ BPO professionals supporting US/UK operations (JD requires overseeing day-to-day operations across locations)",
+      "Candidate has P&L and business performance management experience (JD requires financial management and budget oversight)",
+      "Candidate has AI/GenAI automation experience in operations (JD requires driving technology adoption and innovation)",
+      "Candidate has experience with operational strategy and business transformation (JD requires strategic leadership and translating goals into operational plans)"
+    ],
+    "gaps": [
+      "JD mentions collaboration with HR for talent acquisition/retention strategies; candidate's experience is more on operations-side recruitment rather than HR partnership",
+      "JD specifies experience with BPO-specific software/tools; candidate mentions CRM, RPA, Conversational AI but not specific BPO platforms"
+    ],
+    "recommendation": "Strong match",
+    "summary": "This VP of Operations role at TaskUs is an excellent match for Srikant Kollu's 21+ years of BPO operations leadership experience, particularly his background in managing large teams, P&L, and AI/GenAI automation in operations. The role aligns closely with his core expertise in BPO and contact center management.",
+    "url": "https://in.linkedin.com/jobs/view/vice-president-operations-at-taskus-4465944442",
+    "final_url": "https://in.linkedin.com/jobs/view/vice-president-operations-at-taskus-4465944442",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Vice President, Operations at TaskUs - Jobs - LinkedIn",
+    "snippet": "The VP will be responsible for overseeing all operational aspects of our BPO business, ensuring operational excellence, driving growth, and ...",
+    "jd_chars": 6285
+  },
+  {
+    "roleFamilyActual": "Sales/Business Development - Accounting BPO",
+    "eligible": false,
+    "eligibilityReason": "This role is revenue-carrying sales/business development, not operations; JD focuses on prospecting, closing deals, and client acquisition, which is outside the candidate's operations/P&L/automation expertise.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 75,
+      "responsibilityFit": 10,
+      "industryFit": 40,
+      "experienceFit": 20
+    },
+    "matchScore": 19,
+    "confidence": "Medium",
+    "confidenceReason": "JD clearly indicates a sales/business development role, which is fundamentally different from the candidate's operations background, though the industry overlap is clear.",
+    "strengths": [
+      "Candidate has 21+ years in BPO operations (JD requires Accounting BPO experience)",
+      "Candidate has leadership experience at Director level (JD is VP level, seniority matches)"
+    ],
+    "gaps": [
+      "JD requires new business development and sales expertise (candidate is operations-focused)",
+      "JD requires prospecting, pipeline management, and deal closing (candidate has experience in RFI/RFP analysis but not sales closure)",
+      "JD is revenue-carrying (candidate's role is operations/P&L, not sales)",
+      "No mention of accounting domain expertise in candidate's resume"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a sales/business development position for an Accounting BPO, which is not aligned with the candidate's extensive operations, P&L, and automation background. While the BPO industry matches, the core responsibilities are outside the candidate's expertise.",
+    "url": "https://in.linkedin.com/jobs/view/vice-president-business-development-accounting-bpo-services-at-client-of-perfect-placer-4471784923",
+    "final_url": "https://in.linkedin.com/jobs/view/vice-president-business-development-accounting-bpo-services-at-client-of-perfect-placer-4471784923",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Vice President Business Development - Accounting BPO",
+    "snippet": "The Vice President Business Development – Accounting BPO Services is a full-time, on-site role based in Delhi, India. The role is responsible for driving new ...",
+    "jd_chars": 2813
+  },
+  {
+    "roleFamilyActual": "Manufacturing & Supply Chain Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is in manufacturing/supply chain operations, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 5,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly describes a manufacturing/supply chain role, which is outside the candidate's core BPO/contact center expertise.",
+    "strengths": [
+      "P&L management experience matches the JD's requirement for P&L management skills",
+      "Seniority level of Director matches the JD's Vice President seniority requirement"
+    ],
+    "gaps": [
+      "Candidate has no manufacturing or supply chain experience; JD requires manufacturing oversight and plastics industry experience",
+      "Candidate's expertise is in BPO/contact center operations, not production planning and capacity utilization for manufacturing",
+      "JD requires on-site work in Puducherry or Silvassa, while candidate targets remote-from-India roles"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in manufacturing and supply chain operations, which is completely outside the candidate's core expertise in BPO and contact center operations. Despite matching seniority and P&L management skills, the industry and functional requirements are a poor fit.",
+    "url": "https://in.linkedin.com/jobs/view/vice-president-operations-at-national-plastics-group-4490859242",
+    "final_url": "https://in.linkedin.com/jobs/view/vice-president-operations-at-national-plastics-group-4490859242",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Vice President Operations at National Plastics Group - LinkedIn",
+    "snippet": "The Vice President Operations will manage budgets and P&L performance, coordinate cross-functional projects, and align operations with strategic ...",
+    "jd_chars": 2743
+  },
+  {
+    "roleFamilyActual": "BPO Service Delivery Operations Leadership",
+    "eligible": true,
+    "eligibilityReason": "The role is focused on BPO operations management, service delivery, and P&L, which aligns with the candidate's core expertise.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 90,
+      "responsibilityFit": 80,
+      "industryFit": 75,
+      "experienceFit": 85
+    },
+    "matchScore": 83,
+    "confidence": "Medium",
+    "confidenceReason": "The JD aligns well with the candidate's core BPO operations experience, but lacks detail on AI/automation and specific BFSI focus.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and the role requires 12+ years in BPO/BPM service delivery (JD).",
+      "Candidate has P&L and business performance management experience (resume) and the role includes financial management and business planning (JD).",
+      "Candidate has extensive workforce and capacity planning experience (resume) and the role requires resource and transition management (JD).",
+      "Candidate has experience managing large teams and client relationships (resume) and the role requires team leadership and client relationship management (JD).",
+      "Candidate has Six Sigma and process improvement expertise (resume) and the role emphasizes process compliance and operational excellence (JD)."
+    ],
+    "gaps": [
+      "JD mentions preferred domain expertise in Healthcare or Life Insurance, which is not the candidate's primary focus (BFSI, Travel & Hospitality).",
+      "JD mentions HIPAA certification as an advantage, which is not present in the candidate's profile.",
+      "Candidate has strong AI/GenAI automation experience (resume), but the JD does not mention technology or automation integration."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This role is an excellent fit for Srikant's extensive BPO operations leadership experience, particularly in service delivery, P&L management, and client relationships. While there is a slight mismatch in domain preference (Healthcare/Life Insurance vs BFSI), his overall operational expertise and seniority make him a strong candidate.",
+    "url": "https://in.linkedin.com/jobs/view/head-of-service-delivery-at-am-infoweb-4482508515",
+    "final_url": "https://in.linkedin.com/jobs/view/head-of-service-delivery-at-am-infoweb-4482508515",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Head of Service Delivery at AM InfoWeb — Pune Division",
+    "snippet": "Oct 15, 2026 — Lead end-to-end service delivery across multiple voice-based BPO operations . Minimum 12+ years of relevant experience in BPO/BPM service ...",
+    "jd_chars": 2633
+  },
+  {
+    "roleFamilyActual": "BPO/Contact Center Operations Leadership",
+    "eligible": true,
+    "eligibilityReason": "The role is end-to-end BPO operations leadership with P&L ownership, matching the candidate's core function.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 90,
+      "responsibilityFit": 80,
+      "industryFit": 75,
+      "experienceFit": 70
+    },
+    "matchScore": 81,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and aligns well with the candidate's profile, but lacks specifics on AI/automation which is a key strength.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and the role requires 15+ years in BPO/Outsourcing space (JD).",
+      "Candidate has P&L management experience (resume) and the role requires full P&L ownership (JD).",
+      "Candidate leads 200+ BPO professionals (resume) and the role requires leading large teams of 500+ FTEs (JD).",
+      "Candidate has experience with US operations (resume) and the role requires 3+ years supporting US Telecom (JD).",
+      "Candidate has Six Sigma Green Belt certification (resume) and the role requires operational excellence and process improvement (JD)."
+    ],
+    "gaps": [
+      "JD specifically requires 3+ years in US Telecom messaging domain, which is not explicitly stated in the candidate's resume.",
+      "JD mentions collaboration with Sales & Marketing for business growth, which is not a primary focus area for the candidate."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This role is an excellent fit for Srikant's extensive BPO operations leadership experience, P&L management, and team leadership capabilities. While there is a minor gap in the specific US Telecom messaging domain, his overall profile strongly aligns with the role's requirements.",
+    "url": "https://in.linkedin.com/jobs/view/associate-director-service-delivery-us-telecom-at-concentrix-4487717572",
+    "final_url": "https://in.linkedin.com/jobs/view/associate-director-service-delivery-us-telecom-at-concentrix-4487717572",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Associate Director, Service Delivery (US Telecom)",
+    "snippet": "Nov 5, 2026 — 15+ years of experience in operations within a BPO /Outsourcing space in customer service domain, with at least 3+yrs supporting US Telecom in ...",
+    "jd_chars": 3158
+  },
+  {
+    "roleFamilyActual": "Payer Enrollment Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is in healthcare payer enrollment operations, which is not part of the candidate's BPO/contact center/CX operations domain.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 85,
+      "responsibilityFit": 15,
+      "industryFit": 5,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The role is clearly defined as payer enrollment operations in healthcare, which is outside the candidate's core BPO/contact center domain.",
+    "strengths": [
+      "Candidate has 21+ years of director-level experience in operations leadership",
+      "Candidate has experience in operations management and business transformation"
+    ],
+    "gaps": [
+      "Role is in healthcare payer enrollment operations, not BPO/contact center/CX operations",
+      "No experience in healthcare insurance enrollment processes or healthcare industry operations",
+      "No experience with payer enrollment systems or healthcare compliance requirements"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in healthcare payer enrollment operations, which is outside the candidate's core BPO/contact center/CX operations domain. The candidate's extensive experience in BPO operations doesn't align with the healthcare-specific nature of this position.",
+    "url": "https://job-boards.greenhouse.io/medallionakafirstlayerai/jobs/4435192009",
+    "final_url": "https://job-boards.greenhouse.io/medallionakafirstlayerai?error=true",
+    "host": "job-boards.greenhouse.io",
+    "company": "medallionakafirstlayerai",
+    "title": "Senior Manager / Director, Payer Enrollment Operations",
+    "snippet": "This role reports to the GM of Payer Enrollment / VP of Business Operations. What You'll Do. Launch the account. Lead the operational side of implementation ...",
+    "jd_chars": 617
+  },
+  {
+    "roleFamilyActual": "Customer Experience Operations",
+    "eligible": true,
+    "eligibilityReason": "The role is VP, Customer Experience Operations, which aligns with the candidate's BPO/Contact Center/CX operations background.",
+    "scores": {
+      "roleFit": 75,
+      "seniorityFit": 90,
+      "responsibilityFit": 60,
+      "industryFit": 40,
+      "experienceFit": 70
+    },
+    "matchScore": 68,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is thin on specific responsibilities, limiting a full assessment of fit.",
+    "strengths": [
+      "Candidate has 21+ years of experience as a Director of Operations (JD requires VP level)",
+      "Candidate has extensive experience in Customer Experience operations (JD is for Customer Experience Operations)",
+      "Candidate has P&L management experience (JD likely involves budgetary responsibility at VP level)"
+    ],
+    "gaps": [
+      "JD lacks detail on specific responsibilities, making it difficult to assess full alignment",
+      "Ping Identity is a technology company; candidate's experience is in BPO/Contact Center for other industries",
+      "JD doesn't mention AI/GenAI automation, which is a key strength for the candidate"
+    ],
+    "recommendation": "Apply",
+    "summary": "The role matches the candidate's seniority and core function in customer experience operations, though industry and specific responsibility alignment are uncertain due to the thin JD.",
+    "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8877619002",
+    "final_url": "https://job-boards.greenhouse.io/pingidentity?error=true",
+    "host": "job-boards.greenhouse.io",
+    "company": "pingidentity",
+    "title": "Jobs at Ping Identity - Greenhouse",
+    "snippet": "Current openings at Ping Identity. Remote Customer Care 1100. Job VP, Customer Experience Operations. India - Bangalore Staff Software Engineer, VP, Global ... Missing:  Center  | Show results with:",
+    "jd_chars": 3776
+  },
+  {
+    "roleFamilyActual": "Customer Service Recruiter",
+    "eligible": false,
+    "eligibilityReason": "This is a pure HR/Talent recruitment role, not a BPO/Contact Center operations role.",
+    "scores": {
+      "roleFit": 5,
+      "seniorityFit": 20,
+      "responsibilityFit": 5,
+      "industryFit": 40,
+      "experienceFit": 30
+    },
+    "matchScore": 15,
+    "confidence": "High",
+    "confidenceReason": "The role is explicitly a recruiting position, while the candidate's profile is exclusively for operations leadership.",
+    "strengths": [
+      "Candidate has BPO/Contact Center industry experience which aligns with the customer service roles being recruited",
+      "Candidate has international experience sourcing talent in India, which is one of the target regions for this role"
+    ],
+    "gaps": [
+      "The role requires recruitment expertise, which is not the candidate's core function",
+      "The role is a generalist recruiter position, not an operations leadership position",
+      "The candidate's 21+ years of experience is in operations management, not recruitment"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a pure recruiting position for a customer service team, while Srikant Kollu is an experienced BPO/Contact Center operations leader. There is a fundamental mismatch between the core function of this role and the candidate's extensive operations background.",
+    "url": "https://jobs.ashbyhq.com/Rosabella/d71ace40-c65d-4312-99c1-7d5fd8cec7d7",
+    "final_url": "https://jobs.ashbyhq.com/Rosabella/d71ace40-c65d-4312-99c1-7d5fd8cec7d7",
+    "host": "jobs.ashbyhq.com",
+    "company": "Rosabella",
+    "title": "Customer Service Recruiter @ Rosabella - Jobs",
+    "snippet": "Customer Service Recruiter ; Key Responsibilities · Collaboration on Final Decisions: Partner with the Director of People Operations on final candidate decisions ...",
+    "jd_chars": 4222
+  },
+  {
+    "roleFamilyActual": "Travel Business Operations General Manager",
+    "eligible": true,
+    "eligibilityReason": "The role is end-to-end service operations for a travel business, not a specialist function outside the candidate's BPO/contact center operations domain.",
+    "scores": {
+      "roleFit": 80,
+      "seniorityFit": 90,
+      "responsibilityFit": 75,
+      "industryFit": 65,
+      "experienceFit": 85
+    },
+    "matchScore": 78,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and aligns with the candidate's core competencies, but lacks specific information about the scale and complexity of the travel operations compared to the candidate's extensive BFSI background.",
+    "strengths": [
+      "Candidate has 21+ years leading BPO/contact center operations (resume) and the role requires leading end-to-end service operations across travel verticals (JD).",
+      "Candidate has P&L management experience (resume) and the role requires cost & budget optimization (JD).",
+      "Candidate has experience managing large teams (200+ professionals, resume) and the role requires leading 100+ span of control (JD).",
+      "Candidate has workforce & capacity planning experience (resume) and the role requires resource planning and seasonal ramping (JD).",
+      "Candidate has vendor management experience (resume) and the role requires overseeing third-party vendor operations (JD)."
+    ],
+    "gaps": [
+      "Candidate's primary industry experience is BFSI, Insurance, and NBFC (resume), while this role prefers travel industry experience (JD).",
+      "The role is specific to the travel vertical (flights, bus, hotels), which is not mentioned in the candidate's industry experience (resume)."
+    ],
+    "recommendation": "Apply",
+    "summary": "This is a strong fit for Srikant's core operations leadership skills, P&L management, and large-scale team leadership. While his BFSI background differs from the preferred travel industry, his extensive experience in BPO operations, vendor management, and process excellence makes him a compelling candidate for this General Manager role.",
+    "url": "https://jobs.lever.co/paytm/65ea6359-cb15-44e8-91ec-6a28af952eb0",
+    "final_url": "https://jobs.lever.co/paytm/65ea6359-cb15-44e8-91ec-6a28af952eb0",
+    "host": "jobs.lever.co",
+    "company": "paytm",
+    "title": "Business Operations - General Manager - CST Travel",
+    "snippet": "Education: Graduate/Post-Graduate degree in Operations Management, Business Administration (MBA preferred), or related fields. Experience: 10–14+ years of ... Read more",
+    "jd_chars": 4406
+  },
+  {
+    "roleFamilyActual": "Site operations and project management",
+    "eligible": false,
+    "eligibilityReason": "The role focuses on GCC establishment, workplace services, vendor management, and cross-functional HR/Finance/IT coordination, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 30,
+      "industryFit": 50,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a GCC/set-up role with heavy emphasis on facilities, vendor management, and cross-functional coordination, which is outside the candidate's BPO operations focus.",
+    "strengths": [
+      "Senior leadership experience (Director level) aligns with the required 'strategic leadership role'",
+      "Experience in 'building and scaling operations' matches the 'establish and scale a new Global Capability Center' requirement",
+      "Six Sigma Green Belt certification supports the 'process excellence' aspect mentioned in the JD"
+    ],
+    "gaps": [
+      "No experience with GCC operations, workplace services, or vendor management",
+      "No experience in technology/Cloud SaaS/product-led environments as strongly preferred",
+      "Role focuses on facilities and HR coordination rather than BPO/contact center operations",
+      "No experience with 'employer branding' or 'academic partnerships' mentioned in JD"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is focused on establishing and managing a Global Capability Center with emphasis on workplace services, vendor management, and cross-functional coordination, which doesn't align with the candidate's extensive BPO/contact center operations background.",
+    "url": "https://jobs.lever.co/jobgether/b9d6e41b-4de9-4d82-a858-7a90b497143a",
+    "final_url": "https://jobs.lever.co/jobgether/b9d6e41b-4de9-4d82-a858-7a90b497143a",
+    "host": "jobs.lever.co",
+    "company": "jobgether",
+    "title": "Jobgether - Director, Site Operations and Project Management",
+    "snippet": "Our partner is looking for a Director, Site Operations and Project Management based in India. Take on a strategic leadership role in building and scaling a new ...",
+    "jd_chars": 8000
+  },
+  {
+    "roleFamilyActual": "Customer Success leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is Customer Success/Account Management, which is revenue-focused commercial leadership, not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 25,
+      "seniorityFit": 80,
+      "responsibilityFit": 40,
+      "industryFit": 60,
+      "experienceFit": 70
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a commercial Customer Success role, which is distinct from the candidate's operations background.",
+    "strengths": [
+      "The candidate has 21+ years of experience as a Director-level leader, meeting the seniority requirement for a Director role.",
+      "The candidate has experience in client relationship management and stakeholder management, which aligns with the JD's requirement for building relationships with senior stakeholders."
+    ],
+    "gaps": [
+      "The candidate's background is in BPO/Contact Center operations, not Customer Success or Account Management.",
+      "The role requires ownership of customer revenue and account expansion, which is revenue-carrying commercial leadership, not operations.",
+      "The candidate's experience is in operations-side AI/automation, not using AI in a customer success context."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a Customer Success Director position focused on revenue growth and account management, which is not a fit for Srikant's extensive background in BPO and Contact Center operations.",
+    "url": "https://jobs.lever.co/jobgether/a3590b2b-f385-4286-b691-a434fd4bc4d7",
+    "final_url": "https://jobs.lever.co/jobgether/a3590b2b-f385-4286-b691-a434fd4bc4d7",
+    "host": "jobs.lever.co",
+    "company": "jobgether",
+    "title": "Jobgether - Customer Success Director (Part-time) - Lever",
+    "snippet": "As a Customer Success Director, you will lead strategic customer relationships and oversee a high-performing Customer Success team in a fully remote, part-time ...",
+    "jd_chars": 5934
+  },
+  {
+    "roleFamilyActual": "Customer Success commercial leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on customer retention, revenue growth, and account management in a commercial capacity, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 85,
+      "responsibilityFit": 25,
+      "industryFit": 40,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a commercial customer success role, which is distinct from the candidate's core operations background.",
+    "strengths": [
+      "Candidate has 21+ years of experience as a Director-level leader, meeting the seniority requirement for a Director role",
+      "Candidate has experience in client relationship management and QBRs as mentioned in their resume",
+      "Candidate has experience with AI and automation which is mentioned as a preferred qualification"
+    ],
+    "gaps": [
+      "The role requires commercial ownership of customer revenue, retention, and expansion, which is not the candidate's core function (they focus on operations, not commercial outcomes)",
+      "The role is specifically in Customer Success, not BPO/contact center operations",
+      "The candidate's experience is in operations-side CRM, not customer success/account management"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a commercial Customer Success position focused on revenue growth and client relationships, which does not align with the candidate's core expertise in BPO/contact center operations. While the candidate has the required seniority and some relevant experience with client management, the primary function of this role is outside their operational focus area.",
+    "url": "https://jobs.lever.co/jobgether/785b8128-f9e0-4455-93ce-9512ad20d619",
+    "final_url": "https://jobs.lever.co/jobgether/785b8128-f9e0-4455-93ce-9512ad20d619",
+    "host": "jobs.lever.co",
+    "company": "jobgether",
+    "title": "Jobgether - Customer Success Director - Lever",
+    "snippet": "The Customer Success Director will lead strategic customer relationships and oversee the Customer Success function for an innovative, AI-driven creator commerce ...",
+    "jd_chars": 5471
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Customer Success commercial leadership\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"The role is focused on customer retention, revenue growth, and account management in a commercial capacity, not BPO/contact center operations.\",\n  \"scores\": {\n    \"roleFit\": 15,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 25,\n    \"industryFit\": 40,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReason\": \"The JD clearly outlines a com",
+    "url": "https://jobs.lever.co/valgenesis/6671cb88-ebe6-467b-8960-a8547c2c18de",
+    "final_url": "https://jobs.lever.co/valgenesis/6671cb88-ebe6-467b-8960-a8547c2c18de",
+    "host": "jobs.lever.co",
+    "company": "valgenesis",
+    "title": "ValGenesis - Director, Human Resources (India) - Lever",
+    "snippet": "Reporting to the VP, Global HR, you will oversee all people operations in India, ensuring they are aligned with our business goals, executed in compliance ...",
+    "jd_chars": 7058
+  },
+  {
+    "roleFamilyActual": "eval-error",
+    "eligible": false,
+    "eligibilityReason": "evaluator failed: RuntimeError",
+    "scores": {
+      "roleFit": 0,
+      "seniorityFit": 0,
+      "responsibilityFit": 0,
+      "industryFit": 0,
+      "experienceFit": 0
+    },
+    "matchScore": 0,
+    "confidence": "Low",
+    "confidenceReason": "evaluator call failed",
+    "strengths": [],
+    "gaps": [],
+    "recommendation": "Skip",
+    "summary": "Evaluation failed; treat as Skip.",
+    "_raw": "```json\n{\n  \"roleFamilyActual\": \"Customer Success commercial leadership\",\n  \"eligible\": false,\n  \"eligibilityReason\": \"The role is focused on customer retention, revenue growth, and account management in a commercial capacity, not BPO/contact center operations.\",\n  \"scores\": {\n    \"roleFit\": 15,\n    \"seniorityFit\": 85,\n    \"responsibilityFit\": 25,\n    \"industryFit\": 40,\n    \"experienceFit\": 40\n  },\n  \"matchScore\": 25,\n  \"confidence\": \"Medium\",\n  \"confidenceReason\": \"The JD clearly outlines a com",
+    "url": "https://jobs.lever.co/economicmodeling/85c7049a-373e-4998-9c6d-bcd649ca7a93",
+    "final_url": "https://jobs.lever.co/economicmodeling/85c7049a-373e-4998-9c6d-bcd649ca7a93",
+    "host": "jobs.lever.co",
+    "company": "economicmodeling",
+    "title": "Lightcast - VP, Customer Experience & Programs - 1109",
+    "snippet": "This newly established role will focus on improving the customer experience across onboarding, adoption, education, and ongoing engagement. Our customer journey ... Read more",
+    "jd_chars": 8000
+  },
+  {
+    "roleFamilyActual": "Finance Transformation Consulting",
+    "eligible": false,
+    "eligibilityReason": "The role is a finance consulting position focused on CFO-level transformation, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 85,
+      "responsibilityFit": 30,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear on the finance consulting focus, but the candidate's extensive BPO operations experience shows some adjacent skills.",
+    "strengths": [
+      "Candidate has 21+ years of experience in operations and business transformation, which aligns with the seniority requirement.",
+      "Candidate has experience with AI, GenAI & automation in operations, which is mentioned in the JD."
+    ],
+    "gaps": [
+      "The role requires MBA (Finance or Strategy) or equivalent with professional certifications like CA, CFA, CMA, or PMP, which are not mentioned in the candidate's profile.",
+      "The role is focused on finance transformation for CFOs, while the candidate's experience is in BPO/contact center operations.",
+      "The role requires consulting experience with CXO-2 client stakeholders, which is not evident in the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a finance consulting position focused on CFO-level transformation, which is not aligned with the candidate's extensive BPO and contact center operations background. While the candidate has relevant seniority and some adjacent skills in AI and automation, the core function and industry focus are a mismatch.",
+    "url": "https://in.linkedin.com/jobs/view/business-transformation-assoc-director-at-accenture-in-india-4487785678",
+    "final_url": "https://in.linkedin.com/jobs/view/business-transformation-assoc-director-at-accenture-in-india-4487785678",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Business Transformation Assoc Director at Accenture in India",
+    "snippet": "Apply for Business Transformation Assoc Director at Accenture in India in Gurugram, Haryana, India ... Associate Director Business Transformation is a senior ...",
+    "jd_chars": 4646
+  },
+  {
+    "roleFamilyActual": "Training Operations & Learning Leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on training operations and learning leadership, which is not part of the candidate's core BPO/Contact Center operations family.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 20,
+      "industryFit": 85,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines training-focused responsibilities which do not align with the candidate's operations background.",
+    "strengths": [
+      "Candidate has 21+ years of experience in BPO/BFSI industry which aligns with the JD's industry requirement.",
+      "Candidate has extensive BFSI operations experience covering Banking, Insurance, Collections which aligns with the JD's BFSI domain focus.",
+      "Candidate's Director-level seniority matches the JD's seniority requirement."
+    ],
+    "gaps": [
+      "The role requires leading training operations and learning frameworks, which is not part of the candidate's core operations background.",
+      "The JD focuses on instructional design, training strategy, and learning effectiveness, which are not mentioned in the candidate's profile.",
+      "The candidate has people leadership experience but not specifically in managing training teams and developing learning programs."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is primarily focused on training operations and learning leadership, which is outside the candidate's core expertise in BPO/Contact Center operations and P&L management. While the candidate has relevant BFSI industry experience, the day-to-day responsibilities do not align with their operational background.",
+    "url": "https://in.linkedin.com/jobs/view/director-training-bfsi-at-tp-4461304603",
+    "final_url": "https://in.linkedin.com/jobs/view/director-training-bfsi-at-tp-4461304603",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director, Training - BFSI at TP — Mumbai Metropolitan Region",
+    "snippet": "Director Operations (International CX Banking). Concentrix. Mumbai ... Commercial & Investment Bank and Firmwide Strategy Head (India). JPMorganChase.",
+    "jd_chars": 4069
+  },
+  {
+    "roleFamilyActual": "Banking BPO operations leadership",
+    "eligible": true,
+    "eligibilityReason": "The role is for Director-level Operations in BPO/Contact Center for BFSI, matching the candidate's core function and seniority.",
+    "scores": {
+      "roleFit": 90,
+      "seniorityFit": 95,
+      "responsibilityFit": 85,
+      "industryFit": 95,
+      "experienceFit": 85
+    },
+    "matchScore": 88,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly outlines responsibilities in BPO operations for BFSI that directly align with the candidate's 21+ years of experience and specific skills.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and the role requires experience in International Banking, Financial Services, Contact Center Operations (JD).",
+      "Candidate has P&L management experience (resume) and the role carries full P&L responsibility (JD).",
+      "Candidate has experience with AI/GenAI automation in operations (resume) and the role requires GenAI-led transformation and advancing an 'AI first' agenda (JD).",
+      "Candidate has experience leading large teams (currently 200+) (resume) and the role requires proven leadership experience managing 1000+ FTEs (JD).",
+      "Candidate has BFSI operations experience (resume) and the role is specifically for banking customer service and servicing operations (JD)."
+    ],
+    "gaps": [
+      "The JD requires experience managing 1000+ FTEs, while the candidate's current role is leading 200+ BPO professionals.",
+      "The JD mentions FCC (Financial Crime & Compliance) as an advantage, which is not explicitly stated in the candidate's resume."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This role is an exceptional fit for Srikant Kollu, as it directly aligns with his extensive experience in BPO/Contact Center operations for BFSI, P&L management, and AI/GenAI transformation. The seniority level and core responsibilities match his profile very closely, with only minor gaps in team size scale and a specific compliance area.",
+    "url": "https://in.linkedin.com/jobs/view/director-operations-international-cx-banking-at-concentrix-4487700916",
+    "final_url": "https://in.linkedin.com/jobs/view/director-operations-international-cx-banking-at-concentrix-4487700916",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director Operations (International CX Banking) at Concentrix",
+    "snippet": "The Role: We are seeking an accomplished and strategic leader to join our team as Director – Operations to manage our International Banking Voice Services.",
+    "jd_chars": 3998
+  },
+  {
+    "roleFamilyActual": "Process Mining & Process Intelligence Director",
+    "eligible": false,
+    "eligibilityReason": "The role is a specialist technology leadership position focused on Celonis implementation and process intelligence, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 40,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a specialized technology role that is not aligned with the candidate's core operational expertise.",
+    "strengths": [
+      "Candidate's 21+ years of operations leadership meets the seniority requirement for a Director-level role.",
+      "Candidate's experience in BFSI and insurance operations provides some adjacent industry knowledge to healthcare."
+    ],
+    "gaps": [
+      "Role requires direct hands-on experience with Celonis or comparable process mining platforms, which is not mentioned in the candidate's resume.",
+      "Role focuses on process mining technology implementation and COE governance, not BPO operations management.",
+      "Role requires specific healthcare payer/provider process knowledge (claims, credentialing), which is not the candidate's core expertise.",
+      "Candidate's experience is in traditional BPO operations, not process intelligence or agentic AI integration."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a specialized technology leadership position focused on Celonis implementation and process intelligence in healthcare, which is not aligned with the candidate's core expertise in BPO/contact center operations.",
+    "url": "https://in.linkedin.com/jobs/view/director-process-mining-process-intelligence-celonis-implementation-healthcare-at-sutherland-4490612918?position=4&pageNum=0&refId=o7ZxADszn21FK4wiRNlPxw%3D%3D&trackingId=N0UoqceQi1mGc3pnGmYBKw%3D%3D",
+    "final_url": "https://in.linkedin.com/jobs/view/director-process-mining-process-intelligence-celonis-implementation-healthcare-at-sutherland-4490612918",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director-Process Mining & Process Intelligence (Celonis",
+    "snippet": "This role leads Sutherland's Process Mining / Process Intelligence Center of Excellence (COE) for healthcare payer and provider operations, ...",
+    "jd_chars": 5075
+  },
+  {
+    "roleFamilyActual": "Medical Coding Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is in healthcare-medical coding, a specialist clinical/medical domain, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 95,
+      "responsibilityFit": 20,
+      "industryFit": 15,
+      "experienceFit": 60
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a medical coding role in a healthcare BPO, which is a distinct industry from the candidate's core BPO/contact center experience.",
+    "strengths": [
+      "Candidate has 21+ years of operations leadership experience, meeting the seniority requirement of 18-24 years.",
+      "Candidate has experience in BPO operations and process transformation, which is adjacent to the operational excellence aspect of the role."
+    ],
+    "gaps": [
+      "The role requires specific expertise in medical coding and healthcare revenue cycle management, which is not present in the candidate's profile.",
+      "The candidate's experience is in BFSI, travel, and general BPO operations, not healthcare or clinical coding.",
+      "The role is focused on healthcare-specific compliance and quality standards, which are not mentioned in the candidate's background."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in medical coding operations within the healthcare industry, which is not a match for the candidate's extensive experience in BPO/contact center operations and BFSI sectors. The candidate lacks the specific healthcare domain knowledge required for this position.",
+    "url": "https://in.linkedin.com/jobs/view/director-sr-director-operations-medical-coding-at-omega-healthcare-management-services-4484664398",
+    "final_url": "https://in.linkedin.com/jobs/view/director-sr-director-operations-medical-coding-at-omega-healthcare-management-services-4484664398",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director / Sr. Director - Operations - Medical Coding at Omega",
+    "snippet": "This role involves leading a high-performing leadership team, managing complex revenue cycles, and championing the integration of automation to ...",
+    "jd_chars": 2701
+  },
+  {
+    "roleFamilyActual": "Insurance Operations Service Delivery",
+    "eligible": true,
+    "eligibilityReason": "Role is BPO/Contact Center operations (Insurance) with Director-level seniority and P&L responsibilities.",
+    "scores": {
+      "roleFit": 85,
+      "seniorityFit": 90,
+      "responsibilityFit": 80,
+      "industryFit": 75,
+      "experienceFit": 85
+    },
+    "matchScore": 83,
+    "confidence": "Medium",
+    "confidenceReason": "JD is thin on specifics regarding scale and AI/automation focus, but core responsibilities align well with candidate's experience.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and role requires end-to-end insurance operations delivery with SLA/KPI governance (JD).",
+      "Candidate has P&L management experience (resume) and role requires prior P&L responsibilities for insurance products (JD).",
+      "Candidate has experience leading large teams (200+ professionals, resume) and role requires experience leading large teams in operations (JD).",
+      "Candidate has Six Sigma and process transformation experience (resume) and role requires driving continuous improvement and automation initiatives (JD).",
+      "Candidate has RFI/RFP analysis experience (resume) and role requires participation in RFP responses and business proposals (JD)."
+    ],
+    "gaps": [
+      "JD specifically mentions P&C insurance lifecycle (pre/post-placement activities) which is not explicitly mentioned in candidate's resume (only general insurance experience).",
+      "JD mentions domain expertise in Underwriting or Claims as an advantage which is not specified in candidate's profile."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This role is an excellent fit for Srikant's extensive BPO operations background, P&L experience, and leadership in large contact centers. While there are minor gaps in specific P&C insurance domain expertise, the core operational responsibilities align strongly with his profile.",
+    "url": "https://in.linkedin.com/jobs/view/service-delivery-lead-insurance-operations-at-genpact-4488119700",
+    "final_url": "https://in.linkedin.com/jobs/view/service-delivery-lead-insurance-operations-at-genpact-4488119700",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Service Delivery Lead-Insurance Operations at Genpact",
+    "snippet": "Service Delivery Lead-Insurance Operations at Genpact in Noida, Uttar Pradesh, India. Full-time Director role. Lead end to end delivery of ...",
+    "jd_chars": 2192
+  },
+  {
+    "roleFamilyActual": "Entry-level customer service associate",
+    "eligible": false,
+    "eligibilityReason": "This is an entry-level customer service associate role, not a director-level operations position.",
+    "scores": {
+      "roleFit": 5,
+      "seniorityFit": 5,
+      "responsibilityFit": 10,
+      "industryFit": 40,
+      "experienceFit": 5
+    },
+    "matchScore": 10,
+    "confidence": "High",
+    "confidenceReason": "The role is an entry-level associate position with a seniority level mismatch of 15+ years.",
+    "strengths": [
+      "Candidate has experience in customer service operations which aligns with the core function of handling customer calls.",
+      "Candidate has experience in BFSI operations which is one of the verticals mentioned for Firstsource."
+    ],
+    "gaps": [
+      "Role is entry-level, candidate is a Director with 21+ years of experience.",
+      "Role involves handling individual customer calls, candidate's experience is in leading large operations and P&L management.",
+      "Role does not require any of the candidate's specialized skills in business transformation, AI/GenAI automation, or workforce planning."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is an entry-level customer service associate position, which is a significant mismatch with the candidate's profile as a Director-level operations leader with 21+ years of experience.",
+    "url": "https://in.linkedin.com/jobs/view/associate-at-firstsource-4493265554",
+    "final_url": "https://in.linkedin.com/jobs/view/associate-at-firstsource-4493265554",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Associate at Firstsource — Mumbai Metropolitan Region | LinkedIn Jobs",
+    "snippet": "A CSA in this role handles incoming and outgoing customer calls related to the client's business, Director of Business Operations jobs",
+    "jd_chars": 2496
+  },
+  {
+    "roleFamilyActual": "BPO/Contact Center Operations Director",
+    "eligible": true,
+    "eligibilityReason": "Role is BPO/Contact Center operations with P&L, workforce planning, and business transformation responsibilities, matching candidate's core function.",
+    "scores": {
+      "roleFit": 90,
+      "seniorityFit": 95,
+      "responsibilityFit": 85,
+      "industryFit": 90,
+      "experienceFit": 85
+    },
+    "matchScore": 88,
+    "confidence": "High",
+    "confidenceReason": "JD is detailed with clear responsibilities and requirements, aligning closely with candidate's extensive BPO/Contact Center operations experience in BFSI.",
+    "strengths": [
+      "Candidate has 21+ years BPO/Contact Center operations experience (JD requires 20+ years in BFSI operations) and has led 200+ FTE (JD requires ≥800 FTE multi-site delivery).",
+      "Candidate's experience includes P&L management, workforce & capacity planning, and business transformation (JD requires ownership of $30M+ offshore P&L and transformation with Lean, RPA, GenAI).",
+      "Candidate has BFSI domain experience including insurance (JD requires deep domain in Life, Annuities & Retirement middle/back-office and contact center).",
+      "Candidate has RFI/RFP and solutioning experience (JD requires leading RFI/RFP responses and designing operating models).",
+      "Candidate has Six Sigma Green Belt and AI/GenAI automation experience (JD requires Lean Six Sigma and GenAI implementation with quantified outcomes)."
+    ],
+    "gaps": [
+      "Candidate has not led operations at the scale of 800+ FTE mentioned in the JD.",
+      "Candidate's experience is primarily in US/UK operations, while this role is specifically for Life Insurance, Annuities & Retirement in the US market.",
+      "JD mentions preferred certifications like LOMA ALMI/FLMI, Lean Six Sigma Black Belt, COPC, which the candidate does not explicitly list."
+    ],
+    "recommendation": "Strong match",
+    "summary": "This is an exceptional fit for Srikant as the role aligns perfectly with his 21+ years of BPO/Contact Center operations experience, P&L management, and BFSI domain expertise. The role's focus on transformation, AI/GenAI, and client leadership matches his core strengths, though he would need to ramp up on the specific Life Insurance, Annuities & Retirement domain nuances and scale of operations.",
+    "url": "https://in.linkedin.com/jobs/view/director-ioa-lar-at-cognizant-4423988441",
+    "final_url": "https://in.linkedin.com/jobs/view/director-ioa-lar-at-cognizant-4423988441",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Director- IOA - LAR at Cognizant — Gurgaon, Haryana, India",
+    "snippet": "20+ years BFSI operations; 10+ years in Life, Annuities & Retirement. Proven leadership of ≥800 FTE multi-site delivery and $30M+ offshore P&L. Deep domain ...",
+    "jd_chars": 3943
+  },
+  {
+    "roleFamilyActual": "Asset Management Business Finance/FP&A",
+    "eligible": false,
+    "eligibilityReason": "The role is a Finance/FP&A role focused on AUM reporting and financial transformation, not a BPO/Contact Center operations role.",
+    "scores": {
+      "roleFit": 5,
+      "seniorityFit": 60,
+      "responsibilityFit": 5,
+      "industryFit": 30,
+      "experienceFit": 10
+    },
+    "matchScore": 15,
+    "confidence": "High",
+    "confidenceReason": "The JD is very clear that this is a finance role, not an operations role, making it an obvious mismatch.",
+    "strengths": [],
+    "gaps": [
+      "The role requires AUM/FP&A finance expertise, which is completely outside the candidate's BPO/Contact Center operations background.",
+      "The candidate's experience is in workforce planning and operational governance, not financial reporting or data transformation for asset management."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in Asset Management Business Finance/FP&A, a completely different domain from the candidate's extensive background in BPO and Contact Center operations. There is no functional overlap.",
+    "url": "https://in.linkedin.com/jobs/view/bpo-director-at-ntt-data-north-america-4479538271",
+    "final_url": "https://in.linkedin.com/jobs/view/bpo-director-at-ntt-data-north-america-4479538271",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "BPO Director at NTT DATA North America - Jobs",
+    "snippet": "Apply for BPO Director at NTT DATA North America in Mumbai Metropolitan Region. Full-time Director role. See responsibilities, qualifications, and similar ...",
+    "jd_chars": 6607
+  },
+  {
+    "roleFamilyActual": "Clinical Operations (Healthcare)",
+    "eligible": false,
+    "eligibilityReason": "The role is clinical healthcare operations (managing RN reviews for US healthcare) - not BPO/contact center operations or business transformation.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 90,
+      "responsibilityFit": 15,
+      "industryFit": 5,
+      "experienceFit": 20
+    },
+    "matchScore": 20,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and clearly clinical in nature, leaving no ambiguity about the role's focus.",
+    "strengths": [
+      "Candidate's seniority as a Director aligns with the Sr. Director level required.",
+      "Candidate's experience in managing large teams (200+ BPO professionals) demonstrates leadership capacity for a large-scale operation."
+    ],
+    "gaps": [
+      "Role requires US NCLEX-certified RNs and deep clinical expertise (medical necessity, clinical guidelines), which is absent from the candidate's profile.",
+      "Candidate's experience is in BPO/contact center operations, not clinical healthcare operations.",
+      "Role requires specific knowledge of US healthcare systems, payer landscape, and regulatory standards (CMS, NCQA, HIPAA), which is not in the candidate's background.",
+      "Candidate has no experience in clinical review processes, medical documentation assessment, or working with Medical Directors."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in clinical healthcare operations, which is fundamentally different from the candidate's extensive BPO and contact center operations background. The candidate lacks the required clinical expertise and healthcare industry knowledge.",
+    "url": "https://in.linkedin.com/jobs/view/sr-director-cinical-operations-at-cohere-health-4481246855",
+    "final_url": "https://in.linkedin.com/jobs/view/sr-director-cinical-operations-at-cohere-health-4481246855",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Sr. Director, Cinical Operations at Cohere Health - Jobs",
+    "snippet": "The Sr. Director, GIC India Clinical Operations is a foundational leadership role responsible for establishing, scaling, and managing the clinical RN review ...",
+    "jd_chars": 13816
+  },
+  {
+    "roleFamilyActual": "Healthcare Insurance Operations Director",
+    "eligible": false,
+    "eligibilityReason": "Role requires deep domain expertise in US Healthcare - Life Insurance & Annuity operations, which is outside the candidate's core BPO/CX/BFSI operations profile.",
+    "scores": {
+      "roleFit": 40,
+      "seniorityFit": 85,
+      "responsibilityFit": 60,
+      "industryFit": 45,
+      "experienceFit": 55
+    },
+    "matchScore": 52,
+    "confidence": "Medium",
+    "confidenceReason": "JD clearly specifies healthcare insurance domain expertise as a must-have, which conflicts with candidate's general BPO/BFSI background.",
+    "strengths": [
+      "Candidate has 21+ years in BPO/Contact Center operations (resume) and role requires 15+ years experience (JD).",
+      "Candidate has P&L management experience (resume) and role requires P&L management (JD).",
+      "Candidate has experience leading large teams (resume) and role requires senior leadership (JD).",
+      "Candidate has business transformation experience (resume) and role requires business transformation (JD)."
+    ],
+    "gaps": [
+      "Role requires specific US Healthcare - Life Insurance & Annuity domain expertise, which is not mentioned in candidate's resume.",
+      "Candidate's BFSI experience is general (resume), while role requires specialized healthcare insurance operations (JD).",
+      "Role requires multi-geo delivery leadership for healthcare operations, which is not evident in candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "While the candidate has strong general BPO operations and P&L experience, the role requires specialized US Healthcare - Life Insurance & Annuity domain expertise that is not present in the candidate's profile.",
+    "url": "https://in.linkedin.com/jobs/view/bpo-senior-director-at-ntt-data-north-america-4491757064",
+    "final_url": "https://in.linkedin.com/jobs/view/bpo-senior-director-at-ntt-data-north-america-4491757064",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "BPO Senior Director at NTT DATA North America",
+    "snippet": "BPO Senior Director at NTT DATA North America in Chennai, Tamil Nadu, India. Full-time Director role. Lead and manage large-scale US Healthcare ...",
+    "jd_chars": 2405
+  },
+  {
+    "roleFamilyActual": "Life Sciences Consulting Practice Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is in Life Sciences consulting practice management, not BPO/Contact Center operations, and requires domain expertise in Pharma/Biotech/MedTech which is not in the candidate's profile.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 30,
+      "industryFit": 10,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a consulting practice operations role in Life Sciences, which is a different domain from the candidate's extensive BPO/Contact Center background.",
+    "strengths": [
+      "Candidate has 21+ years of experience in business operations and P&L management, which aligns with the JD's requirement for P&L & Financial Management.",
+      "Candidate has experience in workforce and capacity planning, which matches a key responsibility in the JD.",
+      "Candidate has experience in client relationship management and stakeholder leadership, which aligns with the JD's requirement for executive stakeholder management."
+    ],
+    "gaps": [
+      "The role requires domain expertise in Life Sciences (Pharma, Biotech, MedTech, Clinical, Regulatory, Commercial), which the candidate does not have.",
+      "The role is in consulting practice management, not BPO/Contact Center operations, which is the candidate's core expertise.",
+      "The role requires experience in consulting GTM & Sales Enablement, which is not mentioned in the candidate's profile.",
+      "The role requires building capabilities in Life Sciences domains and developing reusable assets/accelerators specific to consulting, which is outside the candidate's experience."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in Life Sciences consulting practice operations, which is not aligned with the candidate's extensive BPO/Contact Center operations background. While the candidate has strong operations management skills, they lack the required Life Sciences domain expertise and consulting practice experience.",
+    "url": "https://in.linkedin.com/jobs/view/chief-of-operations-life-sciences-consulting-practice-at-ntt-data-north-america-4495563970",
+    "final_url": "https://in.linkedin.com/jobs/view/chief-of-operations-life-sciences-consulting-practice-at-ntt-data-north-america-4495563970",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Chief of Operations - Life Sciences Consulting Practice at NTT DATA",
+    "snippet": "We are currently seeking a Chief of Operations - Life Sciences Consulting Practice to join our team in Bengaluru, Karnātaka (IN-KA), India (IN).",
+    "jd_chars": 5401
+  },
+  {
+    "roleFamilyActual": "Customer Experience & Strategic Operations",
+    "eligible": true,
+    "eligibilityReason": "The role is centered on customer experience operations and strategic execution, which aligns with the candidate's BPO/CX operations background.",
+    "scores": {
+      "roleFit": 75,
+      "seniorityFit": 90,
+      "responsibilityFit": 70,
+      "industryFit": 55,
+      "experienceFit": 80
+    },
+    "matchScore": 74,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is somewhat thin on specifics, but the core responsibilities align well with the candidate's extensive CX operations background.",
+    "strengths": [
+      "Candidate has 21+ years of experience in BPO and Contact Center operations, including customer service, customer experience, and customer journey management (JD requires 12+ years in Customer Experience/Customer Operations).",
+      "Candidate has extensive experience in SLA/KPI governance, quality management, and establishing service standards (JD requires establishing service standards, SLAs, escalation frameworks, and quality checks).",
+      "Candidate has strong experience in operational transformation and continuous improvement (JD requires driving cross-functional issue resolution and continuous improvement).",
+      "Candidate has experience in process design and workflow optimization (JD requires mapping end-to-end consumer journey and identifying friction points).",
+      "Candidate has experience in analyzing customer data and performance analytics (JD requires tracking CX performance through dashboards and identifying recurring issues)."
+    ],
+    "gaps": [
+      "The JD emphasizes VOC program development and customer communities, which is not explicitly mentioned in the candidate's profile.",
+      "The role is in the FMCG/D2C industry, which is different from the candidate's primary BFSI, Insurance, and Travel & Hospitality experience.",
+      "The JD requires translating customer feedback into product, packaging, and communication decisions, which is more product-focused than the candidate's operational background."
+    ],
+    "recommendation": "Apply",
+    "summary": "This role is a strong fit for Srikant's extensive CX operations background, particularly in service delivery, SLA governance, and process improvement. While there is a slight industry mismatch and the role has a product-focused element not present in his profile, his seniority and operational leadership make him a compelling candidate.",
+    "url": "https://in.linkedin.com/jobs/view/head%E2%80%93-customer-experience-strategic-operations-at-sweet-karam-coffee-4495308203",
+    "final_url": "https://in.linkedin.com/jobs/view/head%E2%80%93-customer-experience-strategic-operations-at-sweet-karam-coffee-4495308203",
+    "host": "in.linkedin.com",
+    "company": "",
+    "title": "Customer Experience & Strategic Operations at Sweet Karam Coffee",
+    "snippet": "Apply for Head– Customer Experience & Strategic Operations at Sweet Karam Coffee in Chennai, Tamil Nadu, India. Full-time Mid-Senior level ...",
+    "jd_chars": 3207
+  },
+  {
+    "roleFamilyActual": "Payment operations & GTM strategy",
+    "eligible": false,
+    "eligibilityReason": "This role is focused on payment processing, fintech operations, and GTM strategy, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 85,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 25
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The role is clearly defined and focused on payments, but the candidate's background is in BPO operations with no direct payment processing experience.",
+    "strengths": [
+      "Candidate has 21+ years of operations experience at Director level, meeting the seniority requirement",
+      "Candidate has experience with KPI monitoring and reporting, which aligns with the payment operations KPI tracking requirement",
+      "Candidate has experience with cross-functional collaboration and stakeholder management, which is relevant to the GTM execution aspect"
+    ],
+    "gaps": [
+      "No experience in payment operations or payment processing systems",
+      "No experience in fintech or payment facilitator/ISV environments",
+      "No experience with payment compliance and regulatory requirements",
+      "Background is in BPO/contact center operations, not financial operations",
+      "No experience with CRM and pipeline tools like Salesforce"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is focused on payment operations and GTM strategy in a fintech environment, which doesn't align with the candidate's extensive background in BPO/contact center operations. The candidate lacks direct experience in payment processing systems and fintech operations.",
+    "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004393003",
+    "final_url": "https://job-boards.greenhouse.io/zenoti/jobs/8004393003",
+    "host": "job-boards.greenhouse.io",
+    "company": "zenoti",
+    "title": "Job Application for Director of Payment Operations & GTM Strategy at Zenoti",
+    "snippet": "We are hiring a Director of Operations to run our payment operations function. Fintech GTM Execution Act as the main operational point of contact between the ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Customer Success leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is Customer Success (client-facing retention/product adoption), not BPO/Contact Center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 25
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "Clear mismatch between candidate's operations background and Customer Success focus.",
+    "strengths": [
+      "Senior leadership experience (21+ years as Director) aligns with the Director level required",
+      "Experience with client relationship management and escalations is transferable to customer success"
+    ],
+    "gaps": [
+      "No experience in SaaS Customer Success operations or retention outcomes",
+      "No experience with Salesforce reporting for executive audiences",
+      "No experience with product adoption or utilization guidance",
+      "Not based in the United States as required by the role"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a Customer Success leadership position in a SaaS company, which is fundamentally different from the candidate's BPO/Contact Center operations background. The candidate has strong senior leadership experience but lacks the specific SaaS customer success, retention, and product adoption expertise required.",
+    "url": "https://job-boards.greenhouse.io/starrez/jobs/5406158008",
+    "final_url": "https://job-boards.greenhouse.io/starrez/jobs/5406158008",
+    "host": "job-boards.greenhouse.io",
+    "company": "starrez",
+    "title": "Job Application for Director, Customer Success at StarRez",
+    "snippet": "5+ years' experience leading Customer Success teams in a SaaS environment. Experience with Digital and Scaled Customer Success. Experience leading people ...",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Customer Success Management",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on customer relationship management, retention, and revenue growth, which falls under pure customer success rather than BPO/contact center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 10,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 25
+    },
+    "matchScore": 18,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a customer success role that is misaligned with the candidate's BPO operations background.",
+    "strengths": [
+      "Candidate has experience in customer experience and retention (from resume) which aligns with the customer focus mentioned in the JD",
+      "Candidate has AI/GenAI automation experience (from resume) which aligns with the AI fluency requirement in the JD"
+    ],
+    "gaps": [
+      "The role requires 3-7 years of experience while the candidate has 21+ years of experience, indicating a significant seniority mismatch",
+      "The role is focused on customer success/account management rather than BPO operations",
+      "The role requires direct ownership of Net Revenue Retention (NRR) which is not part of the candidate's core operations background"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a customer success position that does not align with the candidate's extensive BPO operations background. While there are minor overlaps in customer experience and AI skills, the core responsibilities and seniority requirements are a poor match.",
+    "url": "https://job-boards.greenhouse.io/cleoindia/jobs/4734961005",
+    "final_url": "https://job-boards.greenhouse.io/cleoindia/jobs/4734961005",
+    "host": "job-boards.greenhouse.io",
+    "company": "cleoindia",
+    "title": "Job Application for Customer Success Manager at Cleo (India)",
+    "snippet": "Customer Success Manager. Department: Sales & Revenue. Level: IC – Mid-Level. Location: Bangalore. Type: Full Time. Reports To: Director, Customer Success.",
+    "jd_chars": 6000
+  },
+  {
+    "roleFamilyActual": "Marketing technology and operations leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on marketing technology, CRM integration, and B2B marketing operations, not BPO/contact center operations or P&L management.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 25
+    },
+    "matchScore": 24,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and clearly outlines a marketing operations focus, making the low eligibility determination clear.",
+    "strengths": [
+      "Senior leadership experience (21+ years as Director) aligns with the Director-level seniority required.",
+      "Experience with CRM and AI automation in operations shows some technical aptitude, though not in a marketing context.",
+      "Experience leading large teams (200+) and managing US/UK operations indicates capability for leading a remote India team."
+    ],
+    "gaps": [
+      "The role requires B2B marketing and marketing technology experience, which the candidate does not possess.",
+      "The JD focuses on marketing automation (HubSpot, Salesforce) and web analytics, not BPO/contact center operations.",
+      "The candidate's experience is in BFSI, insurance, and travel industries, not professional services (consulting, accounting, legal).",
+      "The role requires ownership of a marketing technology stack and data pipelines, which is outside the candidate's operational P&L focus."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in marketing technology and operations, which is outside the candidate's core expertise in BPO/contact center operations and P&L management. The candidate's seniority is a match, but the functional responsibilities and required skills are misaligned.",
+    "url": "https://jobs.ashbyhq.com/riveron/44a066ce-ee23-4755-8b76-7b35139388d1",
+    "final_url": "https://jobs.ashbyhq.com/riveron/44a066ce-ee23-4755-8b76-7b35139388d1",
+    "host": "jobs.ashbyhq.com",
+    "company": "riveron",
+    "title": "Director - Marketing Technology and Operations @ Riveron",
+    "snippet": "At least 5 years leading marketing teams in India, including hiring, developing and managing the performance of team members. Experience in a Global Capability ...",
+    "jd_chars": 6063
+  },
+  {
+    "roleFamilyActual": "Customer Success Management",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on customer success, account expansion, and retention in a SaaS cybersecurity company, not BPO/contact center operations or P&L management.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 85,
+      "responsibilityFit": 30,
+      "industryFit": 25,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a customer success role with account management responsibilities, which has minimal overlap with the candidate's BPO operations background.",
+    "strengths": [
+      "Candidate has 21+ years of leadership experience as a Director, which meets the seniority requirement of 7+ years in leadership positions",
+      "Candidate has experience managing large teams (200+ BPO professionals) which aligns with leading a customer success team",
+      "Candidate has experience with KPI governance and performance management, which is relevant to monitoring CS metrics like NRR and GRR"
+    ],
+    "gaps": [
+      "The role requires deep SaaS customer success experience, which is not present in the candidate's BPO operations background",
+      "The role focuses on account expansion and growth strategies in a cybersecurity SaaS context, not operational efficiency or P&L management",
+      "The candidate has no experience with customer success tools like GainSight or ChurnZero, which are key to this role",
+      "The role requires technical understanding of cybersecurity and SaaS products, which is not evident in the candidate's profile"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a poor fit for Srikant as it's focused on customer success in a SaaS cybersecurity environment, requiring experience with account management, SaaS operations, and technical customer engagement—none of which align with his BPO/contact center operations background.",
+    "url": "https://jobs.ashbyhq.com/upguard/adb116f9-ecf8-469b-bed7-7f1a6daadf56",
+    "final_url": "https://jobs.ashbyhq.com/upguard/adb116f9-ecf8-469b-bed7-7f1a6daadf56",
+    "host": "jobs.ashbyhq.com",
+    "company": "upguard",
+    "title": "Director of Customer Success, APAC @ UpGuard Inc.",
+    "snippet": "We're looking for a Director of Customer Success to join our high-performing team to manage and lead the APAC Customer Success team.",
+    "jd_chars": 6351
+  },
+  {
+    "roleFamilyActual": "Technology Business Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on business operations and strategy within a cybersecurity technology company, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 25,
+      "industryFit": 10,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a technology-focused business operations role, which is outside the candidate's core BPO/contact center expertise.",
+    "strengths": [
+      "Candidate has 21+ years of director-level experience, meeting the seniority requirement.",
+      "Candidate has experience in business transformation and operational excellence, which aligns with some aspects of the role.",
+      "Candidate has experience with AI/GenAI automation in operations, which aligns with the 'AI First mindset' requirement."
+    ],
+    "gaps": [
+      "The role is in the cybersecurity technology industry, while the candidate's experience is primarily in BPO, contact centers, and BFSI.",
+      "The role focuses on business operations, strategy, and process improvement within a tech company, not BPO/contact center operations.",
+      "The role requires experience in B2B technology organizations, which is not the candidate's primary background."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is not a fit for Srikant as it's focused on business operations within a cybersecurity technology company, while his expertise is in BPO/contact center operations. Although his seniority and some of his transformation experience overlap, the industry and core operational focus are misaligned.",
+    "url": "https://jobs.ashbyhq.com/hackerone/a105ffa8-5c50-4976-a51a-8a3ff64738ee",
+    "final_url": "https://jobs.ashbyhq.com/hackerone/a105ffa8-5c50-4976-a51a-8a3ff64738ee",
+    "host": "jobs.ashbyhq.com",
+    "company": "hackerone",
+    "title": "Business Operations Director @ HackerOne",
+    "snippet": "Minimum Qualifications 8+ years of experience in business operations, business strategy, management consulting, or related roles within enterprise B2B ...",
+    "jd_chars": 7198
+  },
+  {
+    "roleFamilyActual": "Customer Success Management (Software Dev Tools)",
+    "eligible": false,
+    "eligibilityReason": "The role is a Customer Success Management role for a software development tool, not a BPO/Contact Center operations role.",
+    "scores": {
+      "roleFit": 5,
+      "seniorityFit": 90,
+      "responsibilityFit": 10,
+      "industryFit": 15,
+      "experienceFit": 20
+    },
+    "matchScore": 15,
+    "confidence": "Medium",
+    "confidenceReason": "The role is clearly defined as a non-BPO, software-focused customer success role, making the mismatch evident.",
+    "strengths": [
+      "Candidate has 21+ years of leadership experience which meets the 'at least 5 years in a leadership role' qualification",
+      "Candidate has experience with AI/GenAI which could be relevant to understanding the product"
+    ],
+    "gaps": [
+      "Role is customer success for a software development tool, not BPO/contact center operations",
+      "Role requires technical competency in software development practices and code review processes, which is not in the candidate's background",
+      "Role focuses on post-sales software customer adoption and retention, not operational delivery or workforce management",
+      "No experience in a high-growth technology company or software development ecosystem"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is for a Customer Success Director at a software development company, which is completely outside the candidate's BPO/Contact Center operations background. While the seniority level matches, the functional role, industry, and required technical skills are a poor fit.",
+    "url": "https://jobs.ashbyhq.com/coderabbit/4343a4b5-e98e-4e4e-a466-d1c899d59c2b",
+    "final_url": "https://jobs.ashbyhq.com/coderabbit/4343a4b5-e98e-4e4e-a466-d1c899d59c2b",
+    "host": "jobs.ashbyhq.com",
+    "company": "coderabbit",
+    "title": "Director, Enterprise Customer Success Management @ CodeRabbit",
+    "snippet": "This leader will shape and scale the post-sales strategy and operations, helping customers derive maximal value from their engagement. Key Responsibilities.",
+    "jd_chars": 4942
+  },
+  {
+    "roleFamilyActual": "Fraud Product Strategy & Operations",
+    "eligible": false,
+    "eligibilityReason": "The role is specialized in fraud operations and risk management, which is outside the candidate's core BPO/contact center operations domain.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 90,
+      "responsibilityFit": 30,
+      "industryFit": 40,
+      "experienceFit": 30
+    },
+    "matchScore": 28,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed but clearly outside the candidate's core operations domain, with only minor overlaps in process management and AI automation.",
+    "strengths": [
+      "Candidate has 21+ years of operations leadership experience, which meets the seniority requirement for a Director role",
+      "Candidate has experience in process optimization and operational excellence, which aligns with the JD's requirement to design and improve processes",
+      "Candidate has experience with AI/GenAI automation in operations, which overlaps with the JD's requirement to leverage AI and automation"
+    ],
+    "gaps": [
+      "The role requires deep expertise in fraud operations, fraud intelligence, and risk management, which the candidate does not have",
+      "The role requires experience in fraud judgment and understanding evolving fraud patterns, which is not present in the candidate's background",
+      "The role is in the fintech/identity verification industry, which is different from the candidate's BFSI operations experience",
+      "The role requires technical fluency with product, analytics, engineering, and machine learning teams, which is not evident in the candidate's profile"
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is in fraud operations and risk management, which is outside the candidate's core BPO/contact center operations domain. While the candidate has strong operations leadership and process optimization experience, they lack the specific fraud domain expertise required for this position.",
+    "url": "https://jobs.ashbyhq.com/sentilink/9dede4eb-548a-4937-9994-3a88661b61b9",
+    "final_url": "https://jobs.ashbyhq.com/sentilink/9dede4eb-548a-4937-9994-3a88661b61b9",
+    "host": "jobs.ashbyhq.com",
+    "company": "sentilink",
+    "title": "Director of Fraud Product Strategy @ SentiLink",
+    "snippet": "Requirements: 8+ years of experience in fraud operations, fraud intelligence, risk management, trust & safety, investigations, analytics, or a related domain,",
+    "jd_chars": 6853
+  },
+  {
+    "roleFamilyActual": "Client Account Management & Commercial Leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is focused on client retention, commercial account management, and revenue growth, which is a revenue-carrying sales function rather than BPO/Contact Center operations management.",
+    "scores": {
+      "roleFit": 30,
+      "seniorityFit": 85,
+      "responsibilityFit": 40,
+      "industryFit": 70,
+      "experienceFit": 65
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear on its commercial focus, but the candidate's operational expertise in BFSI and CX could be tangentially relevant to understanding client needs.",
+    "strengths": [
+      "Candidate has 21+ years of BPO/Contact Center experience (JD requires 10+ years in BPO/CX)",
+      "Candidate has extensive BFSI experience (JD lists BFSI as a target sector)",
+      "Candidate has experience with AI/GenAI in operations (JD lists AI data operations as a plus)"
+    ],
+    "gaps": [
+      "The role requires direct ownership of strategic client relationships with revenue targets, which is a commercial/sales function, while the candidate's background is in operations management, not client account management.",
+      "The JD emphasizes commercial expertise like pricing, contract negotiation, and revenue forecasting, which are not core parts of the candidate's operational leadership profile.",
+      "The role requires representing client interests internally and driving commercial reviews, which is fundamentally different from the candidate's focus on internal P&L and service delivery."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a commercial client management position focused on revenue growth and account retention, which is not aligned with Srikant's core expertise in BPO operations management, P&L, and workforce planning. His operational experience is tangentially relevant but does not match the primary commercial nature of this VP, Client Services role.",
+    "url": "https://jobs.lever.co/jobgether/86f39383-d04d-4806-abd8-8ef7708edfb3",
+    "final_url": "https://jobs.lever.co/jobgether/86f39383-d04d-4806-abd8-8ef7708edfb3",
+    "host": "jobs.lever.co",
+    "company": "jobgether",
+    "title": "Jobgether - VP, Client Services - Lever",
+    "snippet": "This is a remote, home-office position with regular travel to client sites. Requirements: 10+ years of experience in BPO, customer experience (CX), or related ...",
+    "jd_chars": 5140
+  },
+  {
+    "roleFamilyActual": "Enterprise Process Excellence & Business Strategy",
+    "eligible": false,
+    "eligibilityReason": "The role is a strategic process engineering role across the entire business, not a BPO/Contact Center operations role.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 30,
+      "industryFit": 5,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is detailed and clearly outlines a non-BPO, enterprise-wide strategic role.",
+    "strengths": [
+      "Candidate has 21+ years of experience and a Director-level title, matching the seniority requirement.",
+      "Candidate is a certified Six Sigma Green Belt, demonstrating process improvement methodology experience.",
+      "Candidate has experience with business transformation and process optimization."
+    ],
+    "gaps": [
+      "The role is an enterprise-wide business process strategist, not a BPO/Contact Center operations leader.",
+      "The role requires experience in the solar/energy storage industry, which the candidate lacks.",
+      "The role requires Lean Six Sigma Black Belt certification, while the candidate is only a Green Belt.",
+      "The role focuses on end-to-end business workflows, not BPO operations or workforce management."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a strategic enterprise process excellence position for the solar/energy industry, not a BPO or contact center operations role. While the candidate's seniority is a match, the core function, industry, and required certifications are a significant mismatch.",
+    "url": "https://jobs.lever.co/omnidian/f10f073e-ea65-4d1b-bed3-af75c797aa87?lever-source%5B%5D=jobs.congruentvc.com",
+    "final_url": "https://jobs.lever.co/omnidian/f10f073e-ea65-4d1b-bed3-af75c797aa87?lever-source%5B%5D=jobs.congruentvc.com",
+    "host": "jobs.lever.co",
+    "company": "omnidian",
+    "title": "Omnidian - Director of Business Process Excellence - Lever",
+    "snippet": "This role looks across the whole business, from Go-To-Market through Operations and Field Services, to decide where process change will have the biggest impact ... Missing:  VP  | Show results with:",
+    "jd_chars": 8000
+  },
+  {
+    "roleFamilyActual": "Healthcare Enterprise Sales Leadership",
+    "eligible": false,
+    "eligibilityReason": "The role is a revenue-carrying sales position focused on enterprise sales in the healthcare staffing industry, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 10,
+      "seniorityFit": 80,
+      "responsibilityFit": 15,
+      "industryFit": 20,
+      "experienceFit": 30
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The JD clearly outlines a sales leadership role with enterprise sales responsibilities, which is completely outside the candidate's operations background.",
+    "strengths": [
+      "Candidate has 21+ years of leadership experience (Director-level) which aligns with the seniority requirement of the VP role.",
+      "Candidate has experience in BPO operations, which is one of the workforce solutions mentioned in the JD portfolio."
+    ],
+    "gaps": [
+      "The role requires enterprise sales experience, while the candidate's background is entirely in operations (not sales).",
+      "The role is focused on healthcare staffing sales, while the candidate's industry experience is in BFSI, insurance, travel & hospitality, and general BPO.",
+      "The role requires pipeline development, forecasting, and closing enterprise sales deals, which are not part of the candidate's operational responsibilities.",
+      "The role requires building and managing a sales team, while the candidate's people leadership experience is within operations (not sales leadership)."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a healthcare-focused enterprise sales leadership position, which is not a fit for Srikant's extensive background in BPO and contact center operations. His expertise in P&L management and workforce planning is operational, not sales-oriented.",
+    "url": "https://jobs.lever.co/jobgether/31e4fc3f-86eb-41bf-b8cd-05a3eb5d9e40",
+    "final_url": "https://jobs.lever.co/jobgether/31e4fc3f-86eb-41bf-b8cd-05a3eb5d9e40",
+    "host": "jobs.lever.co",
+    "company": "jobgether",
+    "title": "VP of Workforce Solutions - Jobgether - Lever",
+    "snippet": "This is a remote, full-time leadership position requiring approximately 50% travel and a strong presence in the healthcare industry. BPO, CAP, workforce ...",
+    "jd_chars": 7975
+  },
+  {
+    "roleFamilyActual": "Product Management (Inventory/Ecommerce)",
+    "eligible": false,
+    "eligibilityReason": "The role is a Product Management position focused on inventory systems for an ecommerce platform, not a BPO/Contact Center operations role.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 90,
+      "responsibilityFit": 20,
+      "industryFit": 30,
+      "experienceFit": 40
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD is clear about the product management focus, but the candidate's extensive operations experience in adjacent fields like automation creates some ambiguity.",
+    "strengths": [
+      "Candidate has 21+ years of leadership experience at Director level, meeting the seniority requirement.",
+      "Candidate has experience with AI, GenAI, and automation in operations, which is relevant to the tech-driven nature of the role."
+    ],
+    "gaps": [
+      "The role is product management, not operations management. The candidate has no product management experience.",
+      "The role requires deep knowledge of inventory management, supply chain, and logistics, which the candidate does not possess.",
+      "The role is for an ecommerce technology company, not a BPO or contact center."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a significant mismatch for the candidate. While the seniority level is appropriate, the core function is product management for inventory systems in an ecommerce technology company, which is outside the candidate's entire career focus on BPO and contact center operations.",
+    "url": "https://jobs.lever.co/pattern/f29230dd-47f1-4126-b1b5-9ac1d6e14740",
+    "final_url": "https://jobs.lever.co/pattern/f29230dd-47f1-4126-b1b5-9ac1d6e14740",
+    "host": "jobs.lever.co",
+    "company": "pattern",
+    "title": "Pattern - Director of Product Management, Inventory",
+    "snippet": "You will manage product managers and work with UX designers, engineers, and operations leaders between the US and India, and be supervised by the VP of product ...",
+    "jd_chars": 7260
+  },
+  {
+    "roleFamilyActual": "Global Account Management (Sales Revenue)",
+    "eligible": false,
+    "eligibilityReason": "This role is revenue-focused sales/account management, not BPO/contact center operations.",
+    "scores": {
+      "roleFit": 15,
+      "seniorityFit": 85,
+      "responsibilityFit": 10,
+      "industryFit": 40,
+      "experienceFit": 20
+    },
+    "matchScore": 25,
+    "confidence": "High",
+    "confidenceReason": "The JD is clear about revenue-focused account management, which directly conflicts with the candidate's operations background.",
+    "strengths": [
+      "Candidate has Director-level seniority which aligns with the 'Director' title required.",
+      "Candidate has experience with international operations which could be relevant for managing global teams.",
+      "Candidate has experience with SaaS and technical products in a BPO context, though not direct sales."
+    ],
+    "gaps": [
+      "Role requires driving ARR and expansion revenue, while candidate's experience is in operational cost management.",
+      "Role requires leading account managers for upsell/cross-sell, while candidate leads BPO operations teams.",
+      "Role focuses on technical product translation for CIOs/CISOs, not operational process optimization.",
+      "No evidence of direct sales or account management experience in candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is for a revenue-focused Global Account Management leader, which is fundamentally different from Srikant's BPO operations background. While his seniority level matches, his core expertise in operational excellence and workforce planning doesn't align with the sales and expansion requirements of this position.",
+    "url": "https://jobs.lever.co/jumpcloud/d045efcf-da77-4ec8-976b-42de957c8f3d",
+    "final_url": "https://jobs.lever.co/jumpcloud/d045efcf-da77-4ec8-976b-42de957c8f3d",
+    "host": "jobs.lever.co",
+    "company": "jumpcloud",
+    "title": "JumpCloud - Director of Global Account Management - India",
+    "snippet": "- Remote Customer Success … 8+ years of experience leading and managing teams of account managers. Experience working with technically complex software ...",
+    "jd_chars": 7744
+  },
+  {
+    "roleFamilyActual": "Financial Controls & Risk Governance",
+    "eligible": false,
+    "eligibilityReason": "The role focuses on financial controls, risk management, compliance, and audit, which is outside the candidate's BPO/contact center operations family.",
+    "scores": {
+      "roleFit": 20,
+      "seniorityFit": 85,
+      "responsibilityFit": 25,
+      "industryFit": 80,
+      "experienceFit": 50
+    },
+    "matchScore": 25,
+    "confidence": "Medium",
+    "confidenceReason": "The JD clearly outlines a financial controls and risk governance role, which is misaligned with the candidate's core BPO operations expertise.",
+    "strengths": [
+      "The candidate has 21+ years of experience in BFSI operations (JD requires financial services experience).",
+      "The candidate has experience in operational analytics and reporting (JD requires executive reporting and KPI governance).",
+      "The candidate has AI/GenAI automation experience (JD prefers AI implementation experience)."
+    ],
+    "gaps": [
+      "The role requires a CA certification and strong accounting/finance background, which the candidate does not possess.",
+      "The role focuses on financial controls, risk management, compliance, and audit, which is outside the candidate's core operations expertise.",
+      "The role requires experience with operational risk, internal controls, and regulatory examinations, which is not evident in the candidate's profile."
+    ],
+    "recommendation": "Skip",
+    "summary": "This role is a financial controls and risk governance position in a BFSI environment, which is not aligned with the candidate's core BPO/contact center operations expertise. While the candidate has relevant BFSI and AI experience, the lack of financial controls background and required certification makes this a poor fit.",
+    "url": "https://www.linkedin.com/jobs/view/4493018738",
+    "final_url": "https://in.linkedin.com/jobs/view/director-call-center-operations-control-at-ocwen-financial-solutions-pvt-ltd-apac-4493018738",
+    "host": "www.linkedin.com",
+    "company": "",
+    "title": "Director, Call Center Operations Control at Ocwen Financial",
+    "snippet": "This role is responsible for executive performance reporting, Contact Center Operations Management Business Reviews (MBRs), Balanced Scorecard ...",
+    "jd_chars": 8511
+  }
+]

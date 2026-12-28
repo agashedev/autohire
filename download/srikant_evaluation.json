@@ -1,0 +1,2481 @@
+{
+  "candidate": "SRIKANT KOLLU",
+  "resume": "data/resume_srikant.txt",
+  "label": "srikant",
+  "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+  "candidateId": "cand_d6bdf2b32216ccd4",
+  "profile": {
+    "schemaVersion": "1.0",
+    "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+    "extractedAt": "2026-11-24T20:25:35",
+    "facts": {
+      "name": "SRIKANT KOLLU",
+      "contacts": {
+        "email": "candidate@example.com",
+        "phone": "+00-0000000000"
+      },
+      "companies": [
+        "IRON MAN LIFESTYLE (IML)",
+        "GALAXY BPM SERVICES PVT. LTD. (Company subsequently ceased operations.)",
+        "MOTIF INDIA INFOTECH PVT. LTD.\t\t\t\tAug 12 – Nov 14",
+        "MAX NEW YORK LIFE INSURANCE CO. LTD.\t\t\tNov 07 – Jul 12",
+        "ICICI LOMBARD GENERAL INSURANCE CO. LTD.\t\t\t\tMay 05 – Oct 07"
+      ],
+      "roles": [],
+      "education": [
+        {
+          "degree": "B.Sc",
+          "field": "",
+          "inst": "",
+          "year": 2008
+        }
+      ],
+      "certifications": [
+        "Six Sigma",
+        "Yellow Belt",
+        "Green Belt",
+        "Lean",
+        "CPA"
+      ],
+      "technologies": [
+        "CRM",
+        "Excel"
+      ],
+      "statedYears": 21
+    },
+    "inferences": {
+      "experienceYears": {
+        "value": 21,
+        "confidence": 1,
+        "source": "resume"
+      },
+      "roleFamilies": [
+        {
+          "name": "Operations Management",
+          "confidence": 1,
+          "evidence": [
+            "Director – Operations",
+            "Operations Strategy",
+            "Business Performance Management",
+            "P&L Management"
+          ]
+        },
+        {
+          "name": "Business Transformation",
+          "confidence": 1,
+          "evidence": [
+            "Business Transformation",
+            "Process Transformation",
+            "Operational Transformation",
+            "Digital Transformation"
+          ]
+        },
+        {
+          "name": "Customer Experience",
+          "confidence": 1,
+          "evidence": [
+            "Customer Experience",
+            "Customer Journey Management",
+            "Customer Support / Service"
+          ]
+        },
+        {
+          "name": "Workforce Planning",
+          "confidence": 1,
+          "evidence": [
+            "Workforce & Capacity Planning",
+            "Workforce Planning",
+            "Capacity Planning",
+            "Staffing Models"
+          ]
+        },
+        {
+          "name": "Contact Center Management",
+          "confidence": 1,
+          "evidence": [
+            "BPO Operations",
+            "Contact Center Operations",
+            "Service Delivery"
+          ]
+        }
+      ],
+      "seniority": "Senior Director with 21+ years of progressive leadership experience",
+      "leadershipScope": "Leading 200+ BPO professionals across US and UK operations with end-to-end P&L responsibility",
+      "functionalExpertise": [
+        "Operations Strategy",
+        "P&L Management",
+        "Business Performance Management",
+        "Process Transformation",
+        "AI, GenAI & Automation",
+        "Workforce & Capacity Planning",
+        "Customer Experience",
+        "Operational Excellence",
+        "Risk Management",
+        "Change Management"
+      ],
+      "industryExperience": [
+        {
+          "industry": "BPO",
+          "years": 21
+        },
+        {
+          "industry": "BFSI",
+          "years": 21
+        },
+        {
+          "industry": "Insurance",
+          "years": 21
+        },
+        {
+          "industry": "Travel & Hospitality",
+          "years": 21
+        },
+        {
+          "industry": "Digital Marketing",
+          "years": 21
+        },
+        {
+          "industry": "Recruitment & Staffing",
+          "years": 21
+        },
+        {
+          "industry": "NBFC",
+          "years": 21
+        }
+      ],
+      "searchTitleSynonyms": [
+        "Director of Operations",
+        "Operations Director",
+        "Head of Operations",
+        "VP of Operations",
+        "Business Transformation Director",
+        "Operations Manager",
+        "BPO Director"
+      ],
+      "supportedMandatory": [
+        "P&L Management",
+        "Operations Leadership",
+        "Business Transformation",
+        "Customer Experience",
+        "Workforce Planning",
+        "Process Improvement",
+        "Risk Management",
+        "Change Management",
+        "Six Sigma Green Belt"
+      ],
+      "careerTransitions": [
+        {
+          "from": "Operations Management",
+          "to": "Business Transformation",
+          "plausibility": "high"
+        },
+        {
+          "from": "Contact Center Operations",
+          "to": "Customer Experience",
+          "plausibility": "high"
+        },
+        {
+          "from": "General Operations",
+          "to": "AI/GenAI & Automation",
+          "plausibility": "medium"
+        }
+      ],
+      "warnings": [
+        "Resume shows extensive breadth across multiple industries but limited depth on specific achievements in each",
+        "Current role duration is only 3 months (Jun 2024 – Present), which may not provide enough evidence for current capabilities"
+      ]
+    },
+    "preferences": {
+      "targetTitles": [],
+      "locations": [],
+      "workModes": [],
+      "excludeRoles": [],
+      "salaryFloor": null
+    },
+    "profileVersion": "1.0",
+    "modelVersion": "glm-5.2",
+    "promptVersion": "profile-v1"
+  },
+  "results": [
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "15+ years of experience in operations within a BPO/Outsourcing space in customer service domain",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Experience: 15+ years of experience in operations within a BPO/Outsourcing space in customer service domain"
+        },
+        {
+          "id": "r2",
+          "text": "at least 3+yrs supporting US Telecom in messaging domain",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "with at least 3+yrs supporting US Telecom in messaging domain"
+        },
+        {
+          "id": "r3",
+          "text": "Lead operational improvements across the business vertical, optimize resource allocation",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead operational improvements across the business vertical, optimize resource allocation"
+        },
+        {
+          "id": "r4",
+          "text": "Manage the P&L for business operations",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Manage the P&L for business operations"
+        },
+        {
+          "id": "r5",
+          "text": "Oversee a large, high-performing team",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Oversee a large, high-performing team"
+        },
+        {
+          "id": "r6",
+          "text": "Proven success in leading large teams (HC of 500+ FTEs)",
+          "classification": "leadership",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Proven success in leading large teams (HC of 500+ FTEs)"
+        },
+        {
+          "id": "r7",
+          "text": "MBA or Postgraduate degree preferred",
+          "classification": "preferred",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "Education: MBA or Postgraduate degree preferred"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "15+ years of experience in operations within a BPO/Outsourcing space in customer service domain",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "21+ years of experience across BPO, Contact Center, BFSI, Insurance, Travel & Hospitality, Digital Marketing, Recruitment & Staffing, NBFC and Customer Operations",
+            "Director-level Operations & Business Transformation leader"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has 21 years of experience in BPO and customer service domains, exceeding the 15-year requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "at least 3+yrs supporting US Telecom in messaging domain",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Resume does not mention any experience specifically in the US Telecom or messaging domain.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Lead operational improvements across the business vertical, optimize resource allocation",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Process Transformation",
+            "Operational Excellence",
+            "Process Improvement",
+            "Workforce & Capacity Planning",
+            "Resource Utilization"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate's resume shows extensive experience in process transformation, operational excellence, and workforce planning, which aligns with operational improvements and resource optimization.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Manage the P&L for business operations",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "P&L & Business Performance",
+            "P&L Management",
+            "end-to-end P&L responsibility"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has direct and explicit experience in P&L management and is currently responsible for end-to-end P&L.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Oversee a large, high-performing team",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Leading 200+ BPO professionals",
+            "Large-Team Leadership"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has experience leading large teams (200+ BPO professionals), which aligns with the requirement to oversee a large team.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "Proven success in leading large teams (HC of 500+ FTEs)",
+          "classification": "leadership",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Leading 200+ BPO professionals"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience leading large teams, but the current scope is 200+ FTEs, which is less than the 500+ FTEs specified in the JD.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "MBA or Postgraduate degree preferred",
+          "classification": "preferred",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Resume lists education as B.Sc, with no mention of an MBA or postgraduate degree.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": true,
+      "eligibilityReason": "The candidate meets the critical mandatory requirements for BPO operations experience, P&L management, and operational leadership, though there is a gap in US Telecom domain expertise.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 90,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 75,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 75,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 85,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 60,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 90,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 60,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 79
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is detailed, but the evidence for the critical US Telecom domain experience is absent from the resume.",
+      "strengths": [
+        {
+          "resumeFact": "21+ years of experience across BPO, Contact Center, BFSI, Insurance, Travel & Hospitality, Digital Marketing, Recruitment & Staffing, NBFC and Customer Operations",
+          "jdRequirement": "r1"
+        },
+        {
+          "resumeFact": "Currently leading 200+ BPO professionals supporting US and UK operations, with responsibility across business performance, P&L, service delivery, workforce and capacity planning, customer experience, operational governance, people leadership, client management and business transformation",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "Operations Strategy, P&L Management, Business Performance Management, Process Transformation, AI, GenAI & Automation, Workforce & Capacity Planning",
+          "jdRequirement": "r3"
+        }
+      ],
+      "gaps": [
+        "No evidence of 3+ years supporting US Telecom in messaging domain (r2)",
+        "Current team size (200+) is below the 500+ FTEs specified (r6)"
+      ],
+      "recommendation": "Apply",
+      "summary": "Srikant Kollu is a strong candidate with extensive BPO operations and P&L management experience, but lacks specific US Telecom domain experience. His leadership scope is slightly smaller than required, but his overall operational and transformation expertise make him a viable fit for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_associate_director_service_delivery_us_telecom_at_concentr",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_associate_director_service_d",
+        "jdHash": "40e04e28d096bcea",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:26:11"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Experience : 13 to 15 years of experience in Revenue Cycle Management/ US Provider industry"
+        },
+        {
+          "id": "r2",
+          "text": "strong focus on process improvement, digital transformation",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "with a strong focus on process improvement, digital transformation"
+        },
+        {
+          "id": "r3",
+          "text": "leverage deep business process understanding, a consulting mindset, analytics",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "leverage deep business process understanding, a consulting mindset, analytics"
+        },
+        {
+          "id": "r4",
+          "text": "Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation"
+        },
+        {
+          "id": "r5",
+          "text": "translate complex business challenges into technology-enabled solutions",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "translate complex business challenges into technology-enabled solutions"
+        },
+        {
+          "id": "r6",
+          "text": "lead cross-functional transformation initiatives",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "lead cross-functional transformation initiatives"
+        },
+        {
+          "id": "r7",
+          "text": "Mentor and lead Green Belt/Black Belt projects",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Mentor and lead Green Belt/Black Belt projects across global delivery teams"
+        },
+        {
+          "id": "r8",
+          "text": "Job location : Chennai/Hyderabad",
+          "classification": "location",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "Job location : Chennai/Hyderabad"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.8,
+          "explanation": "Candidate has 21 years of experience in BPO and Insurance, but no evidence of Revenue Cycle Management or US Provider industry experience. [evidence unverified against resume]",
+          "evidenceVerified": false
+        },
+        {
+          "id": "r2",
+          "text": "strong focus on process improvement, digital transformation",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Process Transformation",
+            "Process Improvement",
+            "Digital Transformation"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate's resume explicitly lists 'Process Transformation' and 'Process Improvement' as core capabilities and includes 'Digital Transformation' under their Transformation & Technology expertise.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "leverage deep business process understanding, a consulting mindset, analytics",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Business Transformation",
+            "Performance & Operational Analytics"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate's role as a 'Business Transformation' leader and expertise in 'Performance & Operational Analytics' align with this requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Six Sigma Green Belt",
+            "AI, GenAI & Automation"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate is a certified 'Six Sigma Green Belt' and lists 'AI, GenAI & Automation' as a functional expertise and technology area.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "translate complex business challenges into technology-enabled solutions",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Process Integration",
+            "Implementation Coordination"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate's experience in 'Process Integration' and 'Implementation Coordination' indicates ability to bridge business and technology.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "lead cross-functional transformation initiatives",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Cross-functional Leadership"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate lists 'Cross-functional Leadership' as a core leadership capability.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Mentor and lead Green Belt/Black Belt projects",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Six Sigma Green Belt"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate is a certified 'Six Sigma Green Belt' but there is no explicit evidence of mentoring or leading Green/Black Belt projects.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Job location : Chennai/Hyderabad",
+          "classification": "location",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Candidate's resume lists Delhi NCR as location, with no mention of Chennai or Hyderabad.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical mandatory gate r1 (Revenue Cycle Management/ US Provider industry) is contradicted by the candidate's resume.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 90,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 30,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 85,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 90,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 20,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 90,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 80,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 49
+      },
+      "confidence": "Low",
+      "confidenceReason": "The JD is detailed and provides clear requirements, but the candidate's evidence for the critical US Provider industry experience is absent. 2 evidence phrase(s) unverified.",
+      "strengths": [
+        {
+          "resumeFact": "Process Transformation",
+          "jdRequirement": "r2"
+        },
+        {
+          "resumeFact": "Six Sigma Green Belt",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "AI, GenAI & Automation",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "Cross-functional Leadership",
+          "jdRequirement": "r6"
+        }
+      ],
+      "gaps": [
+        "No evidence of Revenue Cycle Management or US Provider industry experience (r1)",
+        "No explicit evidence of mentoring Green/Black Belt projects (r7)",
+        "Location mismatch (Delhi NCR vs Chennai/Hyderabad for r8)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "While Srikant Kollu has extensive experience in BPO operations, business transformation, and process improvement, he lacks the specific US Provider industry and Revenue Cycle Management experience critical for this role. His current 3-month role duration also raises questions about his capabilities.",
+      "evidenceWarnings": 2,
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_associate_director_business_transformation_at_firstsource_",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_associate_director_business_",
+        "jdHash": "8878aac8f7dbc825",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:25:53"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "Lead India-based delivery across multiple banking and financial services clients, covering Risk Consulting, Regulatory Reporting, Governance and Transformation engagements",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead India-based delivery across multiple banking and financial services clients, covering Risk Consulting, Regulatory Reporting, Governance and Transformation engagements"
+        },
+        {
+          "id": "r2",
+          "text": "Own delivery performance, service quality, operational governance, client commitments and escalation management",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Own delivery performance, service quality, operational governance, client commitments and escalation management"
+        },
+        {
+          "id": "r3",
+          "text": "Establish effective governance across programme leads, engagement managers and delivery teams",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Establish eAective governance across programme leads, engagement managers and delivery teams"
+        },
+        {
+          "id": "r4",
+          "text": "Drive standardisation, productivity, delivery excellence and continuous improvement across accounts",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Drive standardisation, productivity, delivery excellence and continuous improvement across accounts"
+        },
+        {
+          "id": "r5",
+          "text": "Maintain oversight of delivery financials, resource utilisation, staffing and operational risks",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Maintain oversight of delivery financials, resource utilisation, staAing and operational risks"
+        },
+        {
+          "id": "r6",
+          "text": "Develop and execute a GCC growth strategy targeting global banks and financial services institutions",
+          "classification": "business",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "Develop and execute a GCC growth strategy targeting global banks and financial services institutions with established or expanding operations in India"
+        },
+        {
+          "id": "r7",
+          "text": "Leverage existing relationships with GCC heads, risk leaders, operations executives and transformation stakeholders",
+          "classification": "business",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "Leverage existing relationships with GCC heads, risk leaders, operations executives and transformation stakeholders to originate new opportunities"
+        },
+        {
+          "id": "r8",
+          "text": "Own operational financial performance for the assigned India delivery portfolio, including revenue delivery, margins, cost management and productivity",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Own operational financial performance for the assigned India delivery portfolio, including revenue delivery, margins, cost management and productivity"
+        },
+        {
+          "id": "r9",
+          "text": "Lead and develop a high-performing organisation of engagement managers, programme managers, business analysts and risk specialists",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Lead and develop a high-performing organisation of engagement managers, programme managers, business analysts and risk specialists"
+        },
+        {
+          "id": "r10",
+          "text": "Identify and implement opportunities for AI, automation and digital transformation across risk and regulatory operations",
+          "classification": "technical",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "Identify and implement opportunities for AI, automation and digital transformation across risk and regulatory operations"
+        },
+        {
+          "id": "r11",
+          "text": "Banking and financial services domain expertise",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "a combination of strong delivery leadership, banking and financial services domain expertise, senior stakeholder management and an established professional network within India's GCC ecosystem"
+        },
+        {
+          "id": "r12",
+          "text": "Senior stakeholder management",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "a combination of strong delivery leadership, banking and financial services domain expertise, senior stakeholder management and an established professional network within India's GCC ecosystem"
+        },
+        {
+          "id": "r13",
+          "text": "Director level",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Director – Risk Consulting | India Delivery & GCC Growth"
+        },
+        {
+          "id": "r14",
+          "text": "Location: Mumbai",
+          "classification": "location",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "Location: Mumbai"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "Lead India-based delivery across multiple banking and financial services clients, covering Risk Consulting, Regulatory Reporting, Governance and Transformation engagements",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "Resume shows extensive BFSI and Insurance experience but does not explicitly mention 'Risk Consulting' or 'Regulatory Reporting' engagements. Experience is in BPO operations, not consulting delivery.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Own delivery performance, service quality, operational governance, client commitments and escalation management",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Own delivery performance, service quality, operational governance, client commitments and escalation management"
+          ],
+          "confidence": 0.8,
+          "explanation": "Resume explicitly states 'end-to-end responsibility for business performance, P&L, service delivery, people leadership, client relationships' which aligns with this requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Establish effective governance across programme leads, engagement managers and delivery teams",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Building and improving operating models, organizational structures, SOPs, RACI frameworks, workflows, performance-management systems"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience with governance frameworks like RACI and SOPs, but the context is BPO operations, not consulting programme management.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Drive standardisation, productivity, delivery excellence and continuous improvement across accounts",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Process Excellence & Governance: Lean Six Sigma | DMAIC | Process Improvement | Process Standardization | SOP Development | Continuous Improvement"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has direct experience with process standardization, continuous improvement, and Lean Six Sigma methodologies.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Maintain oversight of delivery financials, resource utilisation, staffing and operational risks",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "P&L Management",
+            "Workforce Planning",
+            "Capacity Planning",
+            "Risk Management"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has explicit experience in P&L management, workforce planning, and risk management, which directly covers this requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "Develop and execute a GCC growth strategy targeting global banks and financial services institutions",
+          "classification": "business",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.3,
+          "explanation": "No evidence of developing or executing growth strategies, especially for GCCs. Experience is in managing existing operations, not market expansion.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Leverage existing relationships with GCC heads, risk leaders, operations executives and transformation stakeholders",
+          "classification": "business",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.3,
+          "explanation": "No mention of GCC-specific relationships or networks. Client management experience is general, not with GCC executives.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Own operational financial performance for the assigned India delivery portfolio, including revenue delivery, margins, cost management and productivity",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "P&L Management",
+            "Cost Optimization",
+            "Revenue Management",
+            "Cost Management",
+            "Operational Profitability"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has extensive and explicit experience in P&L management and cost optimization, directly meeting this requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r9",
+          "text": "Lead and develop a high-performing organisation of engagement managers, programme managers, business analysts and risk specialists",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Large-Team Leadership",
+            "Multi-Location Leadership",
+            "Leadership Development",
+            "Succession Planning"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has leadership experience with large teams and talent development, but the context is BPO staff, not consulting specialists like engagement managers or risk specialists.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r10",
+          "text": "Identify and implement opportunities for AI, automation and digital transformation across risk and regulatory operations",
+          "classification": "technical",
+          "mandatory": false,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "AI, GenAI & Automation",
+            "Operations-side expertise in CRM, RPA, Conversational AI, GenAI, IVR, Speech Analytics and Workflow Automation"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has AI and automation expertise but in a BPO context, not specifically for risk and regulatory operations.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r11",
+          "text": "Banking and financial services domain expertise",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "BFSI | Insurance | US Banking Customer Service"
+          ],
+          "confidence": 0.9,
+          "explanation": "Resume explicitly lists BFSI and Insurance as core industry experience with specific mention of US Banking Customer Service.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r12",
+          "text": "Senior stakeholder management",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Client Relationship Management | International Client Management | Stakeholder Management | Client Governance"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate has direct experience with international client and stakeholder management, which aligns with this requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r13",
+          "text": "Director level",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Director – Operations"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's current and most recent role is Director – Operations, matching the required seniority level.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r14",
+          "text": "Location: Mumbai",
+          "classification": "location",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [
+            "Delhi NCR, India"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's resume lists Delhi NCR as location, not Mumbai. This is a non-mandatory preference.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical mandatory requirement r1 (Risk Consulting/Regulatory Reporting delivery) is not evidenced in the resume.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 65,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 49,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 80,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 70,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 75,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 60,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 80,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 49
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is comprehensive, but the candidate's resume lacks direct evidence for critical risk consulting delivery experience.",
+      "strengths": [
+        {
+          "resumeFact": "P&L Management",
+          "jdRequirement": "r8"
+        },
+        {
+          "resumeFact": "BFSI | Insurance | US Banking Customer Service",
+          "jdRequirement": "r11"
+        },
+        {
+          "resumeFact": "Lead 200+ BPO professionals",
+          "jdRequirement": "r9"
+        },
+        {
+          "resumeFact": "Risk Management",
+          "jdRequirement": "r5"
+        }
+      ],
+      "gaps": [
+        "No evidence of direct Risk Consulting or Regulatory Reporting delivery experience (critical gap for r1)",
+        "Experience is in BPO operations, not consulting delivery models",
+        "No evidence of GCC-specific growth strategy or relationship development",
+        "Location mismatch (Delhi NCR vs. Mumbai)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Srikant has strong operations leadership and BFSI experience but lacks the specific risk consulting delivery background required for this role. His profile is better suited for BPO operations rather than consulting delivery.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_e2_80_93_risk_consulting_india_delivery_gcc_growt",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_e2_80_93_risk_consu",
+        "jdHash": "a94c012e96611188",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:28:43"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "15+ years of B2B sales leadership experience in a high-pressure, target-driven environment",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "15+ years of B2B sales leadership experience in a high-pressure, target-driven environment."
+        },
+        {
+          "id": "r2",
+          "text": "Extensive experience in managing large-scale, complex operations, preferably within the digital advertising or technology sector",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Extensive experience in managing large-scale, complex operations, preferably within the digital advertising or technology sector."
+        },
+        {
+          "id": "r3",
+          "text": "Preference for candidates with direct or vendor experience in Google Ads Sales or Meta Ads Sales",
+          "classification": "preferred",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "Preference for candidates with direct or vendor experience in Google Ads Sales or Meta Ads Sales."
+        },
+        {
+          "id": "r4",
+          "text": "Proven ability to manage client relationships at a senior executive level",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Proven ability to manage client relationships at a senior executive level and a strong focus on customer-centricity."
+        },
+        {
+          "id": "r5",
+          "text": "Strong financial acumen, with experience in managing P&L and project financials",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Strong financial acumen, with experience in managing P&L and project financials."
+        },
+        {
+          "id": "r6",
+          "text": "Exceptional leadership skills with a track record of building, motivating, and managing large, diverse teams",
+          "classification": "leadership",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Exceptional leadership skills with a track record of building, motivating, and managing large, diverse teams."
+        },
+        {
+          "id": "r7",
+          "text": "Lead, mentor, and inspire a large team of sales professionals and managers",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Lead, mentor, and inspire a large team of sales professionals and managers."
+        },
+        {
+          "id": "r8",
+          "text": "Develop and implement strategic sales plans",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Develop and implement strategic sales plans that align with the client's goals and market dynamics."
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "15+ years of B2B sales leadership experience in a high-pressure, target-driven environment",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [],
+          "confidence": 0.8,
+          "explanation": "Candidate has 21 years of experience, but it is in Operations & Business Transformation, not B2B sales. The resume shows no sales leadership experience.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Extensive experience in managing large-scale, complex operations, preferably within the digital advertising or technology sector",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Lead 200+ BPO professionals supporting US and UK operations"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience managing large-scale operations (200+ BPO professionals), but the experience is in BPO, not digital advertising or technology.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Preference for candidates with direct or vendor experience in Google Ads Sales or Meta Ads Sales",
+          "classification": "preferred",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Resume does not mention any experience with Google Ads Sales or Meta Ads Sales.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Proven ability to manage client relationships at a senior executive level",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Client Relationship Management",
+            "International Client Management",
+            "Client Governance"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate's resume lists extensive client relationship management experience as a core leadership capability.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Strong financial acumen, with experience in managing P&L and project financials",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "P&L Management",
+            "Revenue Management",
+            "Cost Management"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate's resume explicitly lists P&L Management and other financial management skills as core capabilities.",
+          "evidenceVerified": false
+        },
+        {
+          "id": "r6",
+          "text": "Exceptional leadership skills with a track record of building, motivating, and managing large, diverse teams",
+          "classification": "leadership",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Large-Team Leadership",
+            "Multi-Location Leadership",
+            "People & Talent Leadership"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate's resume explicitly lists leadership of large teams as a core capability, which aligns with the requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Lead, mentor, and inspire a large team of sales professionals and managers",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Lead 200+ BPO professionals"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate has experience leading large teams, but they are BPO professionals, not sales professionals and managers as specified in the JD.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Develop and implement strategic sales plans",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Resume shows experience with strategic planning in an operations context ('Business Planning', 'Strategic Planning'), but not specifically 'strategic sales plans'.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Candidate's experience is in Operations & Business Transformation, not B2B sales leadership, which is a critical mandatory requirement.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 30,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 35,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 90,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 50,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 40,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 80,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 49
+      },
+      "confidence": "Low",
+      "confidenceReason": "The JD is detailed and the candidate's resume is comprehensive, but the core function (sales vs. operations) is a clear mismatch. 1 evidence phrase(s) unverified.",
+      "strengths": [
+        {
+          "resumeFact": "P&L Management",
+          "jdRequirement": "r5"
+        },
+        {
+          "resumeFact": "Client Relationship Management",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "Large-Team Leadership",
+          "jdRequirement": "r6"
+        }
+      ],
+      "gaps": [
+        "No B2B sales leadership experience (contradicts r1)",
+        "Experience is in BPO operations, not digital advertising or technology (fails r2)",
+        "No experience leading sales teams (contradicts r7)",
+        "No evidence of developing strategic sales plans (not evidenced r8)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "This candidate is a highly experienced Operations Director with strong P&L and client management skills, but their 21-year career is entirely in BPO operations, not B2B sales. The role requires sales leadership experience, which the candidate does not possess.",
+      "evidenceWarnings": 1,
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_ioa_at_cognizant_4406236102",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_ioa_at_cognizant_44",
+        "jdHash": "19b7ab8d23824280",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:29:20"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "leading the delivery, governance, and continuous improvement of People & Development operational services across the employee lifecycle, from post-onboarding through retirement or separation",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "leading the delivery, governance, and continuous improvement of People & Development operational services across the employee lifecycle, from post-onboarding through retirement or separation"
+        },
+        {
+          "id": "r2",
+          "text": "Lead all operational activities supporting employees from post-onboarding through retirement or separation",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead all operational activities supporting employees from post-onboarding through retirement or separation"
+        },
+        {
+          "id": "r3",
+          "text": "Own service performance across assigned H2R operational teams. Establish and monitor service level agreements (SLAs), key performance indicators (KPIs), quality standards, and customer satisfaction metrics",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Own service performance across assigned H2R operational teams. Establish and monitor service level agreements (SLAs), key performance indicators (KPIs), quality standards, and customer satisfaction metrics"
+        },
+        {
+          "id": "r4",
+          "text": "Oversee employee data management processes and workforce administration activities",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Oversee employee data management processes and workforce administration activities"
+        },
+        {
+          "id": "r5",
+          "text": "Lead administration and operational support for leave and absence programs",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Lead administration and operational support for leave and absence programs"
+        },
+        {
+          "id": "r6",
+          "text": "Lead retirement, resignation, termination, and offboarding processes",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Lead retirement, resignation, termination, and offboarding processes"
+        },
+        {
+          "id": "r7",
+          "text": "Drive continuous process improvement initiatives focused on simplification, standardization, automation, and digitization",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Drive continuous process improvement initiatives focused on simplification, standardization, automation, and digitization"
+        },
+        {
+          "id": "r8",
+          "text": "Champion technology adoption and AI-enabled service delivery capabilities",
+          "classification": "technical",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "Champion technology adoption and AI-enabled service delivery capabilities"
+        },
+        {
+          "id": "r9",
+          "text": "Lead a global team responsible for employee lifecycle administration, employee data management, leave and absence administration, employee movements, compliance and documentation management, HR case management, and offboarding services",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead a global team responsible for employee lifecycle administration, employee data management, leave and absence administration, employee movements, compliance and documentation management, HR case management, and offboarding services"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "leading the delivery, governance, and continuous improvement of People & Development operational services across the employee lifecycle, from post-onboarding through retirement or separation",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "The resume focuses on BPO/Contact Center operations, not HR/P&D operations. There is no mention of employee lifecycle, post-onboarding, or retirement/separation processes.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Lead all operational activities supporting employees from post-onboarding through retirement or separation",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "The candidate's experience is in BPO service delivery, not HR employee lifecycle operations. The resume does not cover onboarding, HR case management, or offboarding.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Own service performance across assigned H2R operational teams. Establish and monitor service level agreements (SLAs), key performance indicators (KPIs), quality standards, and customer satisfaction metrics",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "KPI/SLA Governance",
+            "KPI Frameworks",
+            "Performance Analytics"
+          ],
+          "confidence": 0.8,
+          "explanation": "The candidate has extensive experience with KPIs, SLAs, and performance management in a BPO context, but not specifically for HR operations.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Oversee employee data management processes and workforce administration activities",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Workforce Planning",
+            "Capacity Planning",
+            "Resource Allocation"
+          ],
+          "confidence": 0.8,
+          "explanation": "The candidate has workforce planning and management experience, but it's for BPO staffing, not HR data administration and employee records management.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Lead administration and operational support for leave and absence programs",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "The resume does not mention leave and absence administration or related HR processes.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "Lead retirement, resignation, termination, and offboarding processes",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "The resume does not mention offboarding, retirement, or termination processes.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Drive continuous process improvement initiatives focused on simplification, standardization, automation, and digitization",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Process Transformation",
+            "Process Improvement",
+            "Continuous Improvement"
+          ],
+          "confidence": 0.9,
+          "explanation": "The candidate has strong experience in process transformation and continuous improvement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Champion technology adoption and AI-enabled service delivery capabilities",
+          "classification": "technical",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "AI, GenAI & Automation",
+            "RPA",
+            "Workflow Automation"
+          ],
+          "confidence": 0.9,
+          "explanation": "The candidate has direct experience with AI, GenAI, and automation technologies.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r9",
+          "text": "Lead a global team responsible for employee lifecycle administration, employee data management, leave and absence administration, employee movements, compliance and documentation management, HR case management, and offboarding services",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.7,
+          "explanation": "The candidate leads a BPO team, not an HR operations team. The specific HR processes listed are not mentioned in the resume.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "The role requires HR/P&D operations expertise, which is not in the candidate's role families, and critical mandatory gates for HR-specific processes are not evidenced.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 30,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 40,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 70,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 90,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 20,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 60,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 70,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 49
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is detailed, but the candidate's resume shows no overlap with the core HR operations functions required for the role.",
+      "strengths": [
+        {
+          "resumeFact": "Process Transformation",
+          "jdRequirement": "r7"
+        },
+        {
+          "resumeFact": "AI, GenAI & Automation",
+          "jdRequirement": "r8"
+        },
+        {
+          "resumeFact": "KPI/SLA Governance",
+          "jdRequirement": "r3"
+        }
+      ],
+      "gaps": [
+        "No experience in HR employee lifecycle operations (onboarding, offboarding, retirement)",
+        "No experience with HR-specific processes like leave and absence administration",
+        "No experience leading HR operations teams or managing employee data records",
+        "Experience is in BPO/Contact Center operations, not HR/P&D operations"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "The candidate is a strong operations leader with extensive BPO and process transformation experience, but lacks the specific HR operations expertise required for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_p_d_delivery_operations_at_ntt_data_north_america",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_p_d_delivery_operat",
+        "jdHash": "389f859352ecb0eb",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:31:45"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "Lead the design of customer experience (CX) and business operations solutions for global clients.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead the design of customer experience (CX) and business operations solutions for global clients."
+        },
+        {
+          "id": "r2",
+          "text": "Own the solution strategy for new clients, account growth, and contract renewals.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Own the solution strategy for new clients, account growth, and contract renewals."
+        },
+        {
+          "id": "r3",
+          "text": "Lead responses to Requests for Proposal (RFPs), Requests for Information (RFIs), and other formal client requests.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead responses to Requests for Proposal (RFPs), Requests for Information (RFIs), and other formal client requests."
+        },
+        {
+          "id": "r4",
+          "text": "Develop solution designs, pricing models, business cases, and executive presentations.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Develop solution designs, pricing models, business cases, and executive presentations."
+        },
+        {
+          "id": "r5",
+          "text": "Relevant experience in CX, business process outsourcing (BPO), digital operations, contact centre services, or consulting within Telecom sector (Mandatory)",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Relevant experience in CX, business process outsourcing (BPO), digital operations, contact centre services, or consulting within Telecom sector (Mandatory)"
+        },
+        {
+          "id": "r6",
+          "text": "A proven record in presales, solution design, solution leadership or consulting for global clients.",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "A proven record in presales, solution design, solution leadership or consulting for global clients."
+        },
+        {
+          "id": "r7",
+          "text": "Knowledge of customer journeys, channel strategy, and service operating models across markets.",
+          "classification": "operational",
+          "mandatory": false,
+          "importance": "high",
+          "jdExcerpt": "Knowledge of customer journeys, channel strategy, and service operating models across markets."
+        },
+        {
+          "id": "r8",
+          "text": "Experience in proactive proposals, complex bids, pricing, commercial models, and business cases.",
+          "classification": "experience",
+          "mandatory": false,
+          "importance": "high",
+          "jdExcerpt": "Experience in proactive proposals, complex bids, pricing, commercial models, and business cases."
+        },
+        {
+          "id": "r9",
+          "text": "Ability to identify practical uses for AI, automation, analytics, and digital self-service.",
+          "classification": "technical",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "Ability to identify practical uses for AI, automation, analytics, and digital self-service."
+        },
+        {
+          "id": "r10",
+          "text": "Experience: 7–10 years of relevant experience",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Experience: 7–10 years of relevant experience"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "Lead the design of customer experience (CX) and business operations solutions for global clients.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Customer Experience",
+            "Business Transformation"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate's role families include Customer Experience and Business Transformation, and their responsibilities involve designing CX solutions.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Own the solution strategy for new clients, account growth, and contract renewals.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Business Transformation",
+            "Client Relationship Management"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience in business transformation and client management but lacks explicit evidence of owning solution strategy for new clients.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Lead responses to Requests for Proposal (RFPs), Requests for Information (RFIs), and other formal client requests.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "RFI / RFP & Business Acquisition"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate explicitly lists 'RFI / RFP Analysis' and 'Operational Solutioning' in their core capabilities.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Develop solution designs, pricing models, business cases, and executive presentations.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Business Cases",
+            "Cost-Benefit Analysis",
+            "ROI Assessment",
+            "Executive Presentations"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has direct experience with business cases, cost-benefit analysis, ROI, and executive presentations.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Relevant experience in CX, BPO, digital operations, contact centre services, or consulting within Telecom sector (Mandatory)",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Candidate has extensive CX and BPO experience but no explicit mention of telecom sector experience in the provided resume text.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "A proven record in presales, solution design, solution leadership or consulting for global clients.",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Business Transformation",
+            "Operational Solutioning"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience in solution design and business transformation but lacks explicit 'presales' terminology.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Knowledge of customer journeys, channel strategy, and service operating models across markets.",
+          "classification": "operational",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "Customer Journey Management",
+            "Customer Experience"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate lists 'Customer Journey Management' and 'Customer Experience' in their capabilities.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Experience in proactive proposals, complex bids, pricing, commercial models, and business cases.",
+          "classification": "experience",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "Business Cases",
+            "Cost-Benefit Analysis",
+            "ROI Assessment"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate has direct experience with business cases, cost-benefit analysis, and ROI.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r9",
+          "text": "Ability to identify practical uses for AI, automation, analytics, and digital self-service.",
+          "classification": "technical",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "AI, GenAI & Automation",
+            "RPA",
+            "Conversational AI"
+          ],
+          "confidence": 0.9,
+          "explanation": "Candidate lists AI, GenAI, RPA, and Conversational AI in their core capabilities.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r10",
+          "text": "Experience: 7–10 years of relevant experience",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "21+ years of experience"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has 21+ years of experience, which significantly exceeds the 7-10 year requirement.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Critical mandatory gate r5 (Telecom sector experience) is not evidenced, and gate r10 (experience level) is contradicted.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 85,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 49,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 90,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 90,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 85,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 80,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 49
+      },
+      "confidence": "Medium",
+      "confidenceReason": "JD is complete but evidence for telecom sector is missing in the provided resume text.",
+      "strengths": [
+        {
+          "resumeFact": "RFI / RFP & Business Acquisition",
+          "jdRequirement": "r3"
+        },
+        {
+          "resumeFact": "Business Cases, Cost-Benefit Analysis, ROI Assessment",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "AI, GenAI & Automation, RPA, Conversational AI",
+          "jdRequirement": "r9"
+        }
+      ],
+      "gaps": [
+        "No explicit telecom sector experience in the provided resume text (critical gap for r5)",
+        "Candidate's 21+ years of experience contradicts the 7-10 year requirement (r10)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Candidate has strong operational and transformation experience but lacks telecom sector experience and over-qualifies on years of experience, making them a poor fit for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_solutions_architecture_at_firstsource_4483231740",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_solutions_architect",
+        "jdHash": "9a1234cb4fb5074b",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:32:39"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "Lead the Process Mining COE - governance model, delivery playbooks, data pipeline standards, and reusable accelerators for healthcare use cases.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead the Process Mining COE - governance model, delivery playbooks, data pipeline standards, and reusable accelerators for healthcare use cases."
+        },
+        {
+          "id": "r2",
+          "text": "Lead the first proof-of-concept engagement (claims adjudication cycle time, provider data management, or a comparable payer/provider process) from data connector design through insight delivery and executive readout.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead the first proof-of-concept engagement (claims adjudication cycle time, provider data management, or a comparable payer/provider process) from data connector design through insight delivery and executive readout."
+        },
+        {
+          "id": "r3",
+          "text": "Serve as Sutherland's internal subject matter expert on the Process Intelligence Platform - object-centric process mining (OCPM), the Process Intelligence Graph, Context Model / Agent Toolkit (MCP-based), Data Core, and Orchestration Engine.",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Serve as Sutherland's internal subject matter expert on the Process Intelligence Platform - object-centric process mining (OCPM), the Process Intelligence Graph, Context Model / Agent Toolkit (MCP-based), Data Core, and Orchestration Engine."
+        },
+        {
+          "id": "r4",
+          "text": "Translate payer and provider operational pain points (claims, credentialing, enrollment, utilization management, contact center) into process mining use cases with clearly defined KPIs and ROI targets, defined before implementation begins.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Translate payer and provider operational pain points (claims, credentialing, enrollment, utilization management, contact center) into process mining use cases with clearly defined KPIs and ROI targets, defined before implementation begins."
+        },
+        {
+          "id": "r5",
+          "text": "Partner with vertical and account leadership to secure executive sponsorship for each engagement and manage the governance and change-management challenges that come with process transparency.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Partner with vertical and account leadership to secure executive sponsorship for each engagement and manage the governance and change-management challenges that come with process transparency (process ownership conflicts, cross-BU data access, political friction)."
+        },
+        {
+          "id": "r6",
+          "text": "Position and build process mining as the grounding/context layer feeding Sutherland's broader agentic AI and automation offerings - not a standalone analytics exercise.",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Integration with agentic AI roadmap. Position and build process mining as the grounding/context layer feeding Sutherland's broader agentic AI and automation offerings - not a standalone analytics exercise."
+        },
+        {
+          "id": "r7",
+          "text": "Support RFP responses, orals presentations, and client workshops as the technical authority on process intelligence, working alongside solution architects and bid managers.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Presales support. Support RFP responses, orals presentations, and client workshops as the technical authority on process intelligence, working alongside solution architects and bid managers."
+        },
+        {
+          "id": "r8",
+          "text": "As the COE scales, define staffing needs and build out a small core delivery team (data engineers, process analysts) under this function.",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Team build. As the COE scales, define staffing needs and build out a small core delivery team (data engineers, process analysts) under this function."
+        },
+        {
+          "id": "r9",
+          "text": "10+ years in healthcare operations, consulting, or technology delivery, with deep familiarity with payer and/or provider workflows.",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "10+ years in healthcare operations, consulting, or technology delivery, with deep familiarity with payer and/or provider workflows"
+        },
+        {
+          "id": "r10",
+          "text": "Hands-on experience deploying Celonis (or a comparable process mining platform) in a healthcare or healthcare-adjacent environment - direct implementation experience is required, not just familiarity with the category.",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Hands-on experience deploying Celonis (or a comparable process mining platform) in a healthcare or healthcare-adjacent environment - direct implementation experience is required, not just familiarity with the category."
+        },
+        {
+          "id": "r11",
+          "text": "Leadership role, not a maintenance role.",
+          "classification": "operational",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "This is a leadership role, not a maintenance role."
+        },
+        {
+          "id": "r12",
+          "text": "Define how Sutherland deploys, sells, and delivers Celonis-based process intelligence across payer and provider accounts.",
+          "classification": "business",
+          "mandatory": false,
+          "importance": "important",
+          "jdExcerpt": "The person in this seat will define how Sutherland deploys, sells, and delivers Celonis-based process intelligence across payer and provider accounts"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "Lead the Process Mining COE - governance model, delivery playbooks, data pipeline standards, and reusable accelerators for healthcare use cases.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The resume shows experience in 'Process Excellence & Governance' and 'Process Improvement', but there is no mention of leading a Process Mining COE, data pipeline standards, or healthcare-specific use cases.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Lead the first proof-of-concept engagement (claims adjudication cycle time, provider data management, or a comparable payer/provider process) from data connector design through insight delivery and executive readout.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The resume does not mention leading proof-of-concept engagements, data connector design, or specific healthcare processes like claims adjudication.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Serve as Sutherland's internal subject matter expert on the Process Intelligence Platform - object-centric process mining (OCPM), the Process Intelligence Graph, Context Model / Agent Toolkit (MCP-based), Data Core, and Orchestration Engine.",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The resume mentions 'Process Transformation' and 'AI, GenAI & Automation', but does not list any specific process mining platforms like Celonis, OCPM, or other technical components mentioned in the JD.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Translate payer and provider operational pain points (claims, credentialing, enrollment, utilization management, contact center) into process mining use cases with clearly defined KPIs and ROI targets, defined before implementation begins.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "While the candidate has experience in 'Business Performance Management' and 'KPI/SLA Governance', there is no evidence of translating specific healthcare operational pain points into process mining use cases.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Partner with vertical and account leadership to secure executive sponsorship for each engagement and manage the governance and change-management challenges that come with process transparency.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Change Management",
+            "Client & Stakeholder Management",
+            "Executive Presentations"
+          ],
+          "confidence": 0.7,
+          "explanation": "The candidate has experience in change management and stakeholder management, but the resume does not explicitly mention securing executive sponsorship or managing process transparency challenges.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "Position and build process mining as the grounding/context layer feeding Sutherland's broader agentic AI and automation offerings - not a standalone analytics exercise.",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The candidate mentions 'AI, GenAI & Automation' and 'Digital Transformation', but there is no specific evidence of positioning process mining as a grounding layer for agentic AI.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Support RFP responses, orals presentations, and client workshops as the technical authority on process intelligence, working alongside solution architects and bid managers.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The resume does not mention RFP support, client workshops, or acting as a technical authority on process intelligence.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "As the COE scales, define staffing needs and build out a small core delivery team (data engineers, process analysts) under this function.",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The candidate has experience in 'People & Talent Leadership' and 'Team build', but there is no mention of building a data engineering or process analyst team for a COE.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r9",
+          "text": "10+ years in healthcare operations, consulting, or technology delivery, with deep familiarity with payer and/or provider workflows.",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "BFSI",
+            "Insurance",
+            "NBFC"
+          ],
+          "confidence": 0.8,
+          "explanation": "The candidate's experience is in BPO, BFSI, Insurance, and NBFC, with no mention of healthcare operations, payer, or provider workflows.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r10",
+          "text": "Hands-on experience deploying Celonis (or a comparable process mining platform) in a healthcare or healthcare-adjacent environment - direct implementation experience is required, not just familiarity with the category.",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The resume mentions 'Process Transformation' and 'AI, GenAI & Automation', but there is no mention of Celonis or any specific process mining platform implementation.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r11",
+          "text": "Leadership role, not a maintenance role.",
+          "classification": "operational",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "Director – Operations",
+            "Leading 200+ BPO professionals",
+            "Business Transformation"
+          ],
+          "confidence": 0.9,
+          "explanation": "The candidate's resume clearly indicates a senior leadership role as a Director with experience in business transformation, not maintenance.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r12",
+          "text": "Define how Sutherland deploys, sells, and delivers Celonis-based process intelligence across payer and provider accounts.",
+          "classification": "business",
+          "mandatory": false,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "The candidate has experience in 'Business Transformation' and 'Client & Stakeholder Management', but there is no evidence of defining deployment, sales, or delivery of a specific technology like Celonis.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Candidate lacks direct healthcare industry experience and hands-on process mining platform implementation, which are critical mandatory requirements.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 60,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 20,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 80,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 50,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 10,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 70,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 48
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is detailed, but the candidate's experience in healthcare and process mining is not evidenced in the resume.",
+      "strengths": [
+        {
+          "resumeFact": "Director-level Operations & Business Transformation leader with 21+ years of experience",
+          "jdRequirement": "r11"
+        },
+        {
+          "resumeFact": "Leading 200+ BPO professionals with end-to-end P&L responsibility",
+          "jdRequirement": "r11"
+        },
+        {
+          "resumeFact": "Six Sigma Green Belt with strong experience in operational transformation",
+          "jdRequirement": "r5"
+        }
+      ],
+      "gaps": [
+        "No experience in healthcare operations, payer, or provider workflows (contradicts r9)",
+        "No hands-on experience with Celonis or comparable process mining platforms (not evidenced for r3, r10)",
+        "No evidence of leading a Process Mining COE or healthcare-specific use cases (not evidenced for r1, r4)",
+        "No experience in building a data engineering or process analyst team for a COE (not evidenced for r8)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "The candidate has strong general operations and business transformation leadership experience but lacks the specific healthcare industry background and hands-on process mining platform implementation required for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_process_mining_process_intelligence_celonis_imple",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_process_mining_proc",
+        "jdHash": "fccc60d2bead180c",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:32:16"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "Lead HR transformation through data, analytics, quality, and continuous improvement across global HR Operations",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Lead HR transformation through data, analytics, quality, and continuous improvement across global HR Operations."
+        },
+        {
+          "id": "r2",
+          "text": "Responsible for driving operational excellence, service quality, continuous improvement, and customer satisfaction across Human Resources Outsourcing (HRO) operations",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "You will be responsible for driving operational excellence, service quality, continuous improvement, and customer satisfaction across Human Resources Outsourcing (HRO) operations."
+        },
+        {
+          "id": "r3",
+          "text": "Six Sigma Black Belt – certified",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "If you're a Six Sigma Black Belt – certified HR Operations leader passionate about driving operational excellence and transformation in some of the best companies in the world, then we'd love to hear from you!"
+        },
+        {
+          "id": "r4",
+          "text": "HR Operations leader",
+          "classification": "functional",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "If you're a Six Sigma Black Belt – certified HR Operations leader passionate about driving operational excellence and transformation in some of the best companies in the world, then we'd love to hear from you!"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "Lead HR transformation through data, analytics, quality, and continuous improvement across global HR Operations",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.8,
+          "explanation": "The resume shows experience in general business transformation and process excellence but does not mention 'HR transformation' or any specific HR domain experience.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "Responsible for driving operational excellence, service quality, continuous improvement, and customer satisfaction across Human Resources Outsourcing (HRO) operations",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.8,
+          "explanation": "The candidate has extensive experience in operational excellence and customer satisfaction, but it is entirely within BPO/BFSI/Insurance contexts, not in HR Outsourcing (HRO).",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Six Sigma Black Belt – certified",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Six Sigma Green Belt"
+          ],
+          "confidence": 1.0,
+          "explanation": "The resume explicitly states 'Six Sigma Green Belt' and does not mention a Black Belt certification.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "HR Operations leader",
+          "classification": "functional",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.8,
+          "explanation": "The candidate's experience is in BPO, Contact Center, and general Operations, with no mention of HR operations, HR services, or HR-related functions.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "The candidate does not have evidence of HR Operations experience, has a Six Sigma Green Belt not Black Belt, and lacks any HR domain experience.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 10,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 15,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 85,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 80,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 10,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 70,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 40,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 40
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is a snippet, but the critical mismatches (HR domain, Black Belt) are clear and unambiguous.",
+      "strengths": [
+        {
+          "resumeFact": "Leading 200+ BPO professionals",
+          "jdRequirement": "r2"
+        },
+        {
+          "resumeFact": "Process Transformation",
+          "jdRequirement": "r1"
+        },
+        {
+          "resumeFact": "Six Sigma Green Belt",
+          "jdRequirement": "r3"
+        }
+      ],
+      "gaps": [
+        "No evidence of HR Operations or HRO domain experience",
+        "Certification is Six Sigma Green Belt, not the required Black Belt",
+        "Experience is in BPO/BFSI/Insurance, not HR Services"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Srikant Kollu is a highly experienced BPO operations leader with strong transformation and process improvement skills, but his experience is entirely outside the HR domain and he does not possess the required Six Sigma Black Belt certification.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_hro_service_excellence_at_sutherland_4482910607",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_hro_service_excelle",
+        "jdHash": "89e8f4f1026dfcdb",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:28:56"
+    },
+    {
+      "eligible": false,
+      "eligibilityReason": "evaluator failed: JSONDecodeError",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 0,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 0,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 0,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 0,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 0,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 0,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 0,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 0
+      },
+      "confidence": "Low",
+      "confidenceReason": "evaluator call failed",
+      "requirements": [],
+      "gates": [],
+      "strengths": [],
+      "gaps": [
+        "evaluation failed"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Evaluation failed; treat as Skip.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_business_operations_associate_director_at_accenture_in_ind",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_business_operations_associat",
+        "jdHash": "ff9f9aefa6580ead",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:28:14"
+    },
+    {
+      "eligible": false,
+      "eligibilityReason": "evaluator failed: JSONDecodeError",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 0,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 0,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 0,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 0,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 0,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 0,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 0,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 0
+      },
+      "confidence": "Low",
+      "confidenceReason": "evaluator call failed",
+      "requirements": [],
+      "gates": [],
+      "strengths": [],
+      "gaps": [
+        "evaluation failed"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Evaluation failed; treat as Skip.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:f4239e5df2fa4eacbff0aeb6",
+        "name": "SRIKANT KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_director_of_operations_at_delhivery_4479493232",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_director_of_operations_at_de",
+        "jdHash": "5711cd2bafced3a7",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:31:24"
+    }
+  ],
+  "ranAt": "2026-11-24T20:32:39"
+}

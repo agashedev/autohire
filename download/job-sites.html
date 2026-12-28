@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoHire: Jobs by site</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;max-width:860px;margin:auto;padding:16px;color:#111;background:#fff}
+input,button{font:inherit;padding:8px 10px;margin:0 6px 6px 0;border:1px solid #bbb;border-radius:6px}
+button{background:#1d4ed8;color:#fff;border:0;cursor:pointer}
+.site{border:1px solid #ddd;border-radius:8px;padding:10px 12px;margin:8px 0}
+.head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+li{margin:4px 0}a{color:#1d4ed8}small{color:#555}
+</style></head><body>
+<p><a href="AutoHire.html">← AutoHire</a></p>
+<h2>Jobs by site</h2>
+<form id="f"><input id="role" placeholder="Job title, e.g. Operations Director" size="32" required>
+<input id="loc" placeholder="City (blank = India)"><button>Show</button></form>
+<p id="info"><small>Openings listed here come from your last AutoHire search. Use “Search on site” to see everything on that site.</small></p>
+<div id="out"></div>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,text,parent){const e=document.createElement(tag);if(text)e.textContent=text;if(parent)parent.appendChild(e);return e}
+function link(text,url,parent){const a=el('a',text,parent);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+async function show(){
+  const role=$('role').value.trim(),loc=$('loc').value.trim();
+  try{localStorage.setItem('jobSites',JSON.stringify([role,loc]))}catch(e){}
+  $('out').textContent='';
+  try{
+    const r=await fetch('/api/job-sites?'+new URLSearchParams({role,location:loc}));
+    if(!r.ok)throw new Error('server answered '+r.status);
+    const d=await r.json();
+    $('info').textContent=d.poolSize?`Last search${d.savedAt?' ('+d.savedAt+')':''}: ${d.poolSize} openings, ${d.otherSources} of them from other sources. The list below is not filtered by the boxes above.`
+      :'No saved search yet. Run a search in AutoHire to list openings here; the search links already work.';
+    for(const s of d.sites){
+      const box=el('div','',$('out'));box.className='site';
+      const head=el('div','',box);head.className='head';
+      el('strong',`${s.name} (${s.count} found)`,head);
+      link(s.searchKind==='site'?'Search on site ↗':'Search via Google ↗',s.searchUrl,head);
+      if(!s.count)continue;
+      const det=el('details','',box);el('summary','Show openings',det);const ul=el('ul','',det);
+      for(const j of s.jobs){const li=el('li','',ul);link(j.title||'Job',j.url,li);el('small',' '+[j.company,j.location].filter(Boolean).join(' · '),li)}
+    }
+  }catch(e){$('info').textContent='Could not reach AutoHire ('+e.message+'). Keep the AutoHire window open and open this page from the app.'}
+}
+$('f').addEventListener('submit',e=>{e.preventDefault();show()});
+try{const s=JSON.parse(localStorage.getItem('jobSites'));if(s){$('role').value=s[0];$('loc').value=s[1];show()}}catch(e){}
+</script></body></html>

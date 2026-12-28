@@ -1,0 +1,16 @@
+AutoHire v7.5.54
+
+INSTALL
+1. Extract this ZIP to a NEW folder. Do not merge it into the old folder.
+2. Double-click start.bat.
+3. Keep the black AutoHire console open while using AutoHire in the browser.
+4. When finished, close the AutoHire browser window, then close the AutoHire console. The Windows Job Object guard is designed to stop the server and all Playwright/browser descendants when the console closes.
+5. To run diagnostics, double-click RUN_FULL_AUTOHIRE_QA.bat. Open reports/FULL_QA_REPORT.html.
+
+KEYS
+No .env file or API key is included. A Gemini key is optional for starting the local app; AI-backed features need a configured provider. Add your own key locally in .env only if you want those features. Never share .env.
+
+DATA
+The release excludes the virtual environment, local .env, local SQLite task database, temporary evaluation cache and other candidate resume files. AutoHire recreates its local runtime/database as needed. Your Srikant candidate profile and main job/evaluation JSON data are retained.
+
+Keep the previous folder as a backup until you confirm this release on your PC.

@@ -1,0 +1,39 @@
+﻿check,status,detail
+Python runtime,PASS,3.12.3
+File: download/AutoHire.html,PASS,present
+File: scripts/server.py,PASS,present
+File: scripts/source_health_check.py,PASS,present
+File: scripts/evaluate_candidate.py,PASS,present
+File: data/fetched_jobs.json,PASS,present
+File: data/ranked_jobs.json,PASS,present
+File: data/evaluations.json,PASS,present
+Python syntax scan,PASS,79 scanned; no syntax errors
+Full regression suite (every test_*.py),PASS,"PASS  test_search_concurrency.py  (2.3s)
+PASS  test_v7527_search.py  (0.1s)
+PASS  test_v7529_ats.py  (0.1s)
+PASS  test_v7532_performance.py  (0.1s)
+PASS  test_v7535_portal_cv_prep.py  (0.1s)
+PASS  test_v7536_eligibility.py  (0.1s)
+PASS  test_v7538_reported_issues.py  (0.0s)
+PASS  test_v7540_search_coverage.py  (0.1s)
+PASS  test_v7541_portal_hub.py  (0.0s)
+PASS  test_v7542_portal_and_search.py  (0.0s)
+PASS  test_v7543_portal_and_evaluation.py  (0.0s)
+PASS  test_v7544_coverage_and_retrieval.py  (0.0s)
+PASS  test_v7545_fitment_consistency.py  (0.1s)
+PASS  test_v7546_eligibility_disclosure.py  (0.1s)
+PASS  test_v7547_source_inventory.py  (0.1s)
+PASS  test_v7548_core_assessment.py  (0.1s)
+PASS  test_v7549_dashboard_and_registry.py  (0.0s)
+PASS  test_v7550_resilience.py  (0.1s)
+PASS  test_v7553_completion_safety.py  (0.0s)
+PASS  test_v7554_lifecycle.py  (0.1s)
+PASS  test_v7555_dedup.py  (0.1s)
+PASS  test_v7556_accuracy_patches.py  (0.4s)
+
+22/22 test files passed
+
+"
+Stored assessment schema,WARN,Stored evaluations predate the gate-based evaluator (no gates/trajectory fields). They do not validate the current evaluator - re-run a search to refresh them.
+Assessment records,PASS,"77 stored; 69 numeric scores; 15 eligible; 8 unscored; 8 failed. Snapshot only, not a fresh evaluation."
+Local AutoHire server,INFO,Not running; start AutoHire before live endpoint checks.

@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "```json\n[\n  {\n    \"question\": \"How do you approach leading and developing large teams in a BPO environment?\",\n    \"answer\": \"I've been leading large BPO teams for over 21 years, and my approach centers on creating clarity and accountability. Currently, I manage 200+ BPO professionals supporting US and UK operations, and I focus on establishing clear expectations, structured performance frameworks, and regular coaching. I believe in developing leaders from within, so I spend significant time in succession planning and leadership development. For example, I've implemented structured 1:1 sessions, deal coaching programs, and Train-the-Trainer initiatives that have improved team performance while building a stronger management pipeline. My goal is to create an environment where people understand their roles, have clear career paths, and feel supported in their growth.\"\n  },\n  {\n    \"question\": \"How do you ensure operational excellence and maintain SLA compliance across multiple locations?\",\n    \"answer\": \"Operational excellence for me is about building robust systems that work consistently. I establish rigorous KPI frameworks covering productivity, SLA, TAT, quality, and customer experience, then monitor these through comprehensive MIS dashboards. In my current role, I've implemented a quality framework that reduced post-sale cancellations by 25%, directly protecting revenue and margins. I conduct regular operational reviews with stakeholders, focusing on actual-versus-plan analysis and corrective-action planning. When gaps emerge, I lead root cause analysis and process redesign to improve efficiency. This systematic approach has helped me consistently deliver on service commitments while maintaining operational discipline across multiple locations.\"\n  },\n  {\n    \"question\": \"Tell me about a time you had to implement significant change in your operations team. What was the situation, your approach, and the outcome?\",\n    \"answer\": \"At Galaxy BPM, we faced a major challenge when scaling operations from 150 to 600+ associates across two locations. The situation required building entirely new operating infrastructure while maintaining service quality. My approach was systematic: first, we established standardized processes, SOPs, and RACI frameworks to create consistency. Then, we implemented a bulk hiring model with multi-city walk-in drives and cross-process candidate deployment to accelerate recruitment. I personally led the Kolkata site setup, coordinating everything from office infrastructure to vendor partnerships. The outcome was successful scaling while maintaining performance - we achieved our growth targets without compromising service levels. This experience taught me the importance of structured change management and building scalable processes from day one.\"\n  }\n]\n```",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795249097,
+  "id": "202611211618111170aaf8ebf8429d",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202611211618111170aaf8ebf8429d",
+  "usage": {
+    "completion_tokens": 507,
+    "prompt_tokens": 5156,
+    "total_tokens": 5663
+  }
+}

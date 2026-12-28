@@ -1,0 +1,16 @@
+AUTOHIRE v7.5.66 — key-check bug fixed, all searches visible together, portal names only, company research runs by itself
+
+Upgrade note: the evaluation cache key changed, so the first search after upgrading re-evaluates jobs once. New optional settings are documented in .env.example (copy any you want into your .env).
+Previous release (v7.5.55): duplicate vacancy isolation + shutdown clarification.
+
+Install: extract the complete ZIP to a new folder (do not merge into an old folder), then run start.bat.
+Keep the black AutoHire console open while using the app. To stop AutoHire: close the AutoHire browser tab/window, then close the black AutoHire console window. The server's Windows Job Object kills its process tree, including tracked Playwright workers.
+
+Fixes in this release:
+- Canonical vacancy deduplication before splitting suitable and excluded results. The same vacancy cannot appear in both result groups because of URL tracking/query variants or duplicate feed records.
+- Duplicate matching in the dashboard merge uses the same canonical identity.
+- Sample/test jobs remain isolated and are not saved into the live dashboard, CV Help or Interview Prep. Run a LIVE search to populate those tabs.
+- Existing optional Gemini key behavior is retained: local app starts without a Gemini key; Gemini-powered evaluation/tailoring still requires a configured key.
+- Existing portal profile/login status is shown separately from search integration. A browser login does not make a portal a live search source; only authorised connectors can import listings.
+
+Verification: source regression tests and syntax checks are run in this environment. Windows close-window process-tree behavior must be confirmed on the target Windows machine; the server uses a Windows Job Object with KILL_ON_JOB_CLOSE.

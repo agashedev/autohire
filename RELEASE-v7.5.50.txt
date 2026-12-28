@@ -1,0 +1,10 @@
+AutoHire v7.5.50
+
+1. Extract the ZIP to a new folder (do not overwrite the previous version).
+2. Copy your existing .env into the extracted project root if you use Gemini. Do not share it.
+3. Double-click start.bat.
+4. Open Portal Hub: it now shows real search coverage status; login-only portals are not represented as connected.
+5. To test public feed reachability on this Windows PC, double-click CHECK_SOURCES.bat. Reports are written to reports/ as timestamped CSV and JSON.
+
+This build does not scrape or bypass portal login controls. The 28 portal destinations are not connected to live search until an authorised feed/API/partner connector is implemented.
+See QA-RESULTS-v7.5.50.md for what was and was not verified.

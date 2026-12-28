@@ -1,0 +1,724 @@
+{
+  "candidate": "SHRUTI KOLLU",
+  "resume": "data/resume_shruti.txt",
+  "label": "shruti_tiny",
+  "resumeHash": "hmac:3339ee3148bccb750af279fe",
+  "candidateId": "cand_4c4ddc01bbc7f19d",
+  "profile": {
+    "schemaVersion": "1.0",
+    "resumeHash": "hmac:3339ee3148bccb750af279fe",
+    "extractedAt": "2026-11-24T20:17:30",
+    "facts": {
+      "name": "SHRUTI KOLLU",
+      "contacts": {
+        "email": "candidate@example.com",
+        "phone": "REDACTED"
+      },
+      "companies": [
+        "HDFC LIFE Insurance Co. Ltd",
+        "Max Life Insurance Co. Ltd",
+        "Pramerica Life Insurance Co. Ltd",
+        "Pramerica Life Insurance"
+      ],
+      "roles": [
+        {
+          "title": "Zonal Agency Development Manager & Transformation Leader ( Aug'24 – till date)",
+          "company": "",
+          "start": "",
+          "end": ""
+        },
+        {
+          "title": "Manager – Customer Retention ( Jan'24 – Aug'24 )",
+          "company": "",
+          "start": "",
+          "end": ""
+        },
+        {
+          "title": "Area Collection Manager ( Dec'19 – Feb'22 )",
+          "company": "",
+          "start": "",
+          "end": ""
+        },
+        {
+          "title": "Deputy Manager – Renewals (Oct'13 – Aug'16)",
+          "company": "",
+          "start": "",
+          "end": ""
+        },
+        {
+          "title": "Assistant Manager-Renewals (Jun'11 – Sep'13)",
+          "company": "",
+          "start": "",
+          "end": ""
+        }
+      ],
+      "education": [
+        {
+          "degree": "MBA",
+          "field": "",
+          "inst": "Amity University, Noida",
+          "year": 2008
+        },
+        {
+          "degree": "PG Diploma",
+          "field": "",
+          "inst": "Amity University, Noida",
+          "year": 2008
+        },
+        {
+          "degree": "English Honours",
+          "field": "",
+          "inst": "Amity University, Noida",
+          "year": 2010
+        }
+      ],
+      "certifications": [
+        "Six Sigma",
+        "Yellow Belt",
+        "LOMA"
+      ],
+      "technologies": [
+        "Ingenium",
+        "My Money",
+        "Bancs",
+        "Life Asia",
+        "CRM",
+        "MS Office"
+      ],
+      "statedYears": 14
+    },
+    "inferences": {
+      "experienceYears": {
+        "value": 14,
+        "confidence": 1,
+        "source": "resume"
+      },
+      "roleFamilies": [
+        {
+          "name": "Agency Development",
+          "confidence": 1,
+          "evidence": [
+            "Agency Development Leader",
+            "Zonal Agency Development Manager",
+            "Agency Channel Expansion",
+            "Recruitment Funnel Strategy"
+          ]
+        },
+        {
+          "name": "Customer Retention",
+          "confidence": 1,
+          "evidence": [
+            "Manager – Customer Retention",
+            "Driving Renewal persistency & collection",
+            "Customer Service and Retention",
+            "re-educate them about long term benefits"
+          ]
+        },
+        {
+          "name": "Collections Management",
+          "confidence": 1,
+          "evidence": [
+            "Area Collection Manager",
+            "Responsible for collections",
+            "recovered the total amount of 1 Cr",
+            "Collected 40 lacs in a single day"
+          ]
+        },
+        {
+          "name": "Renewals Management",
+          "confidence": 1,
+          "evidence": [
+            "Deputy Manager – Renewals",
+            "Assistant Manager-Renewals",
+            "maintaining 13th month persistency",
+            "Renewal Collection"
+          ]
+        }
+      ],
+      "seniority": "Senior leader with 14+ years of experience in insurance agency development and customer retention",
+      "leadershipScope": "Managed teams of 26 employees (DM/AM & Exec) at regional levels; responsible for zonal operations across multiple states; no explicit P&L mentioned",
+      "functionalExpertise": [
+        "Strategic Planning & Execution",
+        "Agency Channel Expansion",
+        "Sales Productivity Uplift",
+        "Persistency Improvement",
+        "Recruitment Campaigns",
+        "Performance Analytics",
+        "Team Building & People Development",
+        "Customer Retention",
+        "Collections Management",
+        "Change & Transformation"
+      ],
+      "industryExperience": [
+        {
+          "industry": "Life Insurance",
+          "years": 14
+        }
+      ],
+      "searchTitleSynonyms": [
+        "Agency Development Manager",
+        "Zonal Agency Development Manager",
+        "Transformation Leader",
+        "Customer Retention Manager",
+        "Area Collection Manager",
+        "Renewals Manager",
+        "Agency Channel Manager"
+      ],
+      "supportedMandatory": [
+        "Agency Development",
+        "Customer Retention",
+        "Collections Management",
+        "Team Leadership",
+        "Performance Analytics",
+        "Strategic Planning"
+      ],
+      "careerTransitions": [
+        {
+          "from": "Renewals Management",
+          "to": "Agency Development",
+          "plausibility": "high"
+        },
+        {
+          "from": "Collections Management",
+          "to": "Customer Retention",
+          "plausibility": "high"
+        },
+        {
+          "from": "Customer Retention",
+          "to": "Agency Development",
+          "plausibility": "high"
+        }
+      ],
+      "warnings": [
+        "Recent transition from Customer Retention to Agency Development role (Aug'24) - may indicate career shift",
+        "No experience mentioned outside of insurance industry",
+        "Limited information about digital transformation experience beyond recent role"
+      ]
+    },
+    "preferences": {
+      "targetTitles": [],
+      "locations": [],
+      "workModes": [],
+      "excludeRoles": [],
+      "salaryFloor": null
+    },
+    "profileVersion": "1.0",
+    "modelVersion": "glm-5.2",
+    "promptVersion": "profile-v1"
+  },
+  "results": [
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry with a strong focus on process improvement, digital transformation"
+        },
+        {
+          "id": "r2",
+          "text": "strong focus on process improvement, digital transformation",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry with a strong focus on process improvement, digital transformation"
+        },
+        {
+          "id": "r3",
+          "text": "deep business process understanding, a consulting mindset",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "leverage deep business process understanding, a consulting mindset, analytics, Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation"
+        },
+        {
+          "id": "r4",
+          "text": "analytics, Lean Six Sigma",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "leverage deep business process understanding, a consulting mindset, analytics, Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation"
+        },
+        {
+          "id": "r5",
+          "text": "emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation",
+          "classification": "technical",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "leverage deep business process understanding, a consulting mindset, analytics, Lean Six Sigma and emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation"
+        },
+        {
+          "id": "r6",
+          "text": "lead cross-functional transformation initiatives",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "lead cross-functional transformation initiatives, and influence senior stakeholders to drive sustainable improvements"
+        },
+        {
+          "id": "r7",
+          "text": "Mentor and lead Green Belt/Black Belt projects",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Mentor and lead Green Belt/Black Belt projects across global delivery teams"
+        },
+        {
+          "id": "r8",
+          "text": "US Provider ecosystem",
+          "classification": "business",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "drive end-to-end transformation across the US Provider ecosystem"
+        },
+        {
+          "id": "r9",
+          "text": "Healthcare industry",
+          "classification": "business",
+          "mandatory": true,
+          "importance": "high",
+          "jdExcerpt": "Division : Healthcare"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "13 to 15 years of experience in Revenue Cycle Management/ US Provider industry",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Life Insurance 14y"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has 14 years of experience, but exclusively in Life Insurance, not in Revenue Cycle Management or the US Provider industry.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "strong focus on process improvement, digital transformation",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Change & Transformation",
+            "Driven Digital Adoption via different applications based engagement campaigns"
+          ],
+          "confidence": 0.8,
+          "explanation": "Candidate has experience in 'Change & Transformation' and mentions 'Digital Adoption', but the transformation experience is in insurance agency development, not in the RCM context.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "deep business process understanding, a consulting mindset",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Strategic Planning & Execution",
+            "Performance Monitoring & Analytics"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate demonstrates strategic and analytical skills, but in an insurance agency context, not as a consultant for RCM processes.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "analytics, Lean Six Sigma",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "met",
+          "resumeEvidence": [
+            "Performance Monitoring & Analytics",
+            "Six Sigma (Yellow Belt)"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has a Six Sigma Yellow Belt and experience in 'Performance Monitoring & Analytics'.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "emerging technologies—including GenAI, Claude, Agentic AI and intelligent automation",
+          "classification": "technical",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Resume does not mention any experience with GenAI, Claude, Agentic AI, or intelligent automation technologies.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "lead cross-functional transformation initiatives",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Cross Functional Collaboration",
+            "Partnered with senior leadership to align strategy"
+          ],
+          "confidence": 0.7,
+          "explanation": "Candidate has experience in cross-functional collaboration and partnering with leadership, but not in leading large-scale transformation initiatives across diverse functions.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Mentor and lead Green Belt/Black Belt projects",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 0.5,
+          "explanation": "Candidate has a Yellow Belt, but there is no evidence of mentoring or leading Green Belt or Black Belt projects.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "US Provider ecosystem",
+          "classification": "business",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Life Insurance 14y"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate's entire career is in the Indian Life Insurance industry, with no exposure to the US Provider ecosystem.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r9",
+          "text": "Healthcare industry",
+          "classification": "business",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Life Insurance 14y"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has 14 years of experience exclusively in Life Insurance, not in the Healthcare industry.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Candidate lacks critical industry experience (US Provider/Healthcare) and has no evidence of leading Green Belt/Black Belt projects.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 40,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 20,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 70,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 10,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 5,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 40,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 60,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 32
+      },
+      "confidence": "Medium",
+      "confidenceReason": "The JD is detailed and the candidate's resume is comprehensive, allowing for a clear assessment of the significant industry mismatch.",
+      "strengths": [
+        {
+          "resumeFact": "Six Sigma (Yellow Belt)",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "Performance Monitoring & Analytics",
+          "jdRequirement": "r4"
+        },
+        {
+          "resumeFact": "Managed teams of 26 employees",
+          "jdRequirement": "r6"
+        }
+      ],
+      "gaps": [
+        "No experience in Revenue Cycle Management or US Provider industry",
+        "No experience in Healthcare industry",
+        "No evidence of leading Green Belt/Black Belt projects",
+        "No experience with GenAI, Claude, Agentic AI, or intelligent automation"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Shruti Kollu is a seasoned insurance professional with strong leadership and analytical skills, but her extensive experience is confined to the Life Insurance sector in India, making her a poor fit for a role requiring deep expertise in the US Healthcare Provider ecosystem and RCM processes.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:3339ee3148bccb750af279fe",
+        "name": "SHRUTI KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_associate_director_business_transformation_at_firstsource_",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_associate_director_business_",
+        "jdHash": "8878aac8f7dbc825",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:17:50"
+    },
+    {
+      "requirements": [
+        {
+          "id": "r1",
+          "text": "15+ years of experience in operations within a BPO/Outsourcing space in customer service domain",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Experience: 15+ years of experience in operations within a BPO/Outsourcing space in customer service domain"
+        },
+        {
+          "id": "r2",
+          "text": "at least 3+yrs supporting US Telecom in messaging domain",
+          "classification": "experience",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "with at least 3+yrs supporting US Telecom in messaging domain"
+        },
+        {
+          "id": "r3",
+          "text": "Manage the P&L for business operations",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "P&L Ownership: Manage the P&L for business operations"
+        },
+        {
+          "id": "r4",
+          "text": "Oversee a large, high-performing team",
+          "classification": "operational",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "Team Management: Oversee a large, high-performing team"
+        },
+        {
+          "id": "r5",
+          "text": "Proven success in leading large teams (HC of 500+ FTEs)",
+          "classification": "leadership",
+          "mandatory": true,
+          "importance": "critical",
+          "jdExcerpt": "proven success in leading large teams (HC of 500+ FTEs)"
+        },
+        {
+          "id": "r6",
+          "text": "Strong understanding of business trends, emerging technologies, and industry best practices",
+          "classification": "operational",
+          "mandatory": false,
+          "importance": "high",
+          "jdExcerpt": "Industry Knowledge: Strong understanding of business trends, emerging technologies, and industry best practices"
+        },
+        {
+          "id": "r7",
+          "text": "Ability to streamline complex processes and make data-driven decisions",
+          "classification": "technical",
+          "mandatory": false,
+          "importance": "high",
+          "jdExcerpt": "Analytical Acumen: Ability to streamline complex processes and make data-driven decisions"
+        },
+        {
+          "id": "r8",
+          "text": "Education: MBA or Postgraduate degree preferred",
+          "classification": "education",
+          "mandatory": false,
+          "importance": "preferred",
+          "jdExcerpt": "Education: MBA or Postgraduate degree preferred"
+        }
+      ],
+      "gates": [
+        {
+          "id": "r1",
+          "text": "15+ years of experience in operations within a BPO/Outsourcing space in customer service domain",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "contradicted",
+          "resumeEvidence": [
+            "Life Insurance 14y"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has 14 years of experience exclusively in Life Insurance, not in BPO/Outsourcing or customer service domain.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r2",
+          "text": "at least 3+yrs supporting US Telecom in messaging domain",
+          "classification": "experience",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 1.0,
+          "explanation": "Resume shows no experience in US Telecom or messaging domain; entire career is in Life Insurance.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r3",
+          "text": "Manage the P&L for business operations",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 1.0,
+          "explanation": "Resume mentions no P&L ownership; leadership scope is zonal operations without financial responsibility.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r4",
+          "text": "Oversee a large, high-performing team",
+          "classification": "operational",
+          "mandatory": true,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Managed teams of 26 employees"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has team management experience but for teams of 26, not the 'large' teams (500+ FTEs) specified.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r5",
+          "text": "Proven success in leading large teams (HC of 500+ FTEs)",
+          "classification": "leadership",
+          "mandatory": true,
+          "status": "not_evidenced",
+          "resumeEvidence": [],
+          "confidence": 1.0,
+          "explanation": "Maximum team size mentioned is 26, far below the 500+ FTE requirement.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r6",
+          "text": "Strong understanding of business trends, emerging technologies, and industry best practices",
+          "classification": "operational",
+          "mandatory": false,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Digital Adoption via different applications based engagement campaigns"
+          ],
+          "confidence": 0.7,
+          "explanation": "Shows some awareness of digital trends but limited to insurance industry; no evidence of broader tech trends.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r7",
+          "text": "Ability to streamline complex processes and make data-driven decisions",
+          "classification": "technical",
+          "mandatory": false,
+          "status": "partially_met",
+          "resumeEvidence": [
+            "Leveraged analytics to identify productivity gaps",
+            "Worked as a Data Scientist to improve collections"
+          ],
+          "confidence": 0.8,
+          "explanation": "Demonstrates data analytics skills in insurance context, but no evidence of streamlining complex processes outside insurance.",
+          "evidenceVerified": true
+        },
+        {
+          "id": "r8",
+          "text": "Education: MBA or Postgraduate degree preferred",
+          "classification": "education",
+          "mandatory": false,
+          "status": "met",
+          "resumeEvidence": [
+            "MBA in Insurance Management"
+          ],
+          "confidence": 1.0,
+          "explanation": "Candidate has an MBA in Insurance Management, meeting the preferred education requirement.",
+          "evidenceVerified": true
+        }
+      ],
+      "eligible": false,
+      "eligibilityReason": "Candidate lacks critical experience in BPO/Outsourcing, US Telecom domain, and P&L ownership, which are mandatory requirements.",
+      "suitability": {
+        "dimensions": {
+          "functionalRoleFit": {
+            "score": 20,
+            "weight": 0.2
+          },
+          "mandatoryOpsExperience": {
+            "score": 10,
+            "weight": 0.25
+          },
+          "leadershipScope": {
+            "score": 30,
+            "weight": 0.15
+          },
+          "aiAutomationTech": {
+            "score": 40,
+            "weight": 0.15
+          },
+          "industryBusinessModel": {
+            "score": 10,
+            "weight": 0.1
+          },
+          "strategicTransformationSharedServices": {
+            "score": 50,
+            "weight": 0.1
+          },
+          "educationCerts": {
+            "score": 80,
+            "weight": 0.05
+          }
+        },
+        "weightedScore": 27
+      },
+      "confidence": "High",
+      "confidenceReason": "JD is detailed with clear requirements, and evidence from resume is unambiguous for evaluation.",
+      "strengths": [
+        {
+          "resumeFact": "MBA in Insurance Management",
+          "jdRequirement": "r8"
+        },
+        {
+          "resumeFact": "Leveraged analytics to identify productivity gaps",
+          "jdRequirement": "r7"
+        },
+        {
+          "resumeFact": "Managed teams of 26 employees",
+          "jdRequirement": "r4"
+        }
+      ],
+      "gaps": [
+        "No experience in BPO/Outsourcing or customer service domain (contradicts r1)",
+        "No experience in US Telecom or messaging domain (not evidenced for r2)",
+        "No P&L ownership experience (not evidenced for r3)",
+        "Team leadership experience is for 26 employees, not 500+ FTEs (not evidenced for r5)"
+      ],
+      "recommendation": "Low Fit / Skip",
+      "summary": "Shruti Kollu has strong leadership and analytics experience in Life Insurance but lacks the mandatory BPO/Outsourcing, US Telecom domain, and P&L ownership experience required for this role.",
+      "schemaVersion": "1.0",
+      "candidate": {
+        "resumeHash": "hmac:3339ee3148bccb750af279fe",
+        "name": "SHRUTI KOLLU"
+      },
+      "job": {
+        "url": "https_in_linkedin_com_jobs_view_associate_director_service_delivery_us_telecom_at_concentr",
+        "company": "",
+        "title": "https_in_linkedin_com_jobs_view_associate_director_service_d",
+        "jdHash": "40e04e28d096bcea",
+        "jdSourceQuality": "full"
+      },
+      "evaluatorVersion": "eval-v1",
+      "modelVersion": "glm-5.2",
+      "evaluatedAt": "2026-11-24T20:18:06"
+    }
+  ],
+  "ranAt": "2026-11-24T20:18:06"
+}
